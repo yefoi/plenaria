@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "argentona",
+    "nombre": "Argentona",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "800950006",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-09-28",
+    "municipio_id": "argentona",
+    "fecha": "2026-09-28",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/800950006/2026/8e748c06-a441-40ea-9c3f-fb5027527af7/Acta%20PC%20n%fam.%2010%20de%2028%20setembre%202026.pdf",
+    "hash_contenido": "3c12092014cfca8ef619c2fb48db91b4ea10b5f4aa1785f24330b06344a84748",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-11-29T14:51:02.553Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-09-28#1",
+      "sesion_id": "2026-09-28",
+      "orden": 1,
+      "titulo": "Pagaments realitzats en el trimestre",
+      "resultado": null,
+      "texto_redactado": "Pagaments realitzats en el trimestre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.59,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#2",
+      "sesion_id": "2026-09-28",
+      "orden": 2,
+      "titulo": "Interessos de demora pagats en el trimestre",
+      "resultado": null,
+      "texto_redactado": "Interessos de demora pagats en el trimestre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 1,
+      "confianza_min": 0.42,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#3",
+      "sesion_id": "2026-09-28",
+      "orden": 3,
+      "titulo": "Los Tesoreros o, en su defecto, Interventores de las Corporaciones locales",
+      "resultado": null,
+      "texto_redactado": "Los Tesoreros o, en su defecto, Interventores de las Corporaciones locales",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.51,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#4",
+      "sesion_id": "2026-09-28",
+      "orden": 4,
+      "titulo": "Sin perjuicio de su posible presentación y debate en el Pleno de la Corporación",
+      "resultado": null,
+      "texto_redactado": "Sin perjuicio de su posible presentación y debate en el Pleno de la Corporación",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.06,
+      "impacto": 1,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#5",
+      "sesion_id": "2026-09-28",
+      "orden": 5,
+      "titulo": "La información así obtenida podrá ser utilizada por las Administraciones",
+      "resultado": null,
+      "texto_redactado": "La información así obtenida podrá ser utilizada por las Administraciones",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.44,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#6",
+      "sesion_id": "2026-09-28",
+      "orden": 6,
+      "titulo": "Comprender los fundamentos conceptuales de la naturaleza ocupacional del",
+      "resultado": null,
+      "texto_redactado": "Comprender los fundamentos conceptuales de la naturaleza ocupacional del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.11,
+      "impacto": 1,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#7",
+      "sesion_id": "2026-09-28",
+      "orden": 7,
+      "titulo": "Comprender y reconocer la interrelación entre los conceptos de bienestar,",
+      "resultado": null,
+      "texto_redactado": "Comprender y reconocer la interrelación entre los conceptos de bienestar,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 1,
+      "confianza_min": 0.83,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#8",
+      "sesion_id": "2026-09-28",
+      "orden": 8,
+      "titulo": "Comprender y reconocer la importancia de los factores contextuales como",
+      "resultado": null,
+      "texto_redactado": "Comprender y reconocer la importancia de los factores contextuales como",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 1,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#9",
+      "sesion_id": "2026-09-28",
+      "orden": 9,
+      "titulo": "Reconocer los determinantes de salud en la población, los recursos y equipos",
+      "resultado": null,
+      "texto_redactado": "Reconocer los determinantes de salud en la población, los recursos y equipos",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 2,
+      "confianza_min": 0.3,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    },
+    {
+      "id": "2026-09-28#10",
+      "sesion_id": "2026-09-28",
+      "orden": 10,
+      "titulo": "Realizar la evaluación y la adaptación del entorno para promover la",
+      "resultado": null,
+      "texto_redactado": "Realizar la evaluación y la adaptación del entorno para promover la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.4,
+      "impacto": 1,
+      "confianza_min": 0.63,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:51:02.553Z"
+      }
+    }
+  ]
+}

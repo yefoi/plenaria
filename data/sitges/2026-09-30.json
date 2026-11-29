@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sitges",
+    "nombre": "Sitges",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "827040003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-09-30",
+    "municipio_id": "sitges",
+    "fecha": "2026-09-30",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/827040003/2026/d47b763b-8491-4cf4-8eac-b7f5ed0b0bd7/ACTA%2011%20PLE%2030092026.pdf",
+    "hash_contenido": "852b8193b471b52dea1f5d961fcc4ac6d63a3a9d1a184cddca268e13781c15a9",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-11-29T14:50:58.285Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-09-30#1",
+      "sesion_id": "2026-09-30",
+      "orden": 1,
+      "titulo": "Aquest complement és d’aplicació als/a les empleats/des públics/ques municipals funcionaris",
+      "resultado": null,
+      "texto_redactado": "Aquest complement és d’aplicació als/a les empleats/des públics/ques municipals funcionaris",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 2,
+      "confianza_min": 0.38,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#2",
+      "sesion_id": "2026-09-30",
+      "orden": 2,
+      "titulo": "El complement destinat a l’avaluació de l’acompliment s’abonarà proporcionalment al temps",
+      "resultado": null,
+      "texto_redactado": "El complement destinat a l’avaluació de l’acompliment s’abonarà proporcionalment al temps",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.13,
+      "impacto": 1,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#3",
+      "sesion_id": "2026-09-30",
+      "orden": 3,
+      "titulo": "L’avaluació d’aquell personal que hagi estat objecte de sanció disciplinària per faltes lleus,",
+      "resultado": null,
+      "texto_redactado": "L’avaluació d’aquell personal que hagi estat objecte de sanció disciplinària per faltes lleus,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 1,
+      "confianza_min": 0.38,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#4",
+      "sesion_id": "2026-09-30",
+      "orden": 4,
+      "titulo": "Àmbit d’actuació i descripció de la proposta",
+      "resultado": null,
+      "texto_redactado": "Àmbit d’actuació i descripció de la proposta",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#5",
+      "sesion_id": "2026-09-30",
+      "orden": 5,
+      "titulo": "Descripció de proposta presentada",
+      "resultado": null,
+      "texto_redactado": "Descripció de proposta presentada",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 1,
+      "confianza_min": 0.38,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#6",
+      "sesion_id": "2026-09-30",
+      "orden": 6,
+      "titulo": "Justificació de l’interès supramunicipal i la rellevància social i econòmica del",
+      "resultado": null,
+      "texto_redactado": "Justificació de l’interès supramunicipal i la rellevància social i econòmica del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 1,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#7",
+      "sesion_id": "2026-09-30",
+      "orden": 7,
+      "titulo": "Context i justificació de la proposta en relació amb la demanda d’habitatge",
+      "resultado": null,
+      "texto_redactado": "Context i justificació de la proposta en relació amb la demanda d’habitatge",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.5,
+      "impacto": 2,
+      "confianza_min": 0.33,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#8",
+      "sesion_id": "2026-09-30",
+      "orden": 8,
+      "titulo": "Context socioeconòmic i potencial de regeneració urbana de Sitges",
+      "resultado": null,
+      "texto_redactado": "Context socioeconòmic i potencial de regeneració urbana de Sitges",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 2,
+      "confianza_min": 0.12,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#9",
+      "sesion_id": "2026-09-30",
+      "orden": 9,
+      "titulo": "Valoració de la coherència i suficiència de la justificació de la proposta en el seu",
+      "resultado": null,
+      "texto_redactado": "Valoració de la coherència i suficiència de la justificació de la proposta en el seu",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#10",
+      "sesion_id": "2026-09-30",
+      "orden": 10,
+      "titulo": "Valoració de la coherència i suficiència de la justificació de la proposta en relació amb",
+      "resultado": null,
+      "texto_redactado": "Valoració de la coherència i suficiència de la justificació de la proposta en relació amb",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.09,
+      "impacto": 1,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#11",
+      "sesion_id": "2026-09-30",
+      "orden": 11,
+      "titulo": "Anàlisi DAFO",
+      "resultado": null,
+      "texto_redactado": "Anàlisi DAFO",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.11,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#12",
+      "sesion_id": "2026-09-30",
+      "orden": 12,
+      "titulo": "Mapa de riscos",
+      "resultado": null,
+      "texto_redactado": "Mapa de riscos",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 1,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#13",
+      "sesion_id": "2026-09-30",
+      "orden": 13,
+      "titulo": "Estratègies CAME",
+      "resultado": null,
+      "texto_redactado": "Estratègies CAME",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.75,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#14",
+      "sesion_id": "2026-09-30",
+      "orden": 14,
+      "titulo": "Potencial estratègic i dèficits operatius del PDU 108",
+      "resultado": null,
+      "texto_redactado": "Potencial estratègic i dèficits operatius del PDU 108",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.44,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    },
+    {
+      "id": "2026-09-30#15",
+      "sesion_id": "2026-09-30",
+      "orden": 15,
+      "titulo": "Marc estratègic i alineació amb el Pacte Nacional per a la Indústria",
+      "resultado": null,
+      "texto_redactado": "Marc estratègic i alineació amb el Pacte Nacional per a la Indústria",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 2,
+      "confianza_min": 0.35,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-11-29T14:50:58.285Z"
+      }
+    }
+  ]
+}
