@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-vicenc-dels-horts",
+    "nombre": "Sant Vicenç dels Horts",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "826340003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-13",
+    "municipio_id": "sant-vicenc-dels-horts",
+    "fecha": "2026-11-13",
+    "tipo": "extraordinaria_urgente",
+    "fuente_url": "https://media.seu-e.cat/acteca/826340003/2026/abfa25e5-6dad-4375-8f2e-7479e29eb504/Acta%20Ple%20extraordinari%20urgent_13.11.2026.pdf",
+    "hash_contenido": "1feffc4bf1db0f720b3d99cf056b5aa0c078a85009b2bc56da52297beb96e50b",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-02T00:29:15.947Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-13#1",
+      "sesion_id": "2026-11-13",
+      "orden": 1,
+      "titulo": "1.1 Aprovar la urgència de la sessió del Ple extraordinari urgent de data 13 de",
+      "resultado": null,
+      "texto_redactado": "1.1 Aprovar la urgència de la sessió del Ple extraordinari urgent de data 13 de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.73,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:15.947Z"
+      }
+    }
+  ]
+}

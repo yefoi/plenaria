@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vilassar-de-dalt",
+    "nombre": "Vilassar de Dalt",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "821400000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-29",
+    "municipio_id": "vilassar-de-dalt",
+    "fecha": "2026-10-29",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/821400000/2026/fa75455d-2ac3-4de6-968c-ec5f18f4b72e/Acta_ple_octubre%20(2).pdf",
+    "hash_contenido": "c0d023ced7145be54d4cf8599d2967a0400be4d0132df5b81c04ce1b83385a4e",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-02T00:29:18.549Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-29#1",
+      "sesion_id": "2026-10-29",
+      "orden": 1,
+      "titulo": "Aprovació de l'acta de la sessió ordinària de 24 de setembre de 2026.",
+      "resultado": null,
+      "texto_redactado": "Aprovació de l'acta de la sessió ordinària de 24 de setembre de 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.51,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#2",
+      "sesion_id": "2026-10-29",
+      "orden": 2,
+      "titulo": "Resolució de les al·legacions presentades contra l'aprovació inicial del Reglament del",
+      "resultado": null,
+      "texto_redactado": "Resolució de les al·legacions presentades contra l'aprovació inicial del Reglament del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.33,
+      "impacto": 2,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#3",
+      "sesion_id": "2026-10-29",
+      "orden": 3,
+      "titulo": "Creació del servei de bus circular i llançadora a Vilassar de Dalt i determinació de la",
+      "resultado": null,
+      "texto_redactado": "Creació del servei de bus circular i llançadora a Vilassar de Dalt i determinació de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "movilidad_trafico"
+      ],
+      "afecta_vecinos_prob": 0.88,
+      "impacto": 4,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#4",
+      "sesion_id": "2026-10-29",
+      "orden": 4,
+      "titulo": "Aprovació inicial del Pla director del verd urbà de Vilassar de Dalt, amb la revisió",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial del Pla director del verd urbà de Vilassar de Dalt, amb la revisió",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "medio_ambiente",
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.46,
+      "impacto": 4,
+      "confianza_min": 0.34,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#5",
+      "sesion_id": "2026-10-29",
+      "orden": 5,
+      "titulo": "Aprovació del Compte General corresponent a l’exercici 2025.",
+      "resultado": null,
+      "texto_redactado": "Aprovació del Compte General corresponent a l’exercici 2025.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#6",
+      "sesion_id": "2026-10-29",
+      "orden": 6,
+      "titulo": "Moció per un acord municipal en defensa del dret a l’habitatge.",
+      "resultado": null,
+      "texto_redactado": "Moció per un acord municipal en defensa del dret a l’habitatge.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "vivienda",
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.49,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#7",
+      "sesion_id": "2026-10-29",
+      "orden": 7,
+      "titulo": "Donar compte del Decret d’Alcaldia número 2177, de data 30 de setembre de 2026, de",
+      "resultado": null,
+      "texto_redactado": "Donar compte del Decret d’Alcaldia número 2177, de data 30 de setembre de 2026, de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#8",
+      "sesion_id": "2026-10-29",
+      "orden": 8,
+      "titulo": "Donar compte dels decrets dictats durant el mes de setembre de 2026.",
+      "resultado": null,
+      "texto_redactado": "Donar compte dels decrets dictats durant el mes de setembre de 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.77,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#9",
+      "sesion_id": "2026-10-29",
+      "orden": 9,
+      "titulo": "Precs i preguntes.",
+      "resultado": null,
+      "texto_redactado": "Precs i preguntes.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 1,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#10",
+      "sesion_id": "2026-10-29",
+      "orden": 10,
+      "titulo": "L’article 28 de la Llei 19/2013, de 9 de desembre, de Transparència, accés a la",
+      "resultado": null,
+      "texto_redactado": "L’article 28 de la Llei 19/2013, de 9 de desembre, de Transparència, accés a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 2,
+      "confianza_min": 0.51,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#11",
+      "sesion_id": "2026-10-29",
+      "orden": 11,
+      "titulo": "El Reial decret 500/1990, de 20 d’abril pel qual es desenvolupa el capítol primer del",
+      "resultado": null,
+      "texto_redactado": "El Reial decret 500/1990, de 20 d’abril pel qual es desenvolupa el capítol primer del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.34,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#12",
+      "sesion_id": "2026-10-29",
+      "orden": 12,
+      "titulo": "El Reial decret 1514/2007, de 16 de novembre, pel qual s’aprova el Pla General de",
+      "resultado": null,
+      "texto_redactado": "El Reial decret 1514/2007, de 16 de novembre, pel qual s’aprova el Pla General de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.66,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#13",
+      "sesion_id": "2026-10-29",
+      "orden": 13,
+      "titulo": "L’Ordre EHA/1037/2010, de 13 d’abril, per la qual s’aprova el Pla General de",
+      "resultado": null,
+      "texto_redactado": "L’Ordre EHA/1037/2010, de 13 d’abril, per la qual s’aprova el Pla General de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.61,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#14",
+      "sesion_id": "2026-10-29",
+      "orden": 14,
+      "titulo": "L’Ordre HAP/1489/2013, de 18 de juliol, per la qual s’aproven les normes per a la",
+      "resultado": null,
+      "texto_redactado": "L’Ordre HAP/1489/2013, de 18 de juliol, per la qual s’aproven les normes per a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.35,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#15",
+      "sesion_id": "2026-10-29",
+      "orden": 15,
+      "titulo": "L’Ordre EHA 3565/2008, de 3 de desembre, per la qual s’aprova l’estructura dels",
+      "resultado": null,
+      "texto_redactado": "L’Ordre EHA 3565/2008, de 3 de desembre, per la qual s’aprova l’estructura dels",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#16",
+      "sesion_id": "2026-10-29",
+      "orden": 16,
+      "titulo": "L’article 4.2.b) del Reial decret 128/2018, de 16 de març, pel qual es regula el règim",
+      "resultado": null,
+      "texto_redactado": "L’article 4.2.b) del Reial decret 128/2018, de 16 de març, pel qual es regula el règim",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.33,
+      "impacto": 1,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#17",
+      "sesion_id": "2026-10-29",
+      "orden": 17,
+      "titulo": "L’article 209.4 i disposició transitòria 21a del Reial decret legislatiu 2/2004, de 5 de",
+      "resultado": null,
+      "texto_redactado": "L’article 209.4 i disposició transitòria 21a del Reial decret legislatiu 2/2004, de 5 de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.41,
+      "impacto": 2,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#18",
+      "sesion_id": "2026-10-29",
+      "orden": 18,
+      "titulo": "L’Ordre HAC/836/2021, de 9 de juliol, per la qual s’aproven les normes per a la",
+      "resultado": null,
+      "texto_redactado": "L’Ordre HAC/836/2021, de 9 de juliol, per la qual s’aproven les normes per a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.34,
+      "impacto": 2,
+      "confianza_min": 0.55,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#19",
+      "sesion_id": "2026-10-29",
+      "orden": 19,
+      "titulo": "La Resolució de 30 de març de 2007, de la Presidència del Tribunal de Comptes, per",
+      "resultado": null,
+      "texto_redactado": "La Resolució de 30 de març de 2007, de la Presidència del Tribunal de Comptes, per",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#20",
+      "sesion_id": "2026-10-29",
+      "orden": 20,
+      "titulo": "La Resolució de 28 de juliol de 2006, de la Intervenció General de l’Administració",
+      "resultado": null,
+      "texto_redactado": "La Resolució de 28 de juliol de 2006, de la Intervenció General de l’Administració",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.13,
+      "impacto": 1,
+      "confianza_min": 0.41,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#21",
+      "sesion_id": "2026-10-29",
+      "orden": 21,
+      "titulo": "La Resolució de 15 de gener de 2020, de la Presidència del Tribunal de Comptes,",
+      "resultado": null,
+      "texto_redactado": "La Resolució de 15 de gener de 2020, de la Presidència del Tribunal de Comptes,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.13,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#22",
+      "sesion_id": "2026-10-29",
+      "orden": 22,
+      "titulo": "La Resolució de 2 de desembre de 2015, de la Presidència del Tribunal de Comptes,",
+      "resultado": null,
+      "texto_redactado": "La Resolució de 2 de desembre de 2015, de la Presidència del Tribunal de Comptes,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.13,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#23",
+      "sesion_id": "2026-10-29",
+      "orden": 23,
+      "titulo": "La Resolució de 24 de març de 2015, per la qual es fa públic el conveni de",
+      "resultado": null,
+      "texto_redactado": "La Resolució de 24 de març de 2015, per la qual es fa públic el conveni de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.3,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    },
+    {
+      "id": "2026-10-29#24",
+      "sesion_id": "2026-10-29",
+      "orden": 24,
+      "titulo": "D’acord amb tot el que s’ha exposat, a la vista de la documentació que consta a",
+      "resultado": null,
+      "texto_redactado": "D’acord amb tot el que s’ha exposat, a la vista de la documentació que consta a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 1,
+      "confianza_min": 0.35,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-02T00:29:18.549Z"
+      }
+    }
+  ]
+}

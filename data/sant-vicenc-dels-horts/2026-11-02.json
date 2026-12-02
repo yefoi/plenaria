@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-vicenc-dels-horts",
+    "nombre": "Sant Vicenç dels Horts",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "826340003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "sant-vicenc-dels-horts",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/826340003/2026/17579f28-cd3f-4b66-afc9-a63a36165043/Acta%20Ple%20extraordinari_2.11.2026.pdf",
+    "hash_contenido": "f221d4de30916643c6cc8ecb30f3a64eb453cc686394407e27ae51353a20174c",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-02T00:01:58.681Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1. SECRETARIA GENERAL, GESTIÓ ADMINISTRATIVA I ASSESSORIA",
+      "resultado": null,
+      "texto_redactado": "1. SECRETARIA GENERAL, GESTIÓ ADMINISTRATIVA I ASSESSORIA",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}
