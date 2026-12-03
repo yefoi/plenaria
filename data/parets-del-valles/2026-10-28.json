@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "parets-del-valles",
+    "nombre": "Parets del Vallès",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "815930008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-28",
+    "municipio_id": "parets-del-valles",
+    "fecha": "2026-10-28",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/815930008/2026/3137ea71-7b4a-419b-b7da-b6939a9c2897/ACTA%20DEL%20PLE%202026-0012%20[Acta%20Ple%20de%20l%27Ajuntament%20extraordinari%2028-10-2026].pdf",
+    "hash_contenido": "0324413649c02b40651e50e6e509a9140b9bf1af2241534c82fc1e8741a317dc",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-03T05:37:53.374Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-28#1",
+      "sesion_id": "2026-10-28",
+      "orden": 1,
+      "titulo": "Aprovar l'esborrany de l'acta de la sessió anterior del Ple celebrat el dia 24 de",
+      "resultado": null,
+      "texto_redactado": "Aprovar l'esborrany de l'acta de la sessió anterior del Ple celebrat el dia 24 de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#2",
+      "sesion_id": "2026-10-28",
+      "orden": 2,
+      "titulo": "Expedient 5916/2026. Aprovar la creació de la Comissió del Nomenclàtor de l’",
+      "resultado": null,
+      "texto_redactado": "Expedient 5916/2026. Aprovar la creació de la Comissió del Nomenclàtor de l’",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 1,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#3",
+      "sesion_id": "2026-10-28",
+      "orden": 3,
+      "titulo": "L’article 124 del Reglament d’organització, funcionament i règim jurídic de les entitats",
+      "resultado": null,
+      "texto_redactado": "L’article 124 del Reglament d’organització, funcionament i règim jurídic de les entitats",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.77,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#4",
+      "sesion_id": "2026-10-28",
+      "orden": 4,
+      "titulo": "D’acord amb l’article 125 del mateix Reglament, les comissions informatives especials",
+      "resultado": null,
+      "texto_redactado": "D’acord amb l’article 125 del mateix Reglament, les comissions informatives especials",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.09,
+      "impacto": 1,
+      "confianza_min": 0.98,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#5",
+      "sesion_id": "2026-10-28",
+      "orden": 5,
+      "titulo": "l’article 57 de l‘ORDENANÇA DE CONVIVÈNCIA CIUTADANA I DE LA VIA PòBLICA,",
+      "resultado": null,
+      "texto_redactado": "l’article 57 de l‘ORDENANÇA DE CONVIVÈNCIA CIUTADANA I DE LA VIA PòBLICA,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.49,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#6",
+      "sesion_id": "2026-10-28",
+      "orden": 6,
+      "titulo": "En conseqüència, correspon al Ple de l’Ajuntament acordar la creació de la Comissió del",
+      "resultado": null,
+      "texto_redactado": "En conseqüència, correspon al Ple de l’Ajuntament acordar la creació de la Comissió del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.09,
+      "impacto": 1,
+      "confianza_min": 0.77,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#7",
+      "sesion_id": "2026-10-28",
+      "orden": 7,
+      "titulo": "Expedient 7000/2026. Aprovar inicialment l’expedient de modificació de crèdits",
+      "resultado": null,
+      "texto_redactado": "Expedient 7000/2026. Aprovar inicialment l’expedient de modificació de crèdits",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 1,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    },
+    {
+      "id": "2026-10-28#8",
+      "sesion_id": "2026-10-28",
+      "orden": 8,
+      "titulo": "Expedient 7021/2026. Aprovar inicialment l’expedient de modificació de crèdits",
+      "resultado": null,
+      "texto_redactado": "Expedient 7021/2026. Aprovar inicialment l’expedient de modificació de crèdits",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:53.374Z"
+      }
+    }
+  ]
+}

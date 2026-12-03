@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "barbera-del-valles",
+    "nombre": "Barberà del Vallès",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "825200000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-21",
+    "municipio_id": "barbera-del-valles",
+    "fecha": "2026-10-21",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/825200000/2026/bcf5f726-7595-4a99-963c-cd7c4e449c39/Acta%20Ple%2010%20ordin%e0ria%20(21.10.2026)%20s.i..pdf",
+    "hash_contenido": "2c82ea5692c5359ab4ba81097b1631728532f41cb213d3bef6bd36b7b1f5587e",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-03T05:37:47.612Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-21#1",
+      "sesion_id": "2026-10-21",
+      "orden": 1,
+      "titulo": "1.- ANTECEDENTS",
+      "resultado": null,
+      "texto_redactado": "1.- ANTECEDENTS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:47.612Z"
+      }
+    }
+  ]
+}

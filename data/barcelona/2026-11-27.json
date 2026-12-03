@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "barcelona",
+    "nombre": "Barcelona",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "801930008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-27",
+    "municipio_id": "barcelona",
+    "fecha": "2026-11-27",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/801930008/2026/0177dfeb-9b50-40d6-be3e-2f987b16804e/P261127e0.pdf",
+    "hash_contenido": "c94ed5f0870c3d5aaaf47fa6efbf4a14bedba491a3f55eef8c9a68d432833c73",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-03T05:37:22.903Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-27#2",
+      "sesion_id": "2026-11-27",
+      "orden": 2,
+      "titulo": "(26XF1035) DOTAR i HABILITAR el crèdit de 34.310,00 euros a l'aplicació",
+      "resultado": null,
+      "texto_redactado": "(26XF1035) DOTAR i HABILITAR el crèdit de 34.310,00 euros a l'aplicació",
+      "importe_eur": 34310,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#3",
+      "sesion_id": "2026-11-27",
+      "orden": 3,
+      "titulo": "(26XF0545) DOTAR i habilitar el crèdit de 127,28 euros a l'aplicació pressupostària",
+      "resultado": null,
+      "texto_redactado": "(26XF0545) DOTAR i habilitar el crèdit de 127,28 euros a l'aplicació pressupostària",
+      "importe_eur": 127.28,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.9,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#4",
+      "sesion_id": "2026-11-27",
+      "orden": 4,
+      "titulo": "(EM 2026-11/19) NOMENAR, en l’exercici de les competències reservades al Plenari",
+      "resultado": null,
+      "texto_redactado": "(EM 2026-11/19) NOMENAR, en l’exercici de les competències reservades al Plenari",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#5",
+      "sesion_id": "2026-11-27",
+      "orden": 5,
+      "titulo": "(26XD0081) APROVAR inicialment la modificació de crèdit, consistent en suplement",
+      "resultado": null,
+      "texto_redactado": "(26XD0081) APROVAR inicialment la modificació de crèdit, consistent en suplement",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#6",
+      "sesion_id": "2026-11-27",
+      "orden": 6,
+      "titulo": "(DP-2026-30549) APROVAR la rectificació de l’inventari general de béns i drets de la",
+      "resultado": null,
+      "texto_redactado": "(DP-2026-30549) APROVAR la rectificació de l’inventari general de béns i drets de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#7",
+      "sesion_id": "2026-11-27",
+      "orden": 7,
+      "titulo": "(2026_EXP_8730571) ATORGAR la Medalla d’Or al Mèrit Científic, al Dr. Josep Amat",
+      "resultado": null,
+      "texto_redactado": "(2026_EXP_8730571) ATORGAR la Medalla d’Or al Mèrit Científic, al Dr. Josep Amat",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.06,
+      "impacto": 1,
+      "confianza_min": 0.55,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#8",
+      "sesion_id": "2026-11-27",
+      "orden": 8,
+      "titulo": "(2026_EXP_8730577) ATORGAR la Medalla d’Or al Mèrit Científic, a l’Agrupació",
+      "resultado": null,
+      "texto_redactado": "(2026_EXP_8730577) ATORGAR la Medalla d’Or al Mèrit Científic, a l’Agrupació",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#9",
+      "sesion_id": "2026-11-27",
+      "orden": 9,
+      "titulo": "(1619-2026) ATORGAR la Medalla d’Or al Mèrit Cultural de l’Ajuntament de",
+      "resultado": null,
+      "texto_redactado": "(1619-2026) ATORGAR la Medalla d’Or al Mèrit Cultural de l’Ajuntament de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 2,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#10",
+      "sesion_id": "2026-11-27",
+      "orden": 10,
+      "titulo": "(1620-2026) ATORGAR la Medalla d’Or al Mèrit Cultural de l’Ajuntament de",
+      "resultado": null,
+      "texto_redactado": "(1620-2026) ATORGAR la Medalla d’Or al Mèrit Cultural de l’Ajuntament de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 2,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#11",
+      "sesion_id": "2026-11-27",
+      "orden": 11,
+      "titulo": "(2026_EXP_7094155) ATORGAR la Distinció a les Entitats Centenàries per l’any",
+      "resultado": null,
+      "texto_redactado": "(2026_EXP_7094155) ATORGAR la Distinció a les Entitats Centenàries per l’any",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.09,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#12",
+      "sesion_id": "2026-11-27",
+      "orden": 12,
+      "titulo": "(7/2026) ADOPTAR, en l´exercici de les competències reservades a l´Ajuntament",
+      "resultado": null,
+      "texto_redactado": "(7/2026) ADOPTAR, en l´exercici de les competències reservades a l´Ajuntament",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 1,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#13",
+      "sesion_id": "2026-11-27",
+      "orden": 13,
+      "titulo": "(26XF1373_26XF1374_26XF1375) DOTAR els crèdits necessaris a les següents",
+      "resultado": null,
+      "texto_redactado": "(26XF1373_26XF1374_26XF1375) DOTAR els crèdits necessaris a les següents",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.22,
+      "impacto": 1,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#14",
+      "sesion_id": "2026-11-27",
+      "orden": 14,
+      "titulo": "(212/2026) MODIFICAR l’annex 2 (dotacions de llocs de treball) de la Relació de",
+      "resultado": null,
+      "texto_redactado": "(212/2026) MODIFICAR l’annex 2 (dotacions de llocs de treball) de la Relació de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#15",
+      "sesion_id": "2026-11-27",
+      "orden": 15,
+      "titulo": "(213/2026) APROVAR la refosa de l’annex 1 (fitxes de llocs de treball), l’annex 2",
+      "resultado": null,
+      "texto_redactado": "(213/2026) APROVAR la refosa de l’annex 1 (fitxes de llocs de treball), l’annex 2",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.13,
+      "impacto": 1,
+      "confianza_min": 0.82,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#16",
+      "sesion_id": "2026-11-27",
+      "orden": 16,
+      "titulo": "(20260084) DOTAR i HABILITAR al pressupost de 2026 de l’Institut Municipal del",
+      "resultado": null,
+      "texto_redactado": "(20260084) DOTAR i HABILITAR al pressupost de 2026 de l’Institut Municipal del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.31,
+      "impacto": 2,
+      "confianza_min": 0.38,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#17",
+      "sesion_id": "2026-11-27",
+      "orden": 17,
+      "titulo": "(20260083) DOTAR els crèdits necessaris a les aplicacions pressupostàries",
+      "resultado": null,
+      "texto_redactado": "(20260083) DOTAR els crèdits necessaris a les aplicacions pressupostàries",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#18",
+      "sesion_id": "2026-11-27",
+      "orden": 18,
+      "titulo": "(FD 2026-11/18) RATIFICAR inicialment la modificació dels estatuts de la Fundació",
+      "resultado": null,
+      "texto_redactado": "(FD 2026-11/18) RATIFICAR inicialment la modificació dels estatuts de la Fundació",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.75,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#19",
+      "sesion_id": "2026-11-27",
+      "orden": 19,
+      "titulo": "(25PL17174) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "resultado": null,
+      "texto_redactado": "(25PL17174) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 1,
+      "confianza_min": 0.58,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#20",
+      "sesion_id": "2026-11-27",
+      "orden": 20,
+      "titulo": "(26PL17204) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "resultado": null,
+      "texto_redactado": "(26PL17204) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 1,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#21",
+      "sesion_id": "2026-11-27",
+      "orden": 21,
+      "titulo": "(24PL17096) DECLARAR la caducitat, de conformitat amb l’article 95.1 de la Llei",
+      "resultado": null,
+      "texto_redactado": "(24PL17096) DECLARAR la caducitat, de conformitat amb l’article 95.1 de la Llei",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 2,
+      "confianza_min": 0.42,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#22",
+      "sesion_id": "2026-11-27",
+      "orden": 22,
+      "titulo": "(10PL15804) DECLARAR sense efecte la tramitació del Pla de millora urbana en la",
+      "resultado": null,
+      "texto_redactado": "(10PL15804) DECLARAR sense efecte la tramitació del Pla de millora urbana en la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.34,
+      "impacto": 3,
+      "confianza_min": 0.24,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#23",
+      "sesion_id": "2026-11-27",
+      "orden": 23,
+      "titulo": "(24PL17047) APROVAR provisionalment, de conformitat amb l'article 66.3 de la",
+      "resultado": null,
+      "texto_redactado": "(24PL17047) APROVAR provisionalment, de conformitat amb l'article 66.3 de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 1,
+      "confianza_min": 0.43,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#24",
+      "sesion_id": "2026-11-27",
+      "orden": 24,
+      "titulo": "(26PL17187) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "resultado": null,
+      "texto_redactado": "(26PL17187) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 1,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#25",
+      "sesion_id": "2026-11-27",
+      "orden": 25,
+      "titulo": "(26PL17196) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "resultado": null,
+      "texto_redactado": "(26PL17196) APROVAR definitivament, de conformitat amb l'article 68.1.c) de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 1,
+      "confianza_min": 0.47,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#26",
+      "sesion_id": "2026-11-27",
+      "orden": 26,
+      "titulo": "(26PL17207) APROVAR provisionalment, de conformitat amb l'article 66.3 de la",
+      "resultado": null,
+      "texto_redactado": "(26PL17207) APROVAR provisionalment, de conformitat amb l'article 66.3 de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#27",
+      "sesion_id": "2026-11-27",
+      "orden": 27,
+      "titulo": "(12PL16032) DECLARAR sense efecte la tramitació del Pla especial urbanístic per a",
+      "resultado": null,
+      "texto_redactado": "(12PL16032) DECLARAR sense efecte la tramitació del Pla especial urbanístic per a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    },
+    {
+      "id": "2026-11-27#28",
+      "sesion_id": "2026-11-27",
+      "orden": 28,
+      "titulo": "(15PL16363) DECLARAR sense efecte la tramitació del Pla especial urbanístic per a",
+      "resultado": null,
+      "texto_redactado": "(15PL16363) DECLARAR sense efecte la tramitació del Pla especial urbanístic per a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.29,
+      "impacto": 2,
+      "confianza_min": 0.16,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:22.903Z"
+      }
+    }
+  ]
+}

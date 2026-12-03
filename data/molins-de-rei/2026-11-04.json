@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "molins-de-rei",
+    "nombre": "Molins de Rei",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "812340003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-04",
+    "municipio_id": "molins-de-rei",
+    "fecha": "2026-11-04",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/812340003/2026/52cc4bd0-a652-4420-9e6b-1e9f33419116/ACTA_PLE_13_2026%20(SIGNADA).pdf",
+    "hash_contenido": "43d8bf01a86fe2a4fd91e635dd4249b9960d23984a07a4f45b11ea0f5775b5f0",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-03T05:37:48.332Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-04#1",
+      "sesion_id": "2026-11-04",
+      "orden": 1,
+      "titulo": "Secretaria 13/2026/PLE 4 de novembre de 2026",
+      "resultado": null,
+      "texto_redactado": "Secretaria 13/2026/PLE 4 de novembre de 2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 1,
+      "confianza_min": 0.67,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:48.332Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "cambrils",
+    "nombre": "Cambrils",
+    "provincia": "Tarragona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "4303850006",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "cambrils",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/4303850006/2026/9d44d773-2b0a-4f98-ae1e-8587bfc92765/12_Ple_extraordinari_02.11.26.pdf",
+    "hash_contenido": "b864d1c3478ad1fe5e4bd33b0f36f7c7d7df51024487283356765dfccc537ecb",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-03T05:37:20.912Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "Sorteig dels membres de les meses electorals de les properes eleccions a",
+      "resultado": null,
+      "texto_redactado": "Sorteig dels membres de les meses electorals de les properes eleccions a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 3,
+      "confianza_min": 0.05,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#2",
+      "sesion_id": "2026-11-02",
+      "orden": 2,
+      "titulo": "Presa de coneixement del decret d’alcaldia de data 28 d’octubre de 2026 de",
+      "resultado": null,
+      "texto_redactado": "Presa de coneixement del decret d’alcaldia de data 28 d’octubre de 2026 de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#3",
+      "sesion_id": "2026-11-02",
+      "orden": 3,
+      "titulo": "Aprovació de l’acta del Ple ordinari del dia 25 de setembre de 2026.",
+      "resultado": null,
+      "texto_redactado": "Aprovació de l’acta del Ple ordinari del dia 25 de setembre de 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#4",
+      "sesion_id": "2026-11-02",
+      "orden": 4,
+      "titulo": "Aprovació de la subscripció del conveni de col·laboració entre",
+      "resultado": null,
+      "texto_redactado": "Aprovació de la subscripció del conveni de col·laboració entre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 1,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#5",
+      "sesion_id": "2026-11-02",
+      "orden": 5,
+      "titulo": "Aprovació de l’addenda al conveni de col·laboració per a la promoció",
+      "resultado": null,
+      "texto_redactado": "Aprovació de l’addenda al conveni de col·laboració per a la promoció",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#6",
+      "sesion_id": "2026-11-02",
+      "orden": 6,
+      "titulo": "Aprovació de les Distincions Honorífiques municipals de l’any 2026.",
+      "resultado": null,
+      "texto_redactado": "Aprovació de les Distincions Honorífiques municipals de l’any 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 1,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#7",
+      "sesion_id": "2026-11-02",
+      "orden": 7,
+      "titulo": "JUTJAT DE PAU DE CAMBRILS",
+      "resultado": null,
+      "texto_redactado": "JUTJAT DE PAU DE CAMBRILS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.62,
+      "impacto": 2,
+      "confianza_min": 0.04,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#8",
+      "sesion_id": "2026-11-02",
+      "orden": 8,
+      "titulo": "Declaració del compromís de destinar el superàvit pressupostari obtingut",
+      "resultado": null,
+      "texto_redactado": "Declaració del compromís de destinar el superàvit pressupostari obtingut",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.35,
+      "impacto": 2,
+      "confianza_min": 0.12,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#9",
+      "sesion_id": "2026-11-02",
+      "orden": 9,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 48/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 48/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#10",
+      "sesion_id": "2026-11-02",
+      "orden": 10,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 53/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 53/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.43,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#11",
+      "sesion_id": "2026-11-02",
+      "orden": 11,
+      "titulo": "Examinades les dues candidatures del Sr. [NOMBRE] i el Sr. Xavier",
+      "resultado": null,
+      "texto_redactado": "Examinades les dues candidatures del Sr. [NOMBRE] i el Sr. Xavier",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.11,
+      "impacto": 1,
+      "confianza_min": 0.95,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#12",
+      "sesion_id": "2026-11-02",
+      "orden": 12,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 39/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 39/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.42,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#13",
+      "sesion_id": "2026-11-02",
+      "orden": 13,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 41/2026",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 41/2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#14",
+      "sesion_id": "2026-11-02",
+      "orden": 14,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 42/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 42/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.31,
+      "impacto": 2,
+      "confianza_min": 0.41,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#15",
+      "sesion_id": "2026-11-02",
+      "orden": 15,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 44/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 44/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.31,
+      "impacto": 2,
+      "confianza_min": 0.44,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#16",
+      "sesion_id": "2026-11-02",
+      "orden": 16,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 47/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 47/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#17",
+      "sesion_id": "2026-11-02",
+      "orden": 17,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 54/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 54/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#18",
+      "sesion_id": "2026-11-02",
+      "orden": 18,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 50/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 50/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 2,
+      "confianza_min": 0.59,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#19",
+      "sesion_id": "2026-11-02",
+      "orden": 19,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 52/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 52/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.47,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#20",
+      "sesion_id": "2026-11-02",
+      "orden": 20,
+      "titulo": "Aprovació inicial de l’expedient de modificació de crèdits núm. 56/2026 del",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l’expedient de modificació de crèdits núm. 56/2026 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#21",
+      "sesion_id": "2026-11-02",
+      "orden": 21,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits corresponent a",
+      "resultado": null,
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits corresponent a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.55,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#22",
+      "sesion_id": "2026-11-02",
+      "orden": 22,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits corresponent a",
+      "resultado": null,
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits corresponent a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    },
+    {
+      "id": "2026-11-02#23",
+      "sesion_id": "2026-11-02",
+      "orden": 23,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits corresponent a",
+      "resultado": null,
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits corresponent a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:20.912Z"
+      }
+    }
+  ]
+}

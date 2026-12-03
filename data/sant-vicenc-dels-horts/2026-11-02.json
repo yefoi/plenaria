@@ -20,7 +20,7 @@
     "fuente_url": "https://media.seu-e.cat/acteca/826340003/2026/17579f28-cd3f-4b66-afc9-a63a36165043/Acta%20Ple%20extraordinari_2.11.2026.pdf",
     "hash_contenido": "f221d4de30916643c6cc8ecb30f3a64eb453cc686394407e27ae51353a20174c",
     "estado_ingesta": "segmentacion_pobre",
-    "actualizada_en": "2026-12-02T00:01:58.681Z"
+    "actualizada_en": "2026-12-03T05:37:37.031Z"
   },
   "puntos": [
     {
@@ -32,13 +32,20 @@
       "texto_redactado": "1. SECRETARIA GENERAL, GESTIÓ ADMINISTRATIVA I ASSESSORIA",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.82,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:37.031Z"
+      }
     }
   ]
 }

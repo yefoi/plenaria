@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "roda-de-bera",
+    "nombre": "Roda de Berà",
+    "provincia": "Tarragona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "4313100000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-26",
+    "municipio_id": "roda-de-bera",
+    "fecha": "2026-11-26",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/4313100000/2026/b05bb5e7-dd69-4e2a-afc6-b9a3a5b76dfd/20261123_Acta_Acta%20ple_ACTA%20DEL%20PLE%202026-0010%20[Acta%20sessi%f3%20PLE%2010_2026%20de%20data%202.11.2026].pdf",
+    "hash_contenido": "e056687d404b60f640ef6f3a210fb76810048ac026b0e9deb3d128cf69d6704f",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-03T05:27:15.457Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-26#1",
+      "sesion_id": "2026-11-26",
+      "orden": 1,
+      "titulo": "ACTA Expedient núm. Òrgan col·legiat PL/2026/10 El ple",
+      "resultado": null,
+      "texto_redactado": "ACTA Expedient núm. Òrgan col·legiat PL/2026/10 El ple",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

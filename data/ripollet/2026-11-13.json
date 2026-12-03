@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "ripollet",
+    "nombre": "Ripollet",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "818030008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-13",
+    "municipio_id": "ripollet",
+    "fecha": "2026-11-13",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/818030008/2026/7fa9f4c6-8fcb-49fc-93e7-dca48cc1853f/Ple%20131126pdf.pdf",
+    "hash_contenido": "2e5814c370015a09d48c6b98f06c505ddb4742ed4a68fa72f54104e0aaeee772",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-03T05:37:46.874Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-13#1",
+      "sesion_id": "2026-11-13",
+      "orden": 1,
+      "titulo": "Aprovació inicial del Pressupost General per a l'exercici 2027. Exp.",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial del Pressupost General per a l'exercici 2027. Exp.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.7,
+      "impacto": 4,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#2",
+      "sesion_id": "2026-11-13",
+      "orden": 2,
+      "titulo": "Aprovació inicial de la modificació de crèdit núm. 22/2026, en la",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de la modificació de crèdit núm. 22/2026, en la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.29,
+      "impacto": 1,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#3",
+      "sesion_id": "2026-11-13",
+      "orden": 3,
+      "titulo": "Taxes, preus públics i altres ingressos 12.198.267,47",
+      "resultado": null,
+      "texto_redactado": "Taxes, preus públics i altres ingressos 12.198.267,47",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.64,
+      "impacto": 4,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#4",
+      "sesion_id": "2026-11-13",
+      "orden": 4,
+      "titulo": "Transferències corrents 22.033.822,78",
+      "resultado": null,
+      "texto_redactado": "Transferències corrents 22.033.822,78",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.31,
+      "impacto": 4,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#5",
+      "sesion_id": "2026-11-13",
+      "orden": 5,
+      "titulo": "Ingressos patrimonials 541.240,00",
+      "resultado": null,
+      "texto_redactado": "Ingressos patrimonials 541.240,00",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#6",
+      "sesion_id": "2026-11-13",
+      "orden": 6,
+      "titulo": "Alienació d'inversions reals -",
+      "resultado": null,
+      "texto_redactado": "Alienació d'inversions reals -",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 2,
+      "confianza_min": 0.32,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#7",
+      "sesion_id": "2026-11-13",
+      "orden": 7,
+      "titulo": "Transferències de capital 237.820,00",
+      "resultado": null,
+      "texto_redactado": "Transferències de capital 237.820,00",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.31,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#8",
+      "sesion_id": "2026-11-13",
+      "orden": 8,
+      "titulo": "Actius financers 25.000,00",
+      "resultado": null,
+      "texto_redactado": "Actius financers 25.000,00",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 3,
+      "confianza_min": 0.11,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    },
+    {
+      "id": "2026-11-13#9",
+      "sesion_id": "2026-11-13",
+      "orden": 9,
+      "titulo": "Passius financers 1.870.364,08",
+      "resultado": null,
+      "texto_redactado": "Passius financers 1.870.364,08",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 4,
+      "confianza_min": 0.19,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:46.874Z"
+      }
+    }
+  ]
+}

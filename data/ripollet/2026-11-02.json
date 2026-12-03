@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "ripollet",
+    "nombre": "Ripollet",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "818030008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "ripollet",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/818030008/2026/248ee8c5-631c-4128-b4b9-2fa983595908/Ple%20021126.pdf",
+    "hash_contenido": "2e255cf336455416ad8e2bb2f77d3aaf0404ef78ddc314bbd45b73d878490c20",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-03T05:13:56.046Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1.- Sorteig públic per a la designació de les persones membres titulars i",
+      "resultado": null,
+      "texto_redactado": "1.- Sorteig públic per a la designació de les persones membres titulars i",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

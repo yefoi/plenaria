@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "esplugues-de-llobregat",
+    "nombre": "Esplugues de Llobregat",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "807710007",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "esplugues-de-llobregat",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/807710007/2026/b22a2b2c-a885-462a-849f-3b43bc23b43c/Acta%20Ple%20extraordinari%2002-11-2026.pdf",
+    "hash_contenido": "8706f0d822b41587d064d92179ec5dcd3b77c27540bf1d44f844c871575fcb7e",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-03T05:37:42.592Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "El sorteig serà realitzat de forma digital mitjançant programari elector que",
+      "resultado": null,
+      "texto_redactado": "El sorteig serà realitzat de forma digital mitjançant programari elector que",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.73,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:42.592Z"
+      }
+    },
+    {
+      "id": "2026-11-02#2",
+      "sesion_id": "2026-11-02",
+      "orden": 2,
+      "titulo": "Els números extrets seran utilitzats de la mateixa forma en la totalitat de",
+      "resultado": null,
+      "texto_redactado": "Els números extrets seran utilitzats de la mateixa forma en la totalitat de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 1,
+      "confianza_min": 0.81,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0,google/gemini-3.8-flash) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:37:42.592Z"
+      }
+    }
+  ]
+}

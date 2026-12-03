@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "santa-cristina-daro",
+    "nombre": "Santa Cristina d'Aro",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1718120002",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "santa-cristina-daro",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1718120002/2026/01ee159d-3917-4298-8f9f-9d68974d1e15/ACTA%20DEL%20PLE%202026-0009%20[12-P03112026%20extraordinari].pdf",
+    "hash_contenido": "9610349815715f5f29c1d48ddb59f39ad9a30e38fdeca028fbf97fc737f101f1",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-03T05:38:06.175Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "1.- PROPOSTA D’APROVACIÓ, SI ESCAU, DEL SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LES",
+      "resultado": null,
+      "texto_redactado": "1.- PROPOSTA D’APROVACIÓ, SI ESCAU, DEL SORTEIG PER A LA DESIGNACIÓ DELS MEMBRES DE LES",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-03T05:38:06.175Z"
+      }
+    }
+  ]
+}
