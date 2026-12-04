@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vic",
+    "nombre": "Vic",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "829810007",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02--21f3d6f4",
+    "municipio_id": "vic",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/829810007/2026/64e87d0c-9bc9-462d-b7c3-38693d252695/PLE_021126.pdf",
+    "hash_contenido": "0a89de637191ef41596f4f82b4b45828f7dd3026d4ab0b6ca199cd7fcc310a10",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:02.001Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02--21f3d6f4#2",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 2,
+      "titulo": "Nínxol 2ª. i 3a. Fila 701,93€",
+      "resultado": null,
+      "texto_redactado": "Nínxol 2ª. i 3a. Fila 701,93€",
+      "importe_eur": 701.93,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.52,
+      "impacto": 2,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#3",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 3,
+      "titulo": "Nínxol 4t i 5ª fila 533,82€",
+      "resultado": null,
+      "texto_redactado": "Nínxol 4t i 5ª fila 533,82€",
+      "importe_eur": 533.82,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.5,
+      "impacto": 2,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#4",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 4,
+      "titulo": "Nínxol 2 a. Fila 2.717,51€",
+      "resultado": null,
+      "texto_redactado": "Nínxol 2 a. Fila 2.717,51€",
+      "importe_eur": 2717.51,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.44,
+      "impacto": 3,
+      "confianza_min": 0.12,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#5",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 5,
+      "titulo": "Columbari 247,43€",
+      "resultado": null,
+      "texto_redactado": "Columbari 247,43€",
+      "importe_eur": 247.43,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.6,
+      "impacto": 2,
+      "confianza_min": 0.58,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#6",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 6,
+      "titulo": "Per poder gaudir de les bonificacions enumerades en els apartats anteriors, els",
+      "resultado": null,
+      "texto_redactado": "Per poder gaudir de les bonificacions enumerades en els apartats anteriors, els",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.6,
+      "impacto": 1,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#7",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 7,
+      "titulo": "Nínxol fila 6a. 585,64€",
+      "resultado": null,
+      "texto_redactado": "Nínxol fila 6a. 585,64€",
+      "importe_eur": 585.64,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.41,
+      "impacto": 2,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#8",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 8,
+      "titulo": "Aquest increment s’aplicarà a la partida pressupostària ÒAplicació adequacions",
+      "resultado": null,
+      "texto_redactado": "Aquest increment s’aplicarà a la partida pressupostària ÒAplicació adequacions",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 2,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    },
+    {
+      "id": "2026-11-02--21f3d6f4#9",
+      "sesion_id": "2026-11-02--21f3d6f4",
+      "orden": 9,
+      "titulo": "En resum, a nivell global, tenint en compte la creació d’aquests tres llocs de treball",
+      "resultado": null,
+      "texto_redactado": "En resum, a nivell global, tenint en compte la creació d’aquests tres llocs de treball",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.45,
+      "impacto": 2,
+      "confianza_min": 0.44,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:02.001Z"
+      }
+    }
+  ]
+}

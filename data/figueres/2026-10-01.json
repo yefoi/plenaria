@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "figueres",
+    "nombre": "Figueres",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1706690004",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-01",
+    "municipio_id": "figueres",
+    "fecha": "2026-10-01",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1706690004/2026/75e8ddb8-9d90-410f-8fe0-a6619341b877/Acta%20del%20Ple%20de%20data%201%20d%27octubre%20de%202026.pdf",
+    "hash_contenido": "5862db7859a5b3efe70dbd8ec9998916e72c7fd13525c7a5b1035928d8157d26",
+    "estado_ingesta": "redactada",
+    "actualizada_en": "2026-12-04T06:05:22.155Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-01#1",
+      "sesion_id": "2026-10-01",
+      "orden": 1,
+      "titulo": "Proposta per donar compte de la renúncia del càrrec de regidora de la",
+      "resultado": null,
+      "texto_redactado": "Proposta per donar compte de la renúncia del càrrec de regidora de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-10-01#2",
+      "sesion_id": "2026-10-01",
+      "orden": 2,
+      "titulo": "Moció del Grup Municipal de La CUP per a la reformulació de les",
+      "resultado": null,
+      "texto_redactado": "Moció del Grup Municipal de La CUP per a la reformulació de les",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-10-01#3",
+      "sesion_id": "2026-10-01",
+      "orden": 3,
+      "titulo": "Moció del Grup Municipal de Junts per Figueres en suport al manifest del",
+      "resultado": null,
+      "texto_redactado": "Moció del Grup Municipal de Junts per Figueres en suport al manifest del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

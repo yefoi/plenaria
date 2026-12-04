@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "calonge-i-sant-antoni",
+    "nombre": "Calonge i Sant Antoni",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1703400000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "calonge-i-sant-antoni",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1703400000/2026/3cb1ab87-5c86-411b-99e2-32fb416c78d1/PE_031126.pdf",
+    "hash_contenido": "2de2f536dfb1185b13a969f8726f097de5b0679fe76f1ceece24bd41e6885732",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-04T06:18:31.237Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "1. PRP2026/972 Aprovació ordenances fiscals 2027 (Exp. 2026/10808)",
+      "resultado": null,
+      "texto_redactado": "1. PRP2026/972 Aprovació ordenances fiscals 2027 (Exp. 2026/10808)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

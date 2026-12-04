@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "roses",
+    "nombre": "Roses",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1715230008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "roses",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1715230008/2026/8f8a0266-92db-4580-a9e6-f16121988967/P02.11.2026.pdf",
+    "hash_contenido": "963af4f6ecac38e4021643300421bb745ea635c12a0dd6bb619af4cb62c408ef",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:05.493Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "El Reial Decret 806/2026, de 5 d’octubre, pel qual és disolt el Congrés dels Diputats",
+      "resultado": null,
+      "texto_redactado": "El Reial Decret 806/2026, de 5 d’octubre, pel qual és disolt el Congrés dels Diputats",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#2",
+      "sesion_id": "2026-11-02",
+      "orden": 2,
+      "titulo": "Llei Orgànica 5/1985, de 19 de juny, de règim electoral general.",
+      "resultado": null,
+      "texto_redactado": "Llei Orgànica 5/1985, de 19 de juny, de règim electoral general.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 4,
+      "confianza_min": 0.58,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#3",
+      "sesion_id": "2026-11-02",
+      "orden": 3,
+      "titulo": "D’acord amb el calendari electoral, els Ajuntaments han de realitzar el sorteig dels",
+      "resultado": null,
+      "texto_redactado": "D’acord amb el calendari electoral, els Ajuntaments han de realitzar el sorteig dels",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 2,
+      "confianza_min": 0.51,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#4",
+      "sesion_id": "2026-11-02",
+      "orden": 4,
+      "titulo": "En data 21 de juny de 2006, aquesta corporació va adquirir un programa informàtic",
+      "resultado": null,
+      "texto_redactado": "En data 21 de juny de 2006, aquesta corporació va adquirir un programa informàtic",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.41,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#5",
+      "sesion_id": "2026-11-02",
+      "orden": 5,
+      "titulo": "Aprovar les condicions reguladores i prescripcions tècniques dels encàrrecs als",
+      "resultado": null,
+      "texto_redactado": "Aprovar les condicions reguladores i prescripcions tècniques dels encàrrecs als",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.33,
+      "impacto": 2,
+      "confianza_min": 0.38,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#6",
+      "sesion_id": "2026-11-02",
+      "orden": 6,
+      "titulo": "Exposar al públic l’aprovació inicial del pressupost general per a l’exercici 2027",
+      "resultado": null,
+      "texto_redactado": "Exposar al públic l’aprovació inicial del pressupost general per a l’exercici 2027",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.4,
+      "impacto": 4,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#7",
+      "sesion_id": "2026-11-02",
+      "orden": 7,
+      "titulo": "Exposar al públic l’aprovació inicial de les bases específiques de subvencions",
+      "resultado": null,
+      "texto_redactado": "Exposar al públic l’aprovació inicial de les bases específiques de subvencions",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 1,
+      "confianza_min": 0.5,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    },
+    {
+      "id": "2026-11-02#8",
+      "sesion_id": "2026-11-02",
+      "orden": 8,
+      "titulo": "Facultar a l’alcaldessa per tal que realitzin tants actes i gestions com calguin per",
+      "resultado": null,
+      "texto_redactado": "Facultar a l’alcaldessa per tal que realitzin tants actes i gestions com calguin per",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:05.493Z"
+      }
+    }
+  ]
+}

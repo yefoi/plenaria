@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sarria-de-ter",
+    "nombre": "Sarrià de Ter",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1718640003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "sarria-de-ter",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1718640003/2026/039a596a-b13c-4ece-a1ca-629e9433f552/Acta%20Ple%2011%2003112026%20extra.pdf",
+    "hash_contenido": "09172b71ba5df265ce16c3278d0e1dba671ec696674fac89fe6749f200f542c0",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-04T06:33:20.956Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "1.0.- Acte públic del sorteig per a la designació dels membres de la Mesa",
+      "resultado": null,
+      "texto_redactado": "1.0.- Acte públic del sorteig per a la designació dels membres de la Mesa",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.06,
+      "impacto": 1,
+      "confianza_min": 0.36,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:20.956Z"
+      }
+    }
+  ]
+}

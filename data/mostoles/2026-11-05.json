@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "mostoles",
+    "nombre": "Móstoles",
+    "provincia": "Madrid",
+    "fuente_tipo": "portal-sesiones",
+    "fuente_config": {
+      "listado_url": "https://www.mostoles.es/es/ayuntamiento/organizacion-municipal-organos-gobierno-personal/plenos-municipales/sesiones-pleno-municipal",
+      "patron_sesion": "sesion-pleno-[^/]+$",
+      "patrones_pdf": [
+        "Acta de Pleno",
+        "Extracto de Pleno"
+      ],
+      "tipo_por_defecto": "ordinaria",
+      "max_sesiones": 3,
+      "idioma": "es"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-05",
+    "municipio_id": "mostoles",
+    "fecha": "2026-11-05",
+    "tipo": "extraordinaria",
+    "fuente_url": "https://www.mostoles.es/es/ayuntamiento/organizacion-municipal-organos-gobierno-personal/plenos-municipales/sesiones-pleno-municipal/sesion-pleno-extraordinario-ayuntamiento-mostoles-05-noviem.ficheros/1505830-Acta%20de%20Pleno%20extraordinario%20y%20urgente%20del%20Ayuntamiento%20de%20M%C3%B3stoles%20del%2005%20de%20noviembre%20de%202026.pdf",
+    "hash_contenido": "f07fc5bdce280b29e808a2a2f61a3d56b215230dd740f03f6bffc13f383ba3f8",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:22.687Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-05#1",
+      "sesion_id": "2026-11-05",
+      "orden": 1,
+      "titulo": "(ASUNTO ÚNICO). - APROBACIÓN DE LA CUENTA GENERAL EJERCICIO 2025.",
+      "resultado": null,
+      "texto_redactado": "(ASUNTO ÚNICO). - APROBACIÓN DE LA CUENTA GENERAL EJERCICIO 2025.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:22.687Z"
+      }
+    }
+  ]
+}

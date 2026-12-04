@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "calonge-i-sant-antoni",
+    "nombre": "Calonge i Sant Antoni",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1703400000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-19",
+    "municipio_id": "calonge-i-sant-antoni",
+    "fecha": "2026-11-19",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1703400000/2026/11f95383-1898-4de0-a90e-0ef4f5b2e921/PE_191126.pdf",
+    "hash_contenido": "0c59fc3f2332683a9bbf70ef6ce5a7327e4f79e3ab11f523c2ecc01401dc5fde",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:12.299Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-19#1",
+      "sesion_id": "2026-11-19",
+      "orden": 1,
+      "titulo": "PRP2026/997 Aprovació del pressupost general 2027 (Exp. 2026/5791) SECRETARIA GENERAL",
+      "resultado": null,
+      "texto_redactado": "PRP2026/997 Aprovació del pressupost general 2027 (Exp. 2026/5791) SECRETARIA GENERAL",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.81,
+      "impacto": 5,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:12.299Z"
+      }
+    },
+    {
+      "id": "2026-11-19#2",
+      "sesion_id": "2026-11-19",
+      "orden": 2,
+      "titulo": "PRP2026/1000 Donar compte al Ple de la Resolució d'Alcaldia 2026/5797 per la qual es",
+      "resultado": null,
+      "texto_redactado": "PRP2026/1000 Donar compte al Ple de la Resolució d'Alcaldia 2026/5797 per la qual es",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:12.299Z"
+      }
+    },
+    {
+      "id": "2026-11-19#3",
+      "sesion_id": "2026-11-19",
+      "orden": 3,
+      "titulo": "Critica que l'Ajuntament demani préstecs per finançar obres que després no executa. Indica que",
+      "resultado": null,
+      "texto_redactado": "Critica que l'Ajuntament demani préstecs per finançar obres que després no executa. Indica que",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.68,
+      "impacto": 3,
+      "confianza_min": 0.14,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:12.299Z"
+      }
+    },
+    {
+      "id": "2026-11-19#4",
+      "sesion_id": "2026-11-19",
+      "orden": 4,
+      "titulo": "Fa referència a un vídeo publicat a les xarxes socials per un regidor del govern des de la platja",
+      "resultado": null,
+      "texto_redactado": "Fa referència a un vídeo publicat a les xarxes socials per un regidor del govern des de la platja",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:12.299Z"
+      }
+    },
+    {
+      "id": "2026-11-19#5",
+      "sesion_id": "2026-11-19",
+      "orden": 5,
+      "titulo": "Assenyala que es tracta de la principal partida de despesa, amb més de 6,5 milions d'euros",
+      "resultado": null,
+      "texto_redactado": "Assenyala que es tracta de la principal partida de despesa, amb més de 6,5 milions d'euros",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.42,
+      "impacto": 5,
+      "confianza_min": 0.72,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:12.299Z"
+      }
+    },
+    {
+      "id": "2026-11-19#6",
+      "sesion_id": "2026-11-19",
+      "orden": 6,
+      "titulo": "Qüestiona que el pressupost prevegi més de 500.000 euros per al lloguer de terrenys, edificis,",
+      "resultado": null,
+      "texto_redactado": "Qüestiona que el pressupost prevegi més de 500.000 euros per al lloguer de terrenys, edificis,",
+      "importe_eur": 500000,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.35,
+      "impacto": 4,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:12.299Z"
+      }
+    }
+  ]
+}

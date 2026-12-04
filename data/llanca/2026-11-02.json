@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "llanca",
+    "nombre": "Llançà",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1709260009",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "llanca",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1709260009/2026/6cf63af7-e7c7-4360-a89b-02f7cf5901c8/Acta%20Ple%20extraordinari%2026-06%20de%20data%202-11-2026%20aprovada.pdf",
+    "hash_contenido": "3d1ec91c92e4a562e6f0aa87e74351c63924e192e4fd44dae91b2c5e8484ed1e",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:22.008Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "Expedient 2720/2026. Sorteig de membres de les meses electorals per a",
+      "resultado": null,
+      "texto_redactado": "Expedient 2720/2026. Sorteig de membres de les meses electorals per a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:22.008Z"
+      }
+    }
+  ]
+}

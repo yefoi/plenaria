@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "begues",
+    "nombre": "Begues",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "802070005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-05",
+    "municipio_id": "begues",
+    "fecha": "2026-10-05",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/802070005/2026/e814bc08-0bdf-45af-9166-878e15a768db/ACTA%20PLE%2005102026.pdf",
+    "hash_contenido": "b6e6a58cfdeef9c7bed9aec484a946d2838710c9f7511b12c432034ed471e2d6",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:15.383Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-05#1",
+      "sesion_id": "2026-10-05",
+      "orden": 1,
+      "titulo": "PREGUNTES PRESENTADES PEL GRUP MUNICIPAL CUP- AMUNT SOBRE EL MANTENIMENT DEL CARRIL BICI (R.E. 9848)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTES PRESENTADES PEL GRUP MUNICIPAL CUP- AMUNT SOBRE EL MANTENIMENT DEL CARRIL BICI (R.E. 9848)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "movilidad_trafico"
+      ],
+      "afecta_vecinos_prob": 0.83,
+      "impacto": 2,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#2",
+      "sesion_id": "2026-10-05",
+      "orden": 2,
+      "titulo": "PREC PRESENTAT PEL GRUP MUNICIPAL CUP-AMUNT SOBRE EL MANTENIMENT DE LES VORERES (R.E. 9848)",
+      "resultado": null,
+      "texto_redactado": "PREC PRESENTAT PEL GRUP MUNICIPAL CUP-AMUNT SOBRE EL MANTENIMENT DE LES VORERES (R.E. 9848)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.81,
+      "impacto": 3,
+      "confianza_min": 0.3,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#3",
+      "sesion_id": "2026-10-05",
+      "orden": 3,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL BECP-C SOBRE EL SERVEI DE CONSERGERIA DE LES INSTAL·LACIONS ESPORTIVES (R.E. 9881)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL BECP-C SOBRE EL SERVEI DE CONSERGERIA DE LES INSTAL·LACIONS ESPORTIVES (R.E. 9881)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.57,
+      "impacto": 2,
+      "confianza_min": 0.28,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#4",
+      "sesion_id": "2026-10-05",
+      "orden": 4,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL BECP-C SOBRE EL PLA MUNICIPAL DE PREVENCIÓ D’INCENDIS FORESTALS (R.E. 9881)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL BECP-C SOBRE EL PLA MUNICIPAL DE PREVENCIÓ D’INCENDIS FORESTALS (R.E. 9881)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "seguridad",
+        "medio_ambiente"
+      ],
+      "afecta_vecinos_prob": 0.55,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#5",
+      "sesion_id": "2026-10-05",
+      "orden": 5,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE LES INUNDACIONS EN EPISODIS DE PLUGES (R.E. 9885)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE LES INUNDACIONS EN EPISODIS DE PLUGES (R.E. 9885)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "medio_ambiente",
+        "seguridad"
+      ],
+      "afecta_vecinos_prob": 0.53,
+      "impacto": 2,
+      "confianza_min": 0.22,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#6",
+      "sesion_id": "2026-10-05",
+      "orden": 6,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE LA LLAR D’INFANTS (R.E. 9885)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE LA LLAR D’INFANTS (R.E. 9885)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.61,
+      "impacto": 2,
+      "confianza_min": 0.21,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#7",
+      "sesion_id": "2026-10-05",
+      "orden": 7,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE L’HABITATGE DE LA COSTETA (R.E. 9885)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE L’HABITATGE DE LA COSTETA (R.E. 9885)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.64,
+      "impacto": 2,
+      "confianza_min": 0.22,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#8",
+      "sesion_id": "2026-10-05",
+      "orden": 8,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE TRES PARCEL·LES DEL SECTOR SANTA EULÀLIA (R.E. 9885)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE TRES PARCEL·LES DEL SECTOR SANTA EULÀLIA (R.E. 9885)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.44,
+      "impacto": 2,
+      "confianza_min": 0.15,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    },
+    {
+      "id": "2026-10-05#9",
+      "sesion_id": "2026-10-05",
+      "orden": 9,
+      "titulo": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE LA PROTECTORA D’ANIMALS (R.E. 9885)",
+      "resultado": null,
+      "texto_redactado": "PREGUNTA PRESENTADA PEL GRUP MUNICIPAL ERC-AM SOBRE LA PROTECTORA D’ANIMALS (R.E. 9885)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.41,
+      "impacto": 2,
+      "confianza_min": 0.47,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:15.383Z"
+      }
+    }
+  ]
+}

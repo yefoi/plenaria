@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vallirana",
+    "nombre": "Vallirana",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "829560009",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-29",
+    "municipio_id": "vallirana",
+    "fecha": "2026-10-29",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/829560009/2026/d353a99c-cc5c-46ce-b6e5-14c309504f73/Acta%20Ple%2029.10.2026.pdf",
+    "hash_contenido": "4d64d781a0fbabc6109cd597563eb0210ba0e37f4e509620e4090382034c6cb2",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:10.616Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-29#1",
+      "sesion_id": "2026-10-29",
+      "orden": 1,
+      "titulo": "Aprovació de l'acta de la sessió anterior Ple 24.09.2026",
+      "resultado": null,
+      "texto_redactado": "Aprovació de l'acta de la sessió anterior Ple 24.09.2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#2",
+      "sesion_id": "2026-10-29",
+      "orden": 2,
+      "titulo": "Expedient 672/2026. Aprovar el reconeixement extrajudicial de crèdit de les",
+      "resultado": null,
+      "texto_redactado": "Expedient 672/2026. Aprovar el reconeixement extrajudicial de crèdit de les",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 2,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#3",
+      "sesion_id": "2026-10-29",
+      "orden": 3,
+      "titulo": "El dia 19 de maig de 2026 el secretari emet un l’informe jurídic en què hi ha les següents",
+      "resultado": null,
+      "texto_redactado": "El dia 19 de maig de 2026 el secretari emet un l’informe jurídic en què hi ha les següents",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#4",
+      "sesion_id": "2026-10-29",
+      "orden": 4,
+      "titulo": "En data 26 d’agost de 2026 la interventora emet un informe d’omissió de la fiscalització",
+      "resultado": null,
+      "texto_redactado": "En data 26 d’agost de 2026 la interventora emet un informe d’omissió de la fiscalització",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#5",
+      "sesion_id": "2026-10-29",
+      "orden": 5,
+      "titulo": "Expedient 5009/2026. Aprovar provisionalment la modificació de l’ordenança",
+      "resultado": null,
+      "texto_redactado": "Expedient 5009/2026. Aprovar provisionalment la modificació de l’ordenança",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.52,
+      "impacto": 2,
+      "confianza_min": 0.14,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#6",
+      "sesion_id": "2026-10-29",
+      "orden": 6,
+      "titulo": "A l'autoliquidació o declaració esmentada s'hi adjuntaran els documents on hi constin",
+      "resultado": null,
+      "texto_redactado": "A l'autoliquidació o declaració esmentada s'hi adjuntaran els documents on hi constin",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.33,
+      "impacto": 1,
+      "confianza_min": 0.72,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#7",
+      "sesion_id": "2026-10-29",
+      "orden": 7,
+      "titulo": "L'autoliquidació o declaració haurà de ser presentada en els següents terminis, des",
+      "resultado": null,
+      "texto_redactado": "L'autoliquidació o declaració haurà de ser presentada en els següents terminis, des",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.6,
+      "impacto": 1,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#8",
+      "sesion_id": "2026-10-29",
+      "orden": 8,
+      "titulo": "Independentment del que es disposa en l'apartat primer d'aquest article, també estan",
+      "resultado": null,
+      "texto_redactado": "Independentment del que es disposa en l'apartat primer d'aquest article, també estan",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 1,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#9",
+      "sesion_id": "2026-10-29",
+      "orden": 9,
+      "titulo": "El Registre de la Propietat no practicarà la inscripció corresponent de cap document",
+      "resultado": null,
+      "texto_redactado": "El Registre de la Propietat no practicarà la inscripció corresponent de cap document",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.37,
+      "impacto": 2,
+      "confianza_min": 0.04,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#10",
+      "sesion_id": "2026-10-29",
+      "orden": 10,
+      "titulo": "Els notaris per tal de donar compliment a l'obligació de comunicar a l'Ajuntament una",
+      "resultado": null,
+      "texto_redactado": "Els notaris per tal de donar compliment a l'obligació de comunicar a l'Ajuntament una",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 1,
+      "confianza_min": 0.46,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#11",
+      "sesion_id": "2026-10-29",
+      "orden": 11,
+      "titulo": "Donar compte de les Juntes de Govern Local de data 3 de setembre a 1",
+      "resultado": null,
+      "texto_redactado": "Donar compte de les Juntes de Govern Local de data 3 de setembre a 1",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.77,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    },
+    {
+      "id": "2026-10-29#12",
+      "sesion_id": "2026-10-29",
+      "orden": 12,
+      "titulo": "Donar compte de les Resolucions de 16 de setembre a 15 d´octubre de 2026 i",
+      "resultado": null,
+      "texto_redactado": "Donar compte de les Resolucions de 16 de setembre a 15 d´octubre de 2026 i",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.67,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:10.615Z"
+      }
+    }
+  ]
+}

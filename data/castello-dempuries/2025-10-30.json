@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "castello-dempuries",
+    "nombre": "Castelló d'Empúries",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1704700000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2025-10-30",
+    "municipio_id": "castello-dempuries",
+    "fecha": "2025-10-30",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1704700000/2025/bb5f533f-b7e1-4c1e-b571-734a88d41739/08-25.%20ACTA%20PLE%20EXTRAORDINARI%2030-10-25%20-SIG.pdf",
+    "hash_contenido": "1eb6ee9bff4bf8ccfca5e5a682edff233384051e5ed2ba70c7d10aedefd18901",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-04T06:33:11.215Z"
+  },
+  "puntos": [
+    {
+      "id": "2025-10-30#1",
+      "sesion_id": "2025-10-30",
+      "orden": 1,
+      "titulo": "Donar compte del 3er trimestre d’execució, PMP i morositat de l’exercici 2025",
+      "resultado": null,
+      "texto_redactado": "Donar compte del 3er trimestre d’execució, PMP i morositat de l’exercici 2025",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.94,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:11.215Z"
+      }
+    },
+    {
+      "id": "2025-10-30#2",
+      "sesion_id": "2025-10-30",
+      "orden": 2,
+      "titulo": "Donar compte de l’acord de Junta de Govern Local, d’aprovació línies fonamentals",
+      "resultado": null,
+      "texto_redactado": "Donar compte de l’acord de Junta de Govern Local, d’aprovació línies fonamentals",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.51,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:11.215Z"
+      }
+    },
+    {
+      "id": "2025-10-30#3",
+      "sesion_id": "2025-10-30",
+      "orden": 3,
+      "titulo": "Donar compte de la tramesa al MINHAP dels Costos Efectius dels Serveis exercici",
+      "resultado": null,
+      "texto_redactado": "Donar compte de la tramesa al MINHAP dels Costos Efectius dels Serveis exercici",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "servicios_publicos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.71,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:11.215Z"
+      }
+    },
+    {
+      "id": "2025-10-30#4",
+      "sesion_id": "2025-10-30",
+      "orden": 4,
+      "titulo": "Aprovació si s’escau, atorgar subvenció a la Fundació Santa Llúcia – Biomassa",
+      "resultado": null,
+      "texto_redactado": "Aprovació si s’escau, atorgar subvenció a la Fundació Santa Llúcia – Biomassa",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "medio_ambiente"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 2,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:11.215Z"
+      }
+    },
+    {
+      "id": "2025-10-30#5",
+      "sesion_id": "2025-10-30",
+      "orden": 5,
+      "titulo": "Aprovació provisional si s’escau, modificacions ordenances fiscals exercici 2026.",
+      "resultado": null,
+      "texto_redactado": "Aprovació provisional si s’escau, modificacions ordenances fiscals exercici 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.72,
+      "impacto": 4,
+      "confianza_min": 0.25,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-04T06:33:11.215Z"
+      }
+    }
+  ]
+}
