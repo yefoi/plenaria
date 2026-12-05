@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "montcada-i-reixac",
+    "nombre": "Montcada i Reixac",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "812520002",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "montcada-i-reixac",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/812520002/2026/4be23cca-19aa-4c90-86d3-2d0116177f7f/20261102%20Acta%20Ple%20Extraordinari%20Sorteig%20meses.pdf",
+    "hash_contenido": "90497ebb3d9a59e7f3d0a381eb5cc048bb0e7fa3c461885cf170959383945544",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-05T14:57:26.664Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "SPAF1 Document signat electrònicament. Pot verificar-ne la seva autenticitat a https://seu.montcada.cat/validacio amb el CSV 16340462157407625222 1 / 2",
+      "resultado": null,
+      "texto_redactado": "SPAF1 Document signat electrònicament. Pot verificar-ne la seva autenticitat a https://seu.montcada.cat/validacio amb el CSV 16340462157407625222 1 / 2",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.78,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:26.664Z"
+      }
+    }
+  ]
+}

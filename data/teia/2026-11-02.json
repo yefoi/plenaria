@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "teia",
+    "nombre": "Teià",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "828190004",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "teia",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/828190004/2026/2bf6b3bc-7996-4ecd-8056-8230199dcd1f/ACTA%20DEL%20PLE%202026-0008%20[Acta%20Ple%20extraordinari%2002.11.2026].pdf",
+    "hash_contenido": "cadd74173e3ebc23aebdd8918cb33fb55e34c437ad6f692b902c032432eff50e",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-05T14:57:21.961Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1. Realitzar sorteig designació dels membres de les meses electorals, per les",
+      "resultado": null,
+      "texto_redactado": "1. Realitzar sorteig designació dels membres de les meses electorals, per les",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:21.961Z"
+      }
+    }
+  ]
+}

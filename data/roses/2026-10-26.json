@@ -19,8 +19,8 @@
     "tipo": "ordinaria",
     "fuente_url": "https://media.seu-e.cat/acteca/1715230008/2026/d02bacd1-68be-4f32-88dd-f128b63a7887/P%2026.10.2026.pdf",
     "hash_contenido": "9c12b241204b432c4e42f21a2cfa46a7769a0bae7fdf18bb645f2c292b6f9e4e",
-    "estado_ingesta": "redactada",
-    "actualizada_en": "2026-12-04T06:06:51.686Z"
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-05T14:57:24.321Z"
   },
   "puntos": [
     {
@@ -32,13 +32,20 @@
       "texto_redactado": "JUSTIFICAR LA URGÈNCIA DE LA INCLUSIÓ AL PLE DE L'APROVACIÓ DE LA",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 1,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:24.321Z"
+      }
     },
     {
       "id": "2026-10-26#2",
@@ -49,13 +56,20 @@
       "texto_redactado": "APROVAR LA MODIFICACIÓ DE CRÈDIT NòMERO 11 DEL PRESSUPOST PER A L’EXERCICI 2026. EXP. 2026/009887 ....................................................................... 18",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 1,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:24.321Z"
+      }
     },
     {
       "id": "2026-10-26#3",
@@ -66,13 +80,20 @@
       "texto_redactado": "JUSTIFICAR LA URGÈNCIA DE LA INCLUSIÓ AL PLE DE L'APROVACIÓ DE FACTURES PER RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT AMB OMISSIÓ DE LA FUNCIÓ INTERVENTORA. EXP. 2026/011181..................................................... 23",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:24.321Z"
+      }
     },
     {
       "id": "2026-10-26#4",
@@ -83,13 +104,20 @@
       "texto_redactado": "APROVAR FACTURES PER RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT AMB OMISSIÓ DE LA FUNCIÓ INTERVENTORA EN EL PRESSUPOST 2026. EXP. 2026/008317 .............................................................................................................. 24",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 2,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:24.321Z"
+      }
     },
     {
       "id": "2026-10-26#5",
@@ -100,13 +128,20 @@
       "texto_redactado": "JUSTIFICAR LA URGÈNCIA DE LA DESESTIMACIÓ DEL RECURSOS D'ALÇADA PRESENTATS PELS LICITADORS EN RELACIÓ AMB EL CONCURS DEL MERCAT DE NO SEDENTARIS DE ROSES. EXP. 2026/011286................................................ 29",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 2,
+      "confianza_min": 0.17,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:24.321Z"
+      }
     },
     {
       "id": "2026-10-26#6",
@@ -117,13 +152,20 @@
       "texto_redactado": "DESESTIMAR ELS RECURSOS D'ALÇADA PRESENTATS PELS LICITADORS INADMESOS D'ACORD AMB L'ACTA DE LA MESA DE 14 DE JULIOL [MATRÍCULA] L'OBERTURA DEL SOBRE B DEL CONCURS DEL MERCAT DE NO SEDENTARIS DE ROSES. EXP. 2024/010782 .................................................................................. 32",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 2,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:24.321Z"
+      }
     }
   ]
 }

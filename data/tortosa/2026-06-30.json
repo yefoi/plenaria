@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "tortosa",
+    "nombre": "Tortosa",
+    "provincia": "Tarragona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "4315540003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-06-30",
+    "municipio_id": "tortosa",
+    "fecha": "2026-06-30",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/4315540003/2026/6138bb11-b420-4124-9a3d-9a0696ebfd5c/2026-06-30%20Acta%2012%20-%20E%20(dades).pdf",
+    "hash_contenido": "472b928e5659e101cb8cdc7c4591e4048b9e860b75fa8acdc6c1d492fa22f59e",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-05T14:57:27.425Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-06-30#1",
+      "sesion_id": "2026-06-30",
+      "orden": 1,
+      "titulo": "41.460,08 euros a compensar resultats negatius d’exercicis anteriors.",
+      "resultado": null,
+      "texto_redactado": "41.460,08 euros a compensar resultats negatius d’exercicis anteriors.",
+      "importe_eur": 41460.08,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 2,
+      "confianza_min": 0.04,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:27.425Z"
+      }
+    }
+  ]
+}

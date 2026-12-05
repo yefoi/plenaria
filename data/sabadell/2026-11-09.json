@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sabadell",
+    "nombre": "Sabadell",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "818780001",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-09",
+    "municipio_id": "sabadell",
+    "fecha": "2026-11-09",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/818780001/2026/9ee0d930-0ee1-436f-8837-1bb67bf67c2d/12-2026%20Ple%20extraordinari%202026-11-09.pdf",
+    "hash_contenido": "2b52d7da2eace0a39db2b225e4a3ccd9494f2f7dcd0afdfd3a667789eb60e65e",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-05T14:57:25.979Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-09#1",
+      "sesion_id": "2026-11-09",
+      "orden": 1,
+      "titulo": "Delegació de competències del Ple a la Junta de Govern Local, pels successius",
+      "resultado": null,
+      "texto_redactado": "Delegació de competències del Ple a la Junta de Govern Local, pels successius",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.11,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#2",
+      "sesion_id": "2026-11-09",
+      "orden": 2,
+      "titulo": "Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu",
+      "resultado": null,
+      "texto_redactado": "Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret legislatiu",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.51,
+      "impacto": 4,
+      "confianza_min": 0.17,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#3",
+      "sesion_id": "2026-11-09",
+      "orden": 3,
+      "titulo": "Reglament Orgànic Municipal.",
+      "resultado": null,
+      "texto_redactado": "Reglament Orgànic Municipal.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#4",
+      "sesion_id": "2026-11-09",
+      "orden": 4,
+      "titulo": "Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat",
+      "resultado": null,
+      "texto_redactado": "Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.29,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#5",
+      "sesion_id": "2026-11-09",
+      "orden": 5,
+      "titulo": "L’article 41.1 del Reglament Orgànic Municipal preveu que la delegació d’atribucions a",
+      "resultado": null,
+      "texto_redactado": "L’article 41.1 del Reglament Orgànic Municipal preveu que la delegació d’atribucions a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#6",
+      "sesion_id": "2026-11-09",
+      "orden": 6,
+      "titulo": "L’article 60 del Reglament Orgànic Municipal indica que les competències s’entenen",
+      "resultado": null,
+      "texto_redactado": "L’article 60 del Reglament Orgànic Municipal indica que les competències s’entenen",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.88,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#7",
+      "sesion_id": "2026-11-09",
+      "orden": 7,
+      "titulo": "L’article 51 del Reglament d’organització, funcionament i règim jurídic de les entitats",
+      "resultado": null,
+      "texto_redactado": "L’article 51 del Reglament d’organització, funcionament i règim jurídic de les entitats",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 1,
+      "confianza_min": 0.87,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#8",
+      "sesion_id": "2026-11-09",
+      "orden": 8,
+      "titulo": "L’article 114.1 del Reglament d’organització, funcionament i règim jurídic de les entitats",
+      "resultado": null,
+      "texto_redactado": "L’article 114.1 del Reglament d’organització, funcionament i règim jurídic de les entitats",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#9",
+      "sesion_id": "2026-11-09",
+      "orden": 9,
+      "titulo": "Aquest expedient no està subjecte al règim de fiscalització prèvia en no contenir proposta",
+      "resultado": null,
+      "texto_redactado": "Aquest expedient no està subjecte al règim de fiscalització prèvia en no contenir proposta",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.58,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#10",
+      "sesion_id": "2026-11-09",
+      "orden": 10,
+      "titulo": "L’article 13 del RGS estableix que els plans estratègics de subvenciones i les seves",
+      "resultado": null,
+      "texto_redactado": "L’article 13 del RGS estableix que els plans estratègics de subvenciones i les seves",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#11",
+      "sesion_id": "2026-11-09",
+      "orden": 11,
+      "titulo": "L’article 15 de la llei 19/2014 imposa l’obligació de les Administracions de publicar Una",
+      "resultado": null,
+      "texto_redactado": "L’article 15 de la llei 19/2014 imposa l’obligació de les Administracions de publicar Una",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 2,
+      "confianza_min": 0.5,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#12",
+      "sesion_id": "2026-11-09",
+      "orden": 12,
+      "titulo": "Atesa la seva vinculació amb el Pressupost, és el Ple de la Corporació d’acord amb",
+      "resultado": null,
+      "texto_redactado": "Atesa la seva vinculació amb el Pressupost, és el Ple de la Corporació d’acord amb",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.45,
+      "impacto": 2,
+      "confianza_min": 0.37,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    },
+    {
+      "id": "2026-11-09#13",
+      "sesion_id": "2026-11-09",
+      "orden": 13,
+      "titulo": "Aquest acte està subjecte al règim de control financer permanent amb caràcter previ,",
+      "resultado": null,
+      "texto_redactado": "Aquest acte està subjecte al règim de control financer permanent amb caràcter previ,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:25.979Z"
+      }
+    }
+  ]
+}

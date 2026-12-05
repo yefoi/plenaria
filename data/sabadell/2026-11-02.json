@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sabadell",
+    "nombre": "Sabadell",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "818780001",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "sabadell",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/818780001/2026/b806fd58-3346-4643-aa44-66b2c86b9727/11-2026%20Ple%20extraordinari%202026-11-02.pdf",
+    "hash_contenido": "7185c29118a429941710049b0ec5887c5a0bae040e65ca90680dbf5cb2b487dd",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-05T14:32:39.142Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "CODI DE VERIFICACIÓ ²2X4P151V3F6Z4D3D0TV8h»",
+      "resultado": null,
+      "texto_redactado": "CODI DE VERIFICACIÓ ²2X4P151V3F6Z4D3D0TV8h»",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

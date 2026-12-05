@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "gelida",
+    "nombre": "Gelida",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "809190004",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "gelida",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/809190004/2026/ededffc4-9fd7-42f5-b014-15ead1bbe5df/Ple%20extraordinari%20meses%203%20novembre%202026.pdf",
+    "hash_contenido": "2e7ac969624672f649cc0cc927a8b3a5dd46a4a52a7c1a0cea018c7262abdd84",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-05T14:57:30.185Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "[DIRECCIÓN] -08790 Gelida – Tel. 93 779 00 58 – Fax 93 779 01 00 – e-mail: [EMAIL] – www.gelida.cat ACTA DE SESSIÓ DEL PLE DE L’AJUNTAMENT DE GELIDA",
+      "resultado": null,
+      "texto_redactado": "[DIRECCIÓN] -08790 Gelida – Tel. 93 779 00 58 – Fax 93 779 01 00 – e-mail: [EMAIL] – www.gelida.cat ACTA DE SESSIÓ DEL PLE DE L’AJUNTAMENT DE GELIDA",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 1,
+      "confianza_min": 0.59,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-05T14:57:30.185Z"
+      }
+    }
+  ]
+}
