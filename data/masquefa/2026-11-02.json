@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "masquefa",
+    "nombre": "Masquefa",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "811920002",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "masquefa",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/811920002/2026/82ad1b86-01f6-454e-878d-c8d69d3d6f6c/PE261102.pdf",
+    "hash_contenido": "ba3c48421b03d0dc0032f2ab588c729963c1e9e26d51399083e2d8e31c50b761",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-06T14:30:44.062Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "DOCUMENT ACTA_PLE ÒRGAN SERVEIS DE SUPORT A SECRETARIA EXPEDIENT",
+      "resultado": null,
+      "texto_redactado": "DOCUMENT ACTA_PLE ÒRGAN SERVEIS DE SUPORT A SECRETARIA EXPEDIENT",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

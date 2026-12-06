@@ -20,7 +20,7 @@
     "fuente_url": "https://media.seu-e.cat/acteca/818780001/2026/b806fd58-3346-4643-aa44-66b2c86b9727/11-2026%20Ple%20extraordinari%202026-11-02.pdf",
     "hash_contenido": "7185c29118a429941710049b0ec5887c5a0bae040e65ca90680dbf5cb2b487dd",
     "estado_ingesta": "segmentacion_pobre",
-    "actualizada_en": "2026-12-05T14:32:39.142Z"
+    "actualizada_en": "2026-12-06T15:01:58.155Z"
   },
   "puntos": [
     {
@@ -32,13 +32,20 @@
       "texto_redactado": "CODI DE VERIFICACIÓ ²2X4P151V3F6Z4D3D0TV8h»",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.9,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-06T15:01:58.155Z"
+      }
     }
   ]
 }

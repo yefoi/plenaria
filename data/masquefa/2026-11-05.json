@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "masquefa",
+    "nombre": "Masquefa",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "811920002",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-05",
+    "municipio_id": "masquefa",
+    "fecha": "2026-11-05",
+    "tipo": "extraordinaria_urgente",
+    "fuente_url": "https://media.seu-e.cat/acteca/811920002/2026/22955f27-90c2-4ce1-aaec-025fb09cde4f/PE261105%20urg.pdf",
+    "hash_contenido": "1e5d160074a4c3c88c213941eafb7ffd39f4876339af6b89ab7ca2a59dbab0df",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-06T15:01:54.170Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-05#1",
+      "sesion_id": "2026-11-05",
+      "orden": 1,
+      "titulo": "1.- RATIFICACIO, SI S'ESCAU, DE LA URGÈNCIA",
+      "resultado": null,
+      "texto_redactado": "1.- RATIFICACIO, SI S'ESCAU, DE LA URGÈNCIA",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-06T15:01:54.170Z"
+      }
+    }
+  ]
+}
