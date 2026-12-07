@@ -20,7 +20,7 @@
     "fuente_url": "https://media.seu-e.cat/acteca/811920002/2026/82ad1b86-01f6-454e-878d-c8d69d3d6f6c/PE261102.pdf",
     "hash_contenido": "ba3c48421b03d0dc0032f2ab588c729963c1e9e26d51399083e2d8e31c50b761",
     "estado_ingesta": "segmentacion_pobre",
-    "actualizada_en": "2026-12-06T14:30:44.062Z"
+    "actualizada_en": "2026-12-07T17:35:37.294Z"
   },
   "puntos": [
     {
@@ -32,13 +32,20 @@
       "texto_redactado": "DOCUMENT ACTA_PLE ÒRGAN SERVEIS DE SUPORT A SECRETARIA EXPEDIENT",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
       "afecta_vecinos_prob": null,
       "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-07T17:35:37.294Z"
+      }
     }
   ]
 }
