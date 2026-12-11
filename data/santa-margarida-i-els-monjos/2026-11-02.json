@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "santa-margarida-i-els-monjos",
+    "nombre": "Santa Margarida i els Monjos",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "825150006",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "santa-margarida-i-els-monjos",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/825150006/2026/3916545a-b987-4cba-9d41-3c94618d4387/261102.pdf",
+    "hash_contenido": "50b348bb797d9c99cce2d2d8769fce650cea3982af0cfb0b26722ca0402fabb8",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-11T22:24:16.208Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "ACTA Expedient núm. Òrgan col·legiat PL/2026/8 El ple",
+      "resultado": null,
+      "texto_redactado": "ACTA Expedient núm. Òrgan col·legiat PL/2026/8 El ple",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

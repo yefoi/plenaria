@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-vicenc-de-castellet",
+    "nombre": "Sant Vicenç de Castellet",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "826280001",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-28",
+    "municipio_id": "sant-vicenc-de-castellet",
+    "fecha": "2026-11-28",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/826280001/2026/33326fa7-5280-4a70-9f59-567c69437494/ACTA%20LOPD%20PLE%2011-2026%2028%20OCTUBRE.pdf",
+    "hash_contenido": "045a301e253c4f85a0917ec91bbeb67f4ad1dd702468136a67314a93cf469f02",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-11T22:33:23.079Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-28#1",
+      "sesion_id": "2026-11-28",
+      "orden": 1,
+      "titulo": "APROVACIÓ DE L'ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 30 DE SETEMBRE DE 2026.................................................................................. 3",
+      "resultado": null,
+      "texto_redactado": "APROVACIÓ DE L'ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 30 DE SETEMBRE DE 2026.................................................................................. 3",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.51,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#2",
+      "sesion_id": "2026-11-28",
+      "orden": 2,
+      "titulo": "APROVACIÓ DE L'ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 14 D´OCTUBRE DE 2026 ...................................................................................... 3",
+      "resultado": null,
+      "texto_redactado": "APROVACIÓ DE L'ACTA DE LA SESSIÓ DEL PLE DE L’AJUNTAMENT DEL DIA 14 D´OCTUBRE DE 2026 ...................................................................................... 3",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#3",
+      "sesion_id": "2026-11-28",
+      "orden": 3,
+      "titulo": "Exp. X2026005278",
+      "resultado": null,
+      "texto_redactado": "Exp. X2026005278",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 1,
+      "confianza_min": 0.89,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#4",
+      "sesion_id": "2026-11-28",
+      "orden": 4,
+      "titulo": "Exp. X2026005194 APROVACIÓ DE L’EXPEDIENT DE RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT PER IMPORT DE 53.821,44 €.",
+      "resultado": null,
+      "texto_redactado": "Exp. X2026005194 APROVACIÓ DE L’EXPEDIENT DE RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT PER IMPORT DE 53.821,44 €.",
+      "importe_eur": 53821.44,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 3,
+      "confianza_min": 0.01,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#5",
+      "sesion_id": "2026-11-28",
+      "orden": 5,
+      "titulo": "Exp. X2026005070. APROVACIÓ DE LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR NECESSITATS DE PERSONAL TEMPORAL, EN LA CATEGORIA DE TÈCNIC/A AUXILIAR DE BIBLIOTEQUES,",
+      "resultado": null,
+      "texto_redactado": "Exp. X2026005070. APROVACIÓ DE LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR NECESSITATS DE PERSONAL TEMPORAL, EN LA CATEGORIA DE TÈCNIC/A AUXILIAR DE BIBLIOTEQUES,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 3,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#6",
+      "sesion_id": "2026-11-28",
+      "orden": 6,
+      "titulo": "Exp. X2026005071. APROVACIÓ DE LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR NECESSITATS DE PERSONAL TEMPORAL, EN LA CATEGORIA DE TÈCNIC/A D’ADMINISTRACIÓ GENERAL,",
+      "resultado": null,
+      "texto_redactado": "Exp. X2026005071. APROVACIÓ DE LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR NECESSITATS DE PERSONAL TEMPORAL, EN LA CATEGORIA DE TÈCNIC/A D’ADMINISTRACIÓ GENERAL,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.29,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#7",
+      "sesion_id": "2026-11-28",
+      "orden": 7,
+      "titulo": "Punto de servicios sociales",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.91,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#8",
+      "sesion_id": "2026-11-28",
+      "orden": 8,
+      "titulo": "Exp. X2025001542 Obres 12/2026 APROVACIÓ DEFINITIVA DE L’ACTUALITZACIÓ DEL PROJECTE EXECUTIU DE CONSOLIDACIÓ DE LES RESTES ARQUEOLOGIQUES DEL CASTELL DE CASTELLET ANTECEDENTS",
+      "resultado": null,
+      "texto_redactado": "Exp. X2025001542 Obres 12/2026 APROVACIÓ DEFINITIVA DE L’ACTUALITZACIÓ DEL PROJECTE EXECUTIU DE CONSOLIDACIÓ DE LES RESTES ARQUEOLOGIQUES DEL CASTELL DE CASTELLET ANTECEDENTS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    },
+    {
+      "id": "2026-11-28#9",
+      "sesion_id": "2026-11-28",
+      "orden": 9,
+      "titulo": "REGIDORIA D’URBANISME APROVACIÓ DE LA COMPRAVENDA DE LA FINCA DE CAL XAPARRO VELL DEL PLA DEL RIU ANTECEDENTS",
+      "resultado": null,
+      "texto_redactado": "REGIDORIA D’URBANISME APROVACIÓ DE LA COMPRAVENDA DE LA FINCA DE CAL XAPARRO VELL DEL PLA DEL RIU ANTECEDENTS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.47,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-11T22:33:23.079Z"
+      }
+    }
+  ]
+}
