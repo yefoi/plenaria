@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "blanes",
+    "nombre": "Blanes",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1702370005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "blanes",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1702370005/2026/90ff5036-66ec-403a-bc99-d9abf64b8f6d/Acta_formalitzada_Ple_021126%20extraordinari.pdf",
+    "hash_contenido": "2b4a93d4005f704edf908448db3b0f7494209eb1677b5a88529f1cc8d09753eb",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-12T20:46:38.574Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "[DIRECCIÓN] - 17300 Blanes - Tel. [TELÉFONO] - Fax [TELÉFONO] - [EMAIL] Document signat electrònicament (Llei 39/2015). L’autenticitat d’aquest document pot ser comprovada mitjançant el codi segur de verificació CSV: 16340407452653416711 a https://www.blanes.cat/validador",
+      "resultado": null,
+      "texto_redactado": "[DIRECCIÓN] - 17300 Blanes - Tel. [TELÉFONO] - Fax [TELÉFONO] - [EMAIL] Document signat electrònicament (Llei 39/2015). L’autenticitat d’aquest document pot ser comprovada mitjançant el codi segur de verificació CSV: 16340407452653416711 a https://www.blanes.cat/validador",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "calella",
+    "nombre": "Calella",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "803510007",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-04",
+    "municipio_id": "calella",
+    "fecha": "2026-11-04",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/803510007/2026/a561f976-2fb3-4a72-b8cb-292230088a75/Acta%20Ple%20extraordinari%20Meses%204%20de%20novembre%20de%202026.pdf",
+    "hash_contenido": "a6a11054b84990e3c170e23af243b6fe159500c18a7ba557ded680eec53d2572",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-12T20:53:25.974Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-04#1",
+      "sesion_id": "2026-11-04",
+      "orden": 1,
+      "titulo": "ACTA Expedient núm. Òrgan col·legiat PLN/2026/10 El ple",
+      "resultado": null,
+      "texto_redactado": "ACTA Expedient núm. Òrgan col·legiat PLN/2026/10 El ple",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

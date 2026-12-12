@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "santa-margarida-de-montbui",
+    "nombre": "Santa Margarida de Montbui",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "825080001",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "santa-margarida-de-montbui",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/825080001/2026/9f99e3c6-0d40-4dc1-af87-c9bcee47b068/ACTA%20PLE%202026-0007.pdf",
+    "hash_contenido": "bfb32f19eab46d35f51ebeb01a4dffb2c9c3ddc38812080b7d4ab162729dcab9",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-12T21:06:30.084Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "26.2 però no la publicitat de les dades resultants dels mateixos, especialment tenint en compte",
+      "resultado": null,
+      "texto_redactado": "26.2 però no la publicitat de les dades resultants dels mateixos, especialment tenint en compte",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

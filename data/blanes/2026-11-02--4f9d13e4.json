@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "blanes",
+    "nombre": "Blanes",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1702370005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02--4f9d13e4",
+    "municipio_id": "blanes",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1702370005/2026/da7822be-8c35-44a6-80d4-ba5f09b4030d/Acta_formalitzada_Ple_ordinari_021126.pdf",
+    "hash_contenido": "2f0cbb42780bf2b71ea2e31179e4ebc1ba811500ee752dcc49cbe78f8f502feb",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-12T21:19:50.964Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02--4f9d13e4#1",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 1,
+      "titulo": "Aprovar les actes corresponents a la sessió ordinària del dia 24 de setembre de 2026 i a la",
+      "resultado": null,
+      "texto_redactado": "Aprovar les actes corresponents a la sessió ordinària del dia 24 de setembre de 2026 i a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#2",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 2,
+      "titulo": "Donar compte de resolucions d’Alcaldia i altres òrgans delegats des del 14 de setembre de 2026 al",
+      "resultado": null,
+      "texto_redactado": "Donar compte de resolucions d’Alcaldia i altres òrgans delegats des del 14 de setembre de 2026 al",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#3",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 3,
+      "titulo": "Donar compte de resolucions de la Junta de Govern Local de les sessions celebrades entre el 14",
+      "resultado": null,
+      "texto_redactado": "Donar compte de resolucions de la Junta de Govern Local de les sessions celebrades entre el 14",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.71,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#4",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 4,
+      "titulo": "Expedient: 2026/[DNI] : Donar compte de les modificacions de crèdit, aprovades per",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Donar compte de les modificacions de crèdit, aprovades per",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.98,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#5",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 5,
+      "titulo": "Expedient: 2026/[DNI] : Donar compte al ple de l’execució pressupostària corresponent al 2",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Donar compte al ple de l’execució pressupostària corresponent al 2",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.98,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#6",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 6,
+      "titulo": "Expedient: 2026/[DNI] : Acord per fixar el calendari de licitació de determinats serveis",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Acord per fixar el calendari de licitació de determinats serveis",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#7",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 7,
+      "titulo": "Expedient: 2026/[DNI] : Modificació de la forma de gestió del servei públic d'escoles bressol",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Modificació de la forma de gestió del servei públic d'escoles bressol",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_publicos",
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.59,
+      "impacto": 4,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#8",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 8,
+      "titulo": "Expedient: 2026/[DNI] : Iniciar i aprovar l’expedient de contractació, i aprovar el Plec de",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Iniciar i aprovar l’expedient de contractació, i aprovar el Plec de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#9",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 9,
+      "titulo": "Expedient: 2026/[DNI] : Iniciar i aprovar l’expedient de contractació, i aprovar el Plec de",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Iniciar i aprovar l’expedient de contractació, i aprovar el Plec de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#10",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 10,
+      "titulo": "Expedient: 2026/[DNI] : Aprovar el reconeixement extrajudicial de crèdits número 14/2026.",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Aprovar el reconeixement extrajudicial de crèdits número 14/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.5,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#11",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 11,
+      "titulo": "Expedient: 2026/[DNI] : Moció presentada pel grup municipal de BECP per reclamar a",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Moció presentada pel grup municipal de BECP per reclamar a",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 1,
+      "confianza_min": 0.94,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#12",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 12,
+      "titulo": "Expedient: 2026/[DNI] : Moció presentada pel grup municipal de la CUP per un acord",
+      "resultado": null,
+      "texto_redactado": "Expedient: 2026/[DNI] : Moció presentada pel grup municipal de la CUP per un acord",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 1,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    },
+    {
+      "id": "2026-11-02--4f9d13e4#13",
+      "sesion_id": "2026-11-02--4f9d13e4",
+      "orden": 13,
+      "titulo": "Precs i preguntes. DESENVOLUPAMENT DE LA SESSIÓ",
+      "resultado": null,
+      "texto_redactado": "Precs i preguntes. DESENVOLUPAMENT DE LA SESSIÓ",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 1,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-12T21:19:50.964Z"
+      }
+    }
+  ]
+}

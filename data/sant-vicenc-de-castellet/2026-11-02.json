@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-vicenc-de-castellet",
+    "nombre": "Sant Vicenç de Castellet",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "826280001",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "sant-vicenc-de-castellet",
+    "fecha": "2026-11-02",
+    "tipo": "extraordinaria_urgente",
+    "fuente_url": "https://media.seu-e.cat/acteca/826280001/2026/2468a8e8-b4df-46cc-a9ac-54aa6d90de40/ACTA%20PLE%2012-2026-%2002.11.2026.pdf",
+    "hash_contenido": "f31c830a55a16e7aa3bd02dffdc749d2652e3ebf24209a48607683eb964fd239",
+    "estado_ingesta": "redactada",
+    "actualizada_en": "2026-12-12T20:49:02.199Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "RATIFICAR EL CARÀCTER D'URGÈNCIA DEL PRESENT PLE",
+      "resultado": null,
+      "texto_redactado": "RATIFICAR EL CARÀCTER D'URGÈNCIA DEL PRESENT PLE",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-11-02#2",
+      "sesion_id": "2026-11-02",
+      "orden": 2,
+      "titulo": "ALCALDIA - PRESIDÈNCIA",
+      "resultado": null,
+      "texto_redactado": "ALCALDIA - PRESIDÈNCIA",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}
