@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "lametlla-de-mar",
+    "nombre": "L'Ametlla de Mar",
+    "provincia": "Tarragona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "4301360009",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "lametlla-de-mar",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/4301360009/2026/23c5553e-75d8-45da-ab04-dfad16e46633/Acta%20Ple%2010_2026%20de%202_11_2026.pdf",
+    "hash_contenido": "7e4553f1d4715c2544ff320435028127549490f90dbfc53e0ef8f3163e0b06eb",
+    "estado_ingesta": "redactada",
+    "actualizada_en": "2026-12-13T20:23:40.440Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "Eva del Amo Galarzo: Excusa la seva absència.",
+      "resultado": null,
+      "texto_redactado": "Eva del Amo Galarzo: Excusa la seva absència.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-11-02#2",
+      "sesion_id": "2026-11-02",
+      "orden": 2,
+      "titulo": "Jordi Martí Bladé: Excussa la seva absència.",
+      "resultado": null,
+      "texto_redactado": "Jordi Martí Bladé: Excussa la seva absència.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

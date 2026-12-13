@@ -20,7 +20,7 @@
     "fuente_url": "https://media.seu-e.cat/acteca/1702370005/2026/90ff5036-66ec-403a-bc99-d9abf64b8f6d/Acta_formalitzada_Ple_021126%20extraordinari.pdf",
     "hash_contenido": "2b4a93d4005f704edf908448db3b0f7494209eb1677b5a88529f1cc8d09753eb",
     "estado_ingesta": "segmentacion_pobre",
-    "actualizada_en": "2026-12-12T20:46:38.574Z"
+    "actualizada_en": "2026-12-13T20:31:45.960Z"
   },
   "puntos": [
     {
@@ -32,13 +32,20 @@
       "texto_redactado": "[DIRECCIÓN] - 17300 Blanes - Tel. [TELÉFONO] - Fax [TELÉFONO] - [EMAIL] Document signat electrònicament (Llei 39/2015). L’autenticitat d’aquest document pot ser comprovada mitjançant el codi segur de verificació CSV: 16340407452653416711 a https://www.blanes.cat/validador",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.8,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-13T20:31:45.960Z"
+      }
     }
   ]
 }
