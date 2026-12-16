@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "toledo",
+    "nombre": "Toledo",
+    "provincia": "Toledo",
+    "fuente_tipo": "pdf-transparencia",
+    "fuente_config": {
+      "listado_url": "https://www.toledo.es/toledo-abierto/transparencia-activa-e-informacion-sobre-la-corporacion-municipal/actas_pleno_ayto/",
+      "patron_pdf": "(^|/)acta[^/]*\\.pdf$",
+      "formato": "auto",
+      "idioma": "es"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-05",
+    "municipio_id": "toledo",
+    "fecha": "2026-10-05",
+    "tipo": "otra",
+    "fuente_url": "https://www.toledo.es/wp-content/uploads/2026/12/acta-sesion-extraord.-y-urgte.-pleno-5-octubre-2026.pdf",
+    "hash_contenido": "775ea734b491c14e78aa1de561b60cd1dd0349e5947c54f0f651139b5b207755",
+    "estado_ingesta": "redactada",
+    "actualizada_en": "2026-12-16T01:46:44.706Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-05#1",
+      "sesion_id": "2026-10-05",
+      "orden": 1,
+      "titulo": "RATIFICACIÓN DE LA URGENCIA DE LA SESIÓN.",
+      "resultado": null,
+      "texto_redactado": "RATIFICACIÓN DE LA URGENCIA DE LA SESIÓN.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-10-05#2",
+      "sesion_id": "2026-10-05",
+      "orden": 2,
+      "titulo": "PROPUESTA DE RECTIFICACIÓN DOCUMENTO INCLUIDO EN EL ACUERDO DE LA SESIÓN ORDINARIA PLENARIA CELEBRADA EL 25 DE SEPTIEMBRE DE 2026: ACUERDO Nº 2.1.11.- “PROPUESTA DE ACUERDO PARA SUSCRIPCIÓN DE CONVENIO CON EL ORGANISMO AUTÓNOMO PROVINCIAL DE GESTIÓN TRIBUTARIA PARA LA REALIZACIÓN DE ACTUACIONES DE RECAUDACIÓN EJECUTIVA”.",
+      "resultado": null,
+      "texto_redactado": "PROPUESTA DE RECTIFICACIÓN DOCUMENTO INCLUIDO EN EL ACUERDO DE LA SESIÓN ORDINARIA PLENARIA CELEBRADA EL 25 DE SEPTIEMBRE DE 2026: ACUERDO Nº 2.1.11.- “PROPUESTA DE ACUERDO PARA SUSCRIPCIÓN DE CONVENIO CON EL ORGANISMO AUTÓNOMO PROVINCIAL DE GESTIÓN TRIBUTARIA PARA LA REALIZACIÓN DE ACTUACIONES DE RECAUDACIÓN EJECUTIVA”.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-10-05#3",
+      "sesion_id": "2026-10-05",
+      "orden": 3,
+      "titulo": "PROPUESTA DE APROBACIÓN INICIAL DEL PLAN PARCIAL DE MEJORA DEL SECTOR EXPANSIÓN DEL POLÍGONO INDUSTRIAL U.U. 25 DEL PGMOU DE TOLEDO.",
+      "resultado": null,
+      "texto_redactado": "PROPUESTA DE APROBACIÓN INICIAL DEL PLAN PARCIAL DE MEJORA DEL SECTOR EXPANSIÓN DEL POLÍGONO INDUSTRIAL U.U. 25 DEL PGMOU DE TOLEDO.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

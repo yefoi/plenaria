@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vila-seca",
+    "nombre": "Vila-seca",
+    "provincia": "Tarragona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "4317110007",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-30",
+    "municipio_id": "vila-seca",
+    "fecha": "2026-10-30",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/4317110007/2026/3b390861-d297-4bd7-9a57-b598e5c8a568/Acta%20Ple%2030-10-2026.pdf",
+    "hash_contenido": "8d0e40348454a5b6a5fc448703fc060d52c291b9f0cbf642a598e25e35fa0f33",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-16T01:25:19.051Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-30#1",
+      "sesion_id": "2026-10-30",
+      "orden": 1,
+      "titulo": "23.1b) del Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei",
+      "resultado": null,
+      "texto_redactado": "23.1b) del Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

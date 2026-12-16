@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "tremp",
+    "nombre": "Tremp",
+    "provincia": "Lleida",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "2523470005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "tremp",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/2523470005/2026/48f444e8-9753-47f8-959c-0b4e865be6b4/PLE%2020261102%20(10)%20signada%20PD.pdf",
+    "hash_contenido": "fcfed517b7f14c39272c2e9b957bb90f8665ddc5b87a25ccffc735f8e6bd72ea",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-16T01:47:15.453Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "EXP. X2026002583. PLE 09/2026 DE 05.10.2026 ORDINARI. APROVACIO DE L'ACTA.-",
+      "resultado": null,
+      "texto_redactado": "EXP. X2026002583. PLE 09/2026 DE 05.10.2026 ORDINARI. APROVACIO DE L'ACTA.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    },
+    {
+      "id": "2026-11-02#2",
+      "sesion_id": "2026-11-02",
+      "orden": 2,
+      "titulo": "DECRETS DE L'ALCALDIA DEL NÚM. 1039 [MATRÍCULA] L'ANY 2026 (115). DONAR COMPTE.-",
+      "resultado": null,
+      "texto_redactado": "DECRETS DE L'ALCALDIA DEL NÚM. 1039 [MATRÍCULA] L'ANY 2026 (115). DONAR COMPTE.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    },
+    {
+      "id": "2026-11-02#3",
+      "sesion_id": "2026-11-02",
+      "orden": 3,
+      "titulo": "EXP. X2026002535. JUNTA DE GOVERN LOCAL 15/2026 DE 05.10.2026 ORDINÀRIA. DONAR COMPTE.-",
+      "resultado": null,
+      "texto_redactado": "EXP. X2026002535. JUNTA DE GOVERN LOCAL 15/2026 DE 05.10.2026 ORDINÀRIA. DONAR COMPTE.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    },
+    {
+      "id": "2026-11-02#4",
+      "sesion_id": "2026-11-02",
+      "orden": 4,
+      "titulo": "EXP. X2026002669. JUNTA DE GOVERN LOCAL 16/2026 DE 19.10.2026 ORDINÀRIA. DONAR COMPTE.-",
+      "resultado": null,
+      "texto_redactado": "EXP. X2026002669. JUNTA DE GOVERN LOCAL 16/2026 DE 19.10.2026 ORDINÀRIA. DONAR COMPTE.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    },
+    {
+      "id": "2026-11-02#5",
+      "sesion_id": "2026-11-02",
+      "orden": 5,
+      "titulo": "EXP. X2025001179. PR.2026/10-042. INFORME 13/2026 DE SINDICATURA DE COMPTES. COMPTE GENERAL DE LES CORPORACIONS LOCALS PER L'EXERCICI 2024. DONAR COMPTE.-",
+      "resultado": null,
+      "texto_redactado": "EXP. X2025001179. PR.2026/10-042. INFORME 13/2026 DE SINDICATURA DE COMPTES. COMPTE GENERAL DE LES CORPORACIONS LOCALS PER L'EXERCICI 2024. DONAR COMPTE.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    },
+    {
+      "id": "2026-11-02#6",
+      "sesion_id": "2026-11-02",
+      "orden": 6,
+      "titulo": "EXP. X2026002320. PR.2026/09-097. CONSTITUCIÓ D'UN DRET REAL DE SUPERFÍCIE SOBRE UNA FINCA MUNICIPAL DESTINAT A LA CONSTRUCCIÓ D'HABITATGES DE PROTECCIÓ OFICIAL. APROVACIÓ INICIAL.-",
+      "resultado": null,
+      "texto_redactado": "EXP. X2026002320. PR.2026/09-097. CONSTITUCIÓ D'UN DRET REAL DE SUPERFÍCIE SOBRE UNA FINCA MUNICIPAL DESTINAT A LA CONSTRUCCIÓ D'HABITATGES DE PROTECCIÓ OFICIAL. APROVACIÓ INICIAL.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.69,
+      "impacto": 3,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    },
+    {
+      "id": "2026-11-02#7",
+      "sesion_id": "2026-11-02",
+      "orden": 7,
+      "titulo": "EXP. X2026002816. MOCIÓ QUE PRESENTEN ELS GRUPS MUNICIPALS DE COMPROMIS PER TREMP, JUNTS PER TREMP, ESQUERRA REPUBLICANA DE CATALUNYA I ARA TREMP PER A DEPENDÈNCIA I LES CURES.- QUÒRUM",
+      "resultado": null,
+      "texto_redactado": "EXP. X2026002816. MOCIÓ QUE PRESENTEN ELS GRUPS MUNICIPALS DE COMPROMIS PER TREMP, JUNTS PER TREMP, ESQUERRA REPUBLICANA DE CATALUNYA I ARA TREMP PER A DEPENDÈNCIA I LES CURES.- QUÒRUM",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos",
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.38,
+      "impacto": 2,
+      "confianza_min": 0.15,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:15.453Z"
+      }
+    }
+  ]
+}

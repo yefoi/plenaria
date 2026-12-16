@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "parets-del-valles",
+    "nombre": "Parets del Vallès",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "815930008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-12",
+    "municipio_id": "parets-del-valles",
+    "fecha": "2026-11-12",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/815930008/2026/600c961a-ef32-4089-9bd5-b1ed2bf45f77/ACTA%20DEL%20PLE%202026-0014%20[Acta%20Ple%20de%20l%27Ajuntament%20extraordinari%2012-11-2026].pdf",
+    "hash_contenido": "2a0dc35acb0810a9a2985d170f0e8c9ffa393b1840f7ff69d4fd49c86b7fe7b2",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-16T01:47:10.258Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-12#1",
+      "sesion_id": "2026-11-12",
+      "orden": 1,
+      "titulo": "Proposta de resolució del grup municipal d’Ara Parets pel Canvi per instar la",
+      "resultado": null,
+      "texto_redactado": "Proposta de resolució del grup municipal d’Ara Parets pel Canvi per instar la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 1,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:10.258Z"
+      }
+    },
+    {
+      "id": "2026-11-12#2",
+      "sesion_id": "2026-11-12",
+      "orden": 2,
+      "titulo": "Proposta de resolució del grup municipal d’Ara Parets pel Canvi per garantir la",
+      "resultado": null,
+      "texto_redactado": "Proposta de resolució del grup municipal d’Ara Parets pel Canvi per garantir la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.29,
+      "impacto": 1,
+      "confianza_min": 0.67,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:10.258Z"
+      }
+    },
+    {
+      "id": "2026-11-12#3",
+      "sesion_id": "2026-11-12",
+      "orden": 3,
+      "titulo": "Proposta de resolució d’Ara Parets pel Canvi per minimitzar l’impacte acústic i de",
+      "resultado": null,
+      "texto_redactado": "Proposta de resolució d’Ara Parets pel Canvi per minimitzar l’impacte acústic i de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "medio_ambiente"
+      ],
+      "afecta_vecinos_prob": 0.61,
+      "impacto": 2,
+      "confianza_min": 0.22,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-16T01:47:10.258Z"
+      }
+    }
+  ]
+}
