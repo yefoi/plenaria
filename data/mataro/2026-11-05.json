@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "mataro",
+    "nombre": "Mataró",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "812130008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-05",
+    "municipio_id": "mataro",
+    "fecha": "2026-11-05",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/812130008/2026/0792c8de-5aa1-4ead-a21a-63f45f919816/20061105_acta2%20(1).signat.df.pdf",
+    "hash_contenido": "e6a43f4fb5a7852629afefe9a940eeae949c62f341262d66bd7c3849edca2ac2",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-17T12:16:24.242Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-05#1",
+      "sesion_id": "2026-11-05",
+      "orden": 1,
+      "titulo": "Aprovació, si s'escau, de l’acta de la sessió ordinària del dia 1-10-2026 i de l’acta de la",
+      "resultado": null,
+      "texto_redactado": "Aprovació, si s'escau, de l’acta de la sessió ordinària del dia 1-10-2026 i de l’acta de la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#2",
+      "sesion_id": "2026-11-05",
+      "orden": 2,
+      "titulo": "DESPATX OFICIAL.-",
+      "resultado": null,
+      "texto_redactado": "DESPATX OFICIAL.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.87,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#3",
+      "sesion_id": "2026-11-05",
+      "orden": 3,
+      "titulo": "Donar compte de l’informe 13/2026 relatiu al Compte General de les corporacions locals de",
+      "resultado": null,
+      "texto_redactado": "Donar compte de l’informe 13/2026 relatiu al Compte General de les corporacions locals de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#4",
+      "sesion_id": "2026-11-05",
+      "orden": 4,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#5",
+      "sesion_id": "2026-11-05",
+      "orden": 5,
+      "titulo": "Aprovació de la cessió del contracte de concessió del servei públic de dos aparcaments",
+      "resultado": null,
+      "texto_redactado": "Aprovació de la cessió del contracte de concessió del servei públic de dos aparcaments",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras",
+        "movilidad_trafico"
+      ],
+      "afecta_vecinos_prob": 0.61,
+      "impacto": 3,
+      "confianza_min": 0.72,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#6",
+      "sesion_id": "2026-11-05",
+      "orden": 6,
+      "titulo": "Aprovar l’extinció del contracte de lloguer del local del [DIRECCIÓN].-",
+      "resultado": null,
+      "texto_redactado": "Aprovar l’extinció del contracte de lloguer del local del [DIRECCIÓN].-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.63,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#7",
+      "sesion_id": "2026-11-05",
+      "orden": 7,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#8",
+      "sesion_id": "2026-11-05",
+      "orden": 8,
+      "titulo": "Aprovació inicial de la modificació de crèdit del pressupost de l'exercici 2026.- CIM D'ECOLOGIA URBANA DIRECCIÓ DE SERVEIS URBANS",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de la modificació de crèdit del pressupost de l'exercici 2026.- CIM D'ECOLOGIA URBANA DIRECCIÓ DE SERVEIS URBANS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#9",
+      "sesion_id": "2026-11-05",
+      "orden": 9,
+      "titulo": "Aprovació de l’addenda de modificació del conveni de col·laboració i d’encàrrec de gestió",
+      "resultado": null,
+      "texto_redactado": "Aprovació de l’addenda de modificació del conveni de col·laboració i d’encàrrec de gestió",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.22,
+      "impacto": 2,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#10",
+      "sesion_id": "2026-11-05",
+      "orden": 10,
+      "titulo": "Aprovació de les tarifes del servei d’auto-taxi per a l’exercici 2027.- CIM DE PLANIFICACIÓ TERRITORIAL, CIUTAT PRÒSPERA I PROMOCIÓ ECONÒMICA DIRECCIÓ D'URBANISME I PLANIFICACIÓ",
+      "resultado": null,
+      "texto_redactado": "Aprovació de les tarifes del servei d’auto-taxi per a l’exercici 2027.- CIM DE PLANIFICACIÓ TERRITORIAL, CIUTAT PRÒSPERA I PROMOCIÓ ECONÒMICA DIRECCIÓ D'URBANISME I PLANIFICACIÓ",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "movilidad_trafico",
+        "servicios_publicos"
+      ],
+      "afecta_vecinos_prob": 0.84,
+      "impacto": 3,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#11",
+      "sesion_id": "2026-11-05",
+      "orden": 11,
+      "titulo": "Aprovació definitiva de la Segona Modificació de l’Estudi de Detall d’ordenació de volums",
+      "resultado": null,
+      "texto_redactado": "Aprovació definitiva de la Segona Modificació de l’Estudi de Detall d’ordenació de volums",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.52,
+      "impacto": 3,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#12",
+      "sesion_id": "2026-11-05",
+      "orden": 12,
+      "titulo": "Aprovació provisional de la Modificació de la Fitxa 48 del Pla Especial d’Equipaments",
+      "resultado": null,
+      "texto_redactado": "Aprovació provisional de la Modificació de la Fitxa 48 del Pla Especial d’Equipaments",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.42,
+      "impacto": 2,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#13",
+      "sesion_id": "2026-11-05",
+      "orden": 13,
+      "titulo": "Proposta de resolució que presenta el grup municipal d’Esquerra Republicana per impulsar",
+      "resultado": null,
+      "texto_redactado": "Proposta de resolució que presenta el grup municipal d’Esquerra Republicana per impulsar",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.23,
+      "impacto": 1,
+      "confianza_min": 0.88,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#14",
+      "sesion_id": "2026-11-05",
+      "orden": 14,
+      "titulo": "Proposta de resolució que presenta el grup municipal de Junts per Mataró per a la",
+      "resultado": null,
+      "texto_redactado": "Proposta de resolució que presenta el grup municipal de Junts per Mataró per a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 1,
+      "confianza_min": 0.91,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#15",
+      "sesion_id": "2026-11-05",
+      "orden": 15,
+      "titulo": "Proposta de resolució que presenta el grup municipal CUP Mataró per tallar d’arrel el",
+      "resultado": null,
+      "texto_redactado": "Proposta de resolució que presenta el grup municipal CUP Mataró per tallar d’arrel el",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.35,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#16",
+      "sesion_id": "2026-11-05",
+      "orden": 16,
+      "titulo": "Pregunta que presenta el grup municipal d’Esquerra Republicana sobre la manca",
+      "resultado": null,
+      "texto_redactado": "Pregunta que presenta el grup municipal d’Esquerra Republicana sobre la manca",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.33,
+      "impacto": 1,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#17",
+      "sesion_id": "2026-11-05",
+      "orden": 17,
+      "titulo": "Pregunta que presenta el grup municipal d’Esquerra Republicana en relació amb la",
+      "resultado": null,
+      "texto_redactado": "Pregunta que presenta el grup municipal d’Esquerra Republicana en relació amb la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.67,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#18",
+      "sesion_id": "2026-11-05",
+      "orden": 18,
+      "titulo": "Pregunta que presenta el grup municipal CUP Mataró en relació a la pèrdua del reforç",
+      "resultado": null,
+      "texto_redactado": "Pregunta que presenta el grup municipal CUP Mataró en relació a la pèrdua del reforç",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.52,
+      "impacto": 2,
+      "confianza_min": 0.2,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#19",
+      "sesion_id": "2026-11-05",
+      "orden": 19,
+      "titulo": "Pregunta que presenta el grup municipal Junts per Mataró sobre el manteniment dels",
+      "resultado": null,
+      "texto_redactado": "Pregunta que presenta el grup municipal Junts per Mataró sobre el manteniment dels",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.55,
+      "impacto": 1,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#20",
+      "sesion_id": "2026-11-05",
+      "orden": 20,
+      "titulo": "Pregunta que presenta el grup municipal Junts per Mataró sobre l’estat de conservació i les",
+      "resultado": null,
+      "texto_redactado": "Pregunta que presenta el grup municipal Junts per Mataró sobre l’estat de conservació i les",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.41,
+      "impacto": 1,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    },
+    {
+      "id": "2026-11-05#21",
+      "sesion_id": "2026-11-05",
+      "orden": 21,
+      "titulo": "Prec que presenta el grup municipal del Partit Popular de Mataró per impulsar un pla",
+      "resultado": null,
+      "texto_redactado": "Prec que presenta el grup municipal del Partit Popular de Mataró per impulsar un pla",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 1,
+      "confianza_min": 0.72,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-17T12:16:24.242Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-pere-de-vilamajor",
+    "nombre": "Sant Pere de Vilamajor",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "823460009",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-04",
+    "municipio_id": "sant-pere-de-vilamajor",
+    "fecha": "2026-11-04",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/823460009/2026/1ab29187-67aa-4cd2-ae88-be6b65c5c955/ACTA%20PLE%20extraordinari%204%20de%20novembre%20de%202026.pdf",
+    "hash_contenido": "a0f5b2d2258b6a6e76fe17984f99736e0f6617b230dea9193ea848669c217f12",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-17T12:15:22.743Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-04#1",
+      "sesion_id": "2026-11-04",
+      "orden": 1,
+      "titulo": "Ajuntament de Sant Pere de Vilamajor ACTA Expedient núm.: Òrgan col·legiat:",
+      "resultado": null,
+      "texto_redactado": "Ajuntament de Sant Pere de Vilamajor ACTA Expedient núm.: Òrgan col·legiat:",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

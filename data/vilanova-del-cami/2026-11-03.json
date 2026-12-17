@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vilanova-del-cami",
+    "nombre": "Vilanova del Camí",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "830200000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "vilanova-del-cami",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/830200000/2026/abd3bdb6-c6d3-4cc1-b5a6-db67e5858c57/ACTA%20PLE%20EXTRAORDINARI%20N%BA.%208%20DEL%2003-11-2026.pdf",
+    "hash_contenido": "de9f34ba04a5c6ff674bf74d91177a589e3d808dea958f9bfd98681803e1525c",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-17T12:01:28.595Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "1.1.- SORTEIG PÚBLIC PER A LA DESIGNACIÓ DE MEMBRES TITULARS I SUPLENTS",
+      "resultado": null,
+      "texto_redactado": "1.1.- SORTEIG PÚBLIC PER A LA DESIGNACIÓ DE MEMBRES TITULARS I SUPLENTS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}
