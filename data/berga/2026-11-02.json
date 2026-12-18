@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "berga",
+    "nombre": "Berga",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "802290004",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "berga",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/802290004/2026/f7c0d726-6b68-4e7f-a28f-4cfb479cbaa4/ACTA%20PL_2026_14%20de%2002-11-26%20-%20Extr.%20sorteig%20eleccions%20ANON.pdf",
+    "hash_contenido": "88cc48f342285523f39c32da342b2ecba046bc04f14f9ec2e5c4952c29a623ca",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-18T11:28:46.328Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1. Expedient 8329/2026. Sorteig dels membres que hauran de composar les meses",
+      "resultado": null,
+      "texto_redactado": "1. Expedient 8329/2026. Sorteig dels membres que hauran de composar les meses",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

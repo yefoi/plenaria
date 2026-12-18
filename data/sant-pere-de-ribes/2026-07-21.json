@@ -19,8 +19,8 @@
     "tipo": "ordinaria",
     "fuente_url": "https://media.seu-e.cat/acteca/823100000/2026/9ef3cc80-f827-4625-89b3-ca3b0ce85f27/acta%20Ple260721%20revisada.docx",
     "hash_contenido": "949552b2d2483b0335e6cf37e76dbd92f71eae0dfc6cbc6281e924eb1c31bf0b",
-    "estado_ingesta": "redactada",
-    "actualizada_en": "2026-12-17T11:54:01.715Z"
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-18T11:54:08.592Z"
   },
   "puntos": [
     {
@@ -32,13 +32,20 @@
       "texto_redactado": "Secretaria. Expedient: 01020108/2026/14 : Donar compte Decrets juny 2026",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
       "afecta_vecinos_prob": null,
       "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "confianza_min": 0.55,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#3",
@@ -49,13 +56,20 @@
       "texto_redactado": "Alcaldia - Presidència. Expedient: 02020118/2026/63: Reconeixement extrajudicial de crèdit per l'aprovació de l'autorització, disposició i obligació reconeguda de la factura de Roger Freixas Boleda",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#4",
@@ -66,13 +80,20 @@
       "texto_redactado": "Alcaldia - Presidència. Expedient: 010303/2026/36: Acord per a l'adhesió de l'Ajuntament de Sant Pere de Ribes al sistema d'adquisició de la central de compres de la Mancomunitat Penedès-Garraf",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 2,
+      "confianza_min": 0.43,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#5",
@@ -83,13 +104,20 @@
       "texto_redactado": "TIC. Expedient: 010303/2022/16: Pròrroga a la contractació centralitzada de serveis de telecomunicacions per part del Consoci Localret.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 3,
+      "confianza_min": 0.16,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#6",
@@ -100,13 +128,20 @@
       "texto_redactado": "Recursos Humans. Expedient: 02020118/2025/234: Convalidar l’omissió de la funció interventora i continuar amb la tramitació de l’expedient 02020118/2025/234 per tal que es puguin aprovar el reconeixement de l’obligació corresponent per extrajudicial de crèdit de la factura Comercial Anyfes SL número codi RCF 12024000869",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.67,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#7",
@@ -117,13 +152,20 @@
       "texto_redactado": "TIC. Expedient: 02020118/2025/122: OFI i Extrajudicial de crèdit aprovació factura número 12023006367 de l'any 2023 Comercial Anyfes, SL.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.7,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#8",
@@ -134,13 +176,20 @@
       "texto_redactado": "Alcaldia - Presidència. Expedient: 01020104/2026/2: Actualització de representants de la Corporació en tota mena d’Òrgans col·legiats en que hagi d’estar representada. Actualització maig 2026",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 1,
+      "confianza_min": 0.88,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#9",
@@ -151,13 +200,20 @@
       "texto_redactado": "Recursos Humans. Expedient: 02020118/2026/64: Aprovar l’autorització, disposició i el reconeixement de l’obligació, per extrajudicial de crèdit de l’obligació de les factures dels tercers: ARC DESPATX D’ADVOCATS I CONSULTORS, SLP I PROCURADORIA ROMEU-RIBAS, SCP.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.09,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#10",
@@ -168,13 +224,20 @@
       "texto_redactado": "Recursos Humans. Expedient: 01060102/2026/2 : Aprovació modificació plantilla Juliol 2026.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#11",
@@ -185,13 +248,21 @@
       "texto_redactado": "Territori. Expedient: 130601/2026/1: Aprovació inicial actualització pla municipal de prevenció d’incendis forestals (PPI) 2026-2031",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "seguridad",
+        "medio_ambiente"
+      ],
+      "afecta_vecinos_prob": 0.43,
+      "impacto": 4,
+      "confianza_min": 0.38,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#12",
@@ -202,13 +273,20 @@
       "texto_redactado": "Territori. Expedient: 02020118/2026/65: Aprovar l’autorització, disposició i el reconeixement de l’obligació, per extrajudicial de crèdit de l'obligació de la factura 12025003737 emesa per AUTOPLAMEC, S.L., i de les factures 12025004067, 12025004068, 12025004204 i 12025005534 emeses per PROCURADURIA ROMEU-RIBAS, SCP.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 1,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#13",
@@ -219,13 +297,22 @@
       "texto_redactado": "Territori. Expedient: 010303/2025/5: Adhesió de l'Ajuntament de Sant Pere de Ribes a l'acord marc de serveis i subministrament d'elements d'eficiència energètica en l’enllumenat públic amb destinació a les entitats locals de Catalunya ( Expedient 2022.07) Lot 8. Subministrament i instal·lació de llumeneres de tecnologia Led i altres elements relacionats amb l'enllumenat públic-Comarques del Garraf, Alt Penedès i Baix Penedès.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras",
+        "servicios_publicos",
+        "medio_ambiente"
+      ],
+      "afecta_vecinos_prob": 0.68,
+      "impacto": 4,
+      "confianza_min": 0.46,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#14",
@@ -236,13 +323,20 @@
       "texto_redactado": "",
       "importe_eur": null,
       "sensible": true,
-      "tipo_punto": null,
-      "temas": [],
+      "tipo_punto": "otro",
+      "temas": [
+        "servicios_sociales"
+      ],
       "afecta_vecinos_prob": null,
       "impacto": null,
-      "confianza_min": null,
+      "confianza_min": 0.91,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#15",
@@ -253,13 +347,20 @@
       "texto_redactado": "",
       "importe_eur": null,
       "sensible": true,
-      "tipo_punto": null,
-      "temas": [],
+      "tipo_punto": "otro",
+      "temas": [
+        "servicios_sociales"
+      ],
       "afecta_vecinos_prob": null,
       "impacto": null,
-      "confianza_min": null,
+      "confianza_min": 0.91,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#16",
@@ -270,13 +371,21 @@
       "texto_redactado": "Esports. Expedient: 02020118/2025/263: Aprovació de l’autorització, disposició i reconeixement de l’obligació per extrajudicial de crèdit de les factures de l’any 2025 pels serveis de treballs preventius de seguretat (alarmes d’intrusió) i de protecció contra incendis (PCI) dels equipaments esportius municipals del Servei d’Esports",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion",
+        "seguridad"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.44,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#17",
@@ -287,13 +396,20 @@
       "texto_redactado": "",
       "importe_eur": null,
       "sensible": true,
-      "tipo_punto": null,
-      "temas": [],
+      "tipo_punto": "otro",
+      "temas": [
+        "servicios_sociales"
+      ],
       "afecta_vecinos_prob": null,
       "impacto": null,
-      "confianza_min": null,
+      "confianza_min": 0.91,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#18",
@@ -304,13 +420,20 @@
       "texto_redactado": "Territori. Expedient: 02020118/2026/68: Aprovar l'autorització, disposició i el reconeixement de l'obligació, per extrajudicial de crèdit, de les factures 12026001102, 12026001105, 12026001107, 12026001564, 12026001570 i 12026001571 emeses per FACTOR ENERGIA, S.A.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 1,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#19",
@@ -321,13 +444,21 @@
       "texto_redactado": "Territori. Expedient: 01020103/2026/16: Aprovar criteris d’ingressos i renda, per a famílies, en risc d’exclusió residencial, de 6 habitatges socials de la [DIRECCIÓN]-68 i 70-76 (UZ8-A i UZ8-B).",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "vivienda",
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.8,
+      "impacto": 3,
+      "confianza_min": 0.7,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#20",
@@ -338,13 +469,20 @@
       "texto_redactado": "Territori. Expedient: 010303/2026/3: Aprovar l’addenda al conveni de col·laboració amb la FH3 per a la gestió integral de 6 habitatges a la [DIRECCIÓN]-68 i 70-76.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.56,
+      "impacto": 3,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#21",
@@ -355,13 +493,20 @@
       "texto_redactado": "Territori. Expedient: 010303/2025/6: Aprovació conveni col·laboració Agència de l’Habitatge de Catalunya per a l’adjudicació, administració i gestió de tres habitatges municipals, al nucli de Les Roquetes.",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.67,
+      "impacto": 3,
+      "confianza_min": 0.59,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#22",
@@ -372,13 +517,20 @@
       "texto_redactado": "",
       "importe_eur": null,
       "sensible": true,
-      "tipo_punto": null,
-      "temas": [],
+      "tipo_punto": "otro",
+      "temas": [
+        "servicios_sociales"
+      ],
       "afecta_vecinos_prob": null,
       "impacto": null,
-      "confianza_min": null,
+      "confianza_min": 0.91,
       "revision_manual": false,
-      "clasificado_con": null
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#23",
@@ -389,13 +541,20 @@
       "texto_redactado": "Esports. Expedient: 02020118/2026/80: Convalidació de l’omissió de la funció interventora de l’exp. 020207/2026/36 i continuar amb la tramitació d’aprovació de l’autorització, disposició i el reconeixement de l’obligació per extrajudicial de crèdit de les factures de l’any 2026 de subministrament elèctric del Servei d’Esports (exp. 02020118/2026/80)",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     },
     {
       "id": "2026-07-21#24",
@@ -406,13 +565,20 @@
       "texto_redactado": "Educació. Expedient: 02020501/2026/86: Aprovació de l’Adhesió al Programa de cooperació financera específica per a la realització de de les obres de reforma, adequació i millora (RAM) de centres educatius públics i aprovació de la memòria valorada",
       "importe_eur": null,
       "sensible": false,
-      "tipo_punto": null,
-      "temas": [],
-      "afecta_vecinos_prob": null,
-      "impacto": null,
-      "confianza_min": null,
-      "revision_manual": false,
-      "clasificado_con": null
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.59,
+      "impacto": 3,
+      "confianza_min": 0.43,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-18T11:54:08.592Z"
+      }
     }
   ]
 }
