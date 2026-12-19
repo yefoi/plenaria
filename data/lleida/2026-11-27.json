@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "lleida",
+    "nombre": "Lleida",
+    "provincia": "Lleida",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "2512070005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-27",
+    "municipio_id": "lleida",
+    "fecha": "2026-11-27",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/2512070005/2026/b22eb949-cf5e-45e0-a48e-d909153b9690/Acta%20Ple%20ordinari%2027-11-2026_pendent%20aprovaci%f3.pdf",
+    "hash_contenido": "b74fc65dc293423d8f73c10c33c44f25bdf84282350abbfeb58b991ca5ea930f",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-19T11:21:47.471Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-27#1",
+      "sesion_id": "2026-11-27",
+      "orden": 1,
+      "titulo": "APROVAR L’ACTA DE LA SESSIÓ ORDINÀRIA DEL DIA 30 D’OCTUBRE [MATRÍCULA] L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL DIA 2 DE NOVEMBRE DE 2026.",
+      "resultado": null,
+      "texto_redactado": "APROVAR L’ACTA DE LA SESSIÓ ORDINÀRIA DEL DIA 30 D’OCTUBRE [MATRÍCULA] L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL DIA 2 DE NOVEMBRE DE 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.5,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#2",
+      "sesion_id": "2026-11-27",
+      "orden": 2,
+      "titulo": "DONAR COMPTE DELS DECRETS DICTATS PER L’ALCALDIA DES DEL DARRER",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DELS DECRETS DICTATS PER L’ALCALDIA DES DEL DARRER",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.79,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#3",
+      "sesion_id": "2026-11-27",
+      "orden": 3,
+      "titulo": "DONAR COMPTE ESPECÍFIC DE DECRETS AL PLE.-",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE ESPECÍFIC DE DECRETS AL PLE.-",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.74,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#4",
+      "sesion_id": "2026-11-27",
+      "orden": 4,
+      "titulo": "FIXAR LA DATA DEL PLE ORDINARI CORRESPONENT AL MES DE DESEMBRE DE",
+      "resultado": null,
+      "texto_redactado": "FIXAR LA DATA DEL PLE ORDINARI CORRESPONENT AL MES DE DESEMBRE DE",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.84,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#5",
+      "sesion_id": "2026-11-27",
+      "orden": 5,
+      "titulo": "APROVAR LA SUBSTITUCIÓ DE MEMBRE I L’ADEQUACIÓ DE LA COMPOSICIÓ DEL PATRONAT DE LA FUNDACIÓ LLEIDA SOSTENIBLE.",
+      "resultado": null,
+      "texto_redactado": "APROVAR LA SUBSTITUCIÓ DE MEMBRE I L’ADEQUACIÓ DE LA COMPOSICIÓ DEL PATRONAT DE LA FUNDACIÓ LLEIDA SOSTENIBLE.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.08,
+      "impacto": 1,
+      "confianza_min": 0.89,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#6",
+      "sesion_id": "2026-11-27",
+      "orden": 6,
+      "titulo": "DONAR COMPTE DE LA INEXISTÈNCIA DE RECLAMACIONS I DEL CARÀCTER DEFINITIU DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDITS AL PRESSUPOST DE L’AJUNTAMENT DE LLEIDA 2026 (II).",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DE LA INEXISTÈNCIA DE RECLAMACIONS I DEL CARÀCTER DEFINITIU DE L’EXPEDIENT DE MODIFICACIÓ DE CRÈDITS AL PRESSUPOST DE L’AJUNTAMENT DE LLEIDA 2026 (II).",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.99,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#7",
+      "sesion_id": "2026-11-27",
+      "orden": 7,
+      "titulo": "DONAR COMPTE DELS ESTATS D’EXECUCIÓ DELS PRESSUPOSTOS DE L’AJUNTAMENT, ORGANISMES AUTÒNOMS I EMPRESES A 30/09/2026.",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DELS ESTATS D’EXECUCIÓ DELS PRESSUPOSTOS DE L’AJUNTAMENT, ORGANISMES AUTÒNOMS I EMPRESES A 30/09/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.97,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#8",
+      "sesion_id": "2026-11-27",
+      "orden": 8,
+      "titulo": "DONAR COMPTE DE LA TRAMESA DE DADES AL MINISTERI D’HISENDA I FUNCIÓ",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DE LA TRAMESA DE DADES AL MINISTERI D’HISENDA I FUNCIÓ",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#9",
+      "sesion_id": "2026-11-27",
+      "orden": 9,
+      "titulo": "APROVAR LES RESOLUCIONS DE LES SOL·LICITUDS DE BONIFICACIONS EN L’IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES PER CONSIDERAR- LES D’ESPECIAL INTERÈS O UTILITAT MUNICIPAL.",
+      "resultado": null,
+      "texto_redactado": "APROVAR LES RESOLUCIONS DE LES SOL·LICITUDS DE BONIFICACIONS EN L’IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES PER CONSIDERAR- LES D’ESPECIAL INTERÈS O UTILITAT MUNICIPAL.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.54,
+      "impacto": 3,
+      "confianza_min": 0.39,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#10",
+      "sesion_id": "2026-11-27",
+      "orden": 10,
+      "titulo": "DECLARAR D’INTERÈS PòBLIC LA REALITZACIÓ DE TASQUES D’ASSESSORAMENT, D'AVALUACIÓ I ACREDITACIÓ DE COMPETÈNCIES",
+      "resultado": null,
+      "texto_redactado": "DECLARAR D’INTERÈS PòBLIC LA REALITZACIÓ DE TASQUES D’ASSESSORAMENT, D'AVALUACIÓ I ACREDITACIÓ DE COMPETÈNCIES",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 2,
+      "confianza_min": 0.36,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#11",
+      "sesion_id": "2026-11-27",
+      "orden": 11,
+      "titulo": "En els supòsits assenyalats pels apartats 8, 9 i 10, correspon al Govern de determinar l'existència",
+      "resultado": null,
+      "texto_redactado": "En els supòsits assenyalats pels apartats 8, 9 i 10, correspon al Govern de determinar l'existència",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 1,
+      "confianza_min": 0.73,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#12",
+      "sesion_id": "2026-11-27",
+      "orden": 12,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#13",
+      "sesion_id": "2026-11-27",
+      "orden": 13,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#14",
+      "sesion_id": "2026-11-27",
+      "orden": 14,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#15",
+      "sesion_id": "2026-11-27",
+      "orden": 15,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#16",
+      "sesion_id": "2026-11-27",
+      "orden": 16,
+      "titulo": "APROVAR INICIALMENT LA DISSOLUCIÓ DEL CONSORCI PER A LA GESTIÓ DEL SERVEI D’ACOLLIMENT A PERSONES SENSE LLAR DE LLEIDA PER INTEGRACIÓ I CESSIÓ GLOBAL A L’AJUNTAMENT DE LLEIDA (EXP. 01.26.020).",
+      "resultado": null,
+      "texto_redactado": "APROVAR INICIALMENT LA DISSOLUCIÓ DEL CONSORCI PER A LA GESTIÓ DEL SERVEI D’ACOLLIMENT A PERSONES SENSE LLAR DE LLEIDA PER INTEGRACIÓ I CESSIÓ GLOBAL A L’AJUNTAMENT DE LLEIDA (EXP. 01.26.020).",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_sociales",
+        "organizacion_institucional",
+        "servicios_publicos"
+      ],
+      "afecta_vecinos_prob": 0.34,
+      "impacto": 3,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#17",
+      "sesion_id": "2026-11-27",
+      "orden": 17,
+      "titulo": "APROVAR L’ADHESIÓ DE L’AJUNTAMENT DE LLEIDA A LA COMMEMORACIÓ DEL DIA MUNDIAL DE LA INFÀNCIA DE 2026 (EXP. ED-26-016).",
+      "resultado": null,
+      "texto_redactado": "APROVAR L’ADHESIÓ DE L’AJUNTAMENT DE LLEIDA A LA COMMEMORACIÓ DEL DIA MUNDIAL DE LA INFÀNCIA DE 2026 (EXP. ED-26-016).",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.1,
+      "impacto": 2,
+      "confianza_min": 0.55,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#18",
+      "sesion_id": "2026-11-27",
+      "orden": 18,
+      "titulo": "APROVAR LA SIGNATURA D’UN CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ DE LA GENERALITAT DE",
+      "resultado": null,
+      "texto_redactado": "APROVAR LA SIGNATURA D’UN CONVENI DE COL·LABORACIÓ ENTRE EL DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ DE LA GENERALITAT DE",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 2,
+      "confianza_min": 0.28,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#19",
+      "sesion_id": "2026-11-27",
+      "orden": 19,
+      "titulo": "APROVAR L'ÒADENDA II AL ACUERDO Nº 91 (PROGRAMA 6) DE LA COMISIÓN BILATERAL, CELEBRADA EL 20 DE DICIEMBRE DE 2023, RELATIVO A LA",
+      "resultado": null,
+      "texto_redactado": "APROVAR L'ÒADENDA II AL ACUERDO Nº 91 (PROGRAMA 6) DE LA COMISIÓN BILATERAL, CELEBRADA EL 20 DE DICIEMBRE DE 2023, RELATIVO A LA",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 1,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#20",
+      "sesion_id": "2026-11-27",
+      "orden": 20,
+      "titulo": "APROVAR LA DESAFECTACIÓ DE L’òS I SERVEI PòBLIC DE 234 MÀQUINES EXPENEDORES (228 MODEL AMPER CIUDAD I 6 MODEL BLINKAY V1), 2 VEHICLES GRUES (MARCA IVECO) I 1 VEHICLE GRUA AMB PLATAFORMA (MARCA NISSAN),",
+      "resultado": null,
+      "texto_redactado": "APROVAR LA DESAFECTACIÓ DE L’òS I SERVEI PòBLIC DE 234 MÀQUINES EXPENEDORES (228 MODEL AMPER CIUDAD I 6 MODEL BLINKAY V1), 2 VEHICLES GRUES (MARCA IVECO) I 1 VEHICLE GRUA AMB PLATAFORMA (MARCA NISSAN),",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#21",
+      "sesion_id": "2026-11-27",
+      "orden": 21,
+      "titulo": "APROVAR L’ACTUALITZACIÓ DE L’INVENTARI DELS BÉNS I ELS DRETS QUE INTEGREN EL PATRIMONI MUNICIPAL DE SÒL I D’HABITATGE (EXP. 165_2026).",
+      "resultado": null,
+      "texto_redactado": "APROVAR L’ACTUALITZACIÓ DE L’INVENTARI DELS BÉNS I ELS DRETS QUE INTEGREN EL PATRIMONI MUNICIPAL DE SÒL I D’HABITATGE (EXP. 165_2026).",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 2,
+      "confianza_min": 0.22,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#22",
+      "sesion_id": "2026-11-27",
+      "orden": 22,
+      "titulo": "APROVAR LA MODIFICACIÓ DEL CONTRACTE DE GESTIÓ DEL SERVEI DE TRANSPORT URBÀ DE VIATGERS A LLEIDA PER A LA INCORPORACIÓ DE DOS AUTOBUSOS (EXP. 123/2001).",
+      "resultado": null,
+      "texto_redactado": "APROVAR LA MODIFICACIÓ DEL CONTRACTE DE GESTIÓ DEL SERVEI DE TRANSPORT URBÀ DE VIATGERS A LLEIDA PER A LA INCORPORACIÓ DE DOS AUTOBUSOS (EXP. 123/2001).",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "movilidad_trafico",
+        "contratacion_obras",
+        "servicios_publicos"
+      ],
+      "afecta_vecinos_prob": 0.77,
+      "impacto": 4,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#23",
+      "sesion_id": "2026-11-27",
+      "orden": 23,
+      "titulo": "APROVAR EL CONVENI DE COL·LABORACIÓ ENTRE EL CONSORCI DEL PATRIMONI DE SITGES I L'AJUNTAMENT DE LLEIDA, MITJANÇANT EL CENTRE D'ART LA PANERA, PER A LA REALITZACIÓ DEL PROJECTE \"PASSATGE\" (EXP.",
+      "resultado": null,
+      "texto_redactado": "APROVAR EL CONVENI DE COL·LABORACIÓ ENTRE EL CONSORCI DEL PATRIMONI DE SITGES I L'AJUNTAMENT DE LLEIDA, MITJANÇANT EL CENTRE D'ART LA PANERA, PER A LA REALITZACIÓ DEL PROJECTE \"PASSATGE\" (EXP.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#24",
+      "sesion_id": "2026-11-27",
+      "orden": 24,
+      "titulo": "MOCIÓ PRESENTADA PELS GRUPS MUNICIPALS ERC-AM I COMòDELLEIDA, PER GARANTIR L’EXECUCIÓ DELS ACORDS EN MATÈRIA D’HABITATGE, IMPULSAR UN CENS MUNICIPAL OPERATIU D’HABITATGES BUITS I CONÈIXER ELS ACTIUS",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PRESENTADA PELS GRUPS MUNICIPALS ERC-AM I COMòDELLEIDA, PER GARANTIR L’EXECUCIÓ DELS ACORDS EN MATÈRIA D’HABITATGE, IMPULSAR UN CENS MUNICIPAL OPERATIU D’HABITATGES BUITS I CONÈIXER ELS ACTIUS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "vivienda",
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.56,
+      "impacto": 3,
+      "confianza_min": 0.17,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#25",
+      "sesion_id": "2026-11-27",
+      "orden": 25,
+      "titulo": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL VOX, PARA LA ELIMINACIÓN DE LA CITA PRÈVIA OBLIGATÒRIA Y LA GARANTIA DE ATENCIÓN PRESENCIAL EN LOS",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL VOX, PARA LA ELIMINACIÓN DE LA CITA PRÈVIA OBLIGATÒRIA Y LA GARANTIA DE ATENCIÓN PRESENCIAL EN LOS",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.75,
+      "impacto": 4,
+      "confianza_min": 0.3,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#26",
+      "sesion_id": "2026-11-27",
+      "orden": 26,
+      "titulo": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL ERC-AM, DE REPROVACIÓ AL REGIDOR DE VOX, JOSEP ROCA TLEMSANI, PER LES SEUES DECLARACIONS SOBRE EL PRESIDENT LLUÍS COMPANYS I JOVER.",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL ERC-AM, DE REPROVACIÓ AL REGIDOR DE VOX, JOSEP ROCA TLEMSANI, PER LES SEUES DECLARACIONS SOBRE EL PRESIDENT LLUÍS COMPANYS I JOVER.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.07,
+      "impacto": 1,
+      "confianza_min": 0.95,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#27",
+      "sesion_id": "2026-11-27",
+      "orden": 27,
+      "titulo": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL PSC-CP, PER LA DEFENSA DEL",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL PSC-CP, PER LA DEFENSA DEL",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 1,
+      "confianza_min": 0.83,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    },
+    {
+      "id": "2026-11-27#28",
+      "sesion_id": "2026-11-27",
+      "orden": 28,
+      "titulo": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL JXCAT LLEIDA-CM, PER LA CESSIÓ DELS IMMOBLES DE LA SAREB I CASA 47.",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PRESENTADA PEL GRUP MUNICIPAL JXCAT LLEIDA-CM, PER LA CESSIÓ DELS IMMOBLES DE LA SAREB I CASA 47.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos",
+        "vivienda"
+      ],
+      "afecta_vecinos_prob": 0.64,
+      "impacto": 3,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:47.471Z"
+      }
+    }
+  ]
+}

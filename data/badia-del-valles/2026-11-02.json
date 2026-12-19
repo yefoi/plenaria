@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "badia-del-valles",
+    "nombre": "Badia del Vallès",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "890450006",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "badia-del-valles",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/890450006/2026/2454986b-f48b-4f0d-8a28-a606f3671d89/ACTA%20DEL%20PLE%202026-0011%20[Acta%20Ple%20extr.%202.11.2026].pdf",
+    "hash_contenido": "cc0d158149c9915baee2476c1ecb49b7093ec21591b3c5c5cf5b7a79cc1d6e9f",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-19T11:06:16.011Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1. Sorteig designació membres meses electorals",
+      "resultado": null,
+      "texto_redactado": "1. Sorteig designació membres meses electorals",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "capellades",
+    "nombre": "Capellades",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "804460009",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "capellades",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/804460009/2026/b5747aaa-dabd-4bd1-9f31-fc36b82fd1af/AP2026.11.03.pdf",
+    "hash_contenido": "91d4b5ff7f1870ad0a32b1468c381b6cff0d226b11170baddcdfc558e8cf6d45",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-19T11:21:59.836Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "1.1.1. PRP2026/401 ELECCIÓ DELS MEMBRES DE LES MESES",
+      "resultado": null,
+      "texto_redactado": "1.1.1. PRP2026/401 ELECCIÓ DELS MEMBRES DE LES MESES",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:59.836Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "abrera",
+    "nombre": "Abrera",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "800180001",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-10-29",
+    "municipio_id": "abrera",
+    "fecha": "2026-10-29",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/800180001/2026/6b2195c4-ac14-4d9c-ae1e-97d2babac387/ACTA%20DE%20PLE%202026-0009%20[ACTA%20PLE%20EXTR%2029-10-2026].pdf",
+    "hash_contenido": "0ef442ce3ebef427ad698ea9664b6196cdff6a2020bb3439eab9d9f3045c61d2",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-19T11:21:53.871Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-10-29#1",
+      "sesion_id": "2026-10-29",
+      "orden": 1,
+      "titulo": "Expedient 7343/2026. Aprovació de la modificació de les ordenances fiscals",
+      "resultado": null,
+      "texto_redactado": "Expedient 7343/2026. Aprovació de la modificació de les ordenances fiscals",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.87,
+      "impacto": 5,
+      "confianza_min": 0.71,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:53.871Z"
+      }
+    },
+    {
+      "id": "2026-10-29#2",
+      "sesion_id": "2026-10-29",
+      "orden": 2,
+      "titulo": "Expedient 7381/2026. Creació d'un lloc de directiu professional com a Director de",
+      "resultado": null,
+      "texto_redactado": "Expedient 7381/2026. Creació d'un lloc de directiu professional com a Director de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 2,
+      "confianza_min": 0.43,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:53.871Z"
+      }
+    },
+    {
+      "id": "2026-10-29#3",
+      "sesion_id": "2026-10-29",
+      "orden": 3,
+      "titulo": "El rol de directiu públic professional ha d’ocupar un espai intermedi entre els àmbits",
+      "resultado": null,
+      "texto_redactado": "El rol de directiu públic professional ha d’ocupar un espai intermedi entre els àmbits",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:53.871Z"
+      }
+    },
+    {
+      "id": "2026-10-29#4",
+      "sesion_id": "2026-10-29",
+      "orden": 4,
+      "titulo": "La regulació de la figura del Directiu Públic Professional és prevista a l’article 13 del",
+      "resultado": null,
+      "texto_redactado": "La regulació de la figura del Directiu Públic Professional és prevista a l’article 13 del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.72,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:53.871Z"
+      }
+    },
+    {
+      "id": "2026-10-29#5",
+      "sesion_id": "2026-10-29",
+      "orden": 5,
+      "titulo": "La situació del personal que accedeix a un d’aquests llocs de treball és diferent segons",
+      "resultado": null,
+      "texto_redactado": "La situació del personal que accedeix a un d’aquests llocs de treball és diferent segons",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 1,
+      "confianza_min": 0.79,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:53.871Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vilafranca-del-penedes",
+    "nombre": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "830540003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-17",
+    "municipio_id": "vilafranca-del-penedes",
+    "fecha": "2026-11-17",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/830540003/2026/253c0b2e-9ebc-433b-add6-2ea13f1c3b45/Acta_Signada_Novembre26.pdf",
+    "hash_contenido": "0ccdefdca3a1a9921aa7e5fd45a7bbfcb038f64f3d60d9b2e1be4f852a52eb95",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-19T11:21:44.036Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-17#1",
+      "sesion_id": "2026-11-17",
+      "orden": 1,
+      "titulo": "Aprovar l’acta de la sessió anterior.",
+      "resultado": null,
+      "texto_redactado": "Aprovar l’acta de la sessió anterior.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#2",
+      "sesion_id": "2026-11-17",
+      "orden": 2,
+      "titulo": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL Expedient: 392/2026/2759 :",
+      "resultado": null,
+      "texto_redactado": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL Expedient: 392/2026/2759 :",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.32,
+      "impacto": 1,
+      "confianza_min": 0.74,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#3",
+      "sesion_id": "2026-11-17",
+      "orden": 3,
+      "titulo": "ÀREA DE SERVEIS GENERALS Expedient: 2/2026/1287 : Aprovar el reglament del Fons",
+      "resultado": null,
+      "texto_redactado": "ÀREA DE SERVEIS GENERALS Expedient: 2/2026/1287 : Aprovar el reglament del Fons",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 1,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#4",
+      "sesion_id": "2026-11-17",
+      "orden": 4,
+      "titulo": "ÀREA DE SERVEIS GENERALS Expedient: 20/2026/1627 : Aprovar expedient de modificació",
+      "resultado": null,
+      "texto_redactado": "ÀREA DE SERVEIS GENERALS Expedient: 20/2026/1627 : Aprovar expedient de modificació",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#5",
+      "sesion_id": "2026-11-17",
+      "orden": 5,
+      "titulo": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL Expedient: 1/2026/1287 :",
+      "resultado": null,
+      "texto_redactado": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL Expedient: 1/2026/1287 :",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 1,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#6",
+      "sesion_id": "2026-11-17",
+      "orden": 6,
+      "titulo": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL Expedient: 1/2026/1572 :",
+      "resultado": null,
+      "texto_redactado": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL Expedient: 1/2026/1572 :",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#7",
+      "sesion_id": "2026-11-17",
+      "orden": 7,
+      "titulo": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL. Expedient: 2/2026/2820.",
+      "resultado": null,
+      "texto_redactado": "ÀREA DE SERVEIS A LES PERSONES I PROMOCIÓ SOCIAL. Expedient: 2/2026/2820.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.22,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#8",
+      "sesion_id": "2026-11-17",
+      "orden": 8,
+      "titulo": "ÀREA D'ALCALDIA Expedient: 44/2026/1029 : Moció presentada pel grup municipal de",
+      "resultado": null,
+      "texto_redactado": "ÀREA D'ALCALDIA Expedient: 44/2026/1029 : Moció presentada pel grup municipal de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.93,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#9",
+      "sesion_id": "2026-11-17",
+      "orden": 9,
+      "titulo": "ÀREA D'ALCALDIA Expedient: 43/2026/1029 : Moció presentada pel grup municipal",
+      "resultado": null,
+      "texto_redactado": "ÀREA D'ALCALDIA Expedient: 43/2026/1029 : Moció presentada pel grup municipal",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.94,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#10",
+      "sesion_id": "2026-11-17",
+      "orden": 10,
+      "titulo": "ÀREA D'ALCALDIA Expedient: 42/2026/1029 : Moció presentada pel grup municipal",
+      "resultado": null,
+      "texto_redactado": "ÀREA D'ALCALDIA Expedient: 42/2026/1029 : Moció presentada pel grup municipal",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 1,
+      "confianza_min": 0.97,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#11",
+      "sesion_id": "2026-11-17",
+      "orden": 11,
+      "titulo": "Dació de compte dels Decrets i Resolucions dictats durant el mes d’octubre de 2026. INTERVENCIONS:",
+      "resultado": null,
+      "texto_redactado": "Dació de compte dels Decrets i Resolucions dictats durant el mes d’octubre de 2026. INTERVENCIONS:",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    },
+    {
+      "id": "2026-11-17#12",
+      "sesion_id": "2026-11-17",
+      "orden": 12,
+      "titulo": "PRECS I PREGUNTES. INTERVENCIONS:",
+      "resultado": null,
+      "texto_redactado": "PRECS I PREGUNTES. INTERVENCIONS:",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.22,
+      "impacto": 1,
+      "confianza_min": 0.74,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-19T11:21:44.036Z"
+      }
+    }
+  ]
+}

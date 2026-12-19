@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sentmenat",
+    "nombre": "Sentmenat",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "826710007",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "sentmenat",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/826710007/2026/012f0792-0685-4556-bac4-9e2f1ae47f49/20261210_ACTA%20DEL%20PLE%202026-0011%20[ACTA%20PLE%20EXTRAORDINARI%2002-11-26].pdf",
+    "hash_contenido": "57deb5ec266921694c069240b79ffaca942e4fe3c13ccbbd6f2a8c244f3785f0",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-19T11:09:46.033Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1. Elecció membres meses electorals. Eleccions Generals 29 de novembre de 2026",
+      "resultado": null,
+      "texto_redactado": "1. Elecció membres meses electorals. Eleccions Generals 29 de novembre de 2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}
