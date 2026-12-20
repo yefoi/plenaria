@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "santpedor",
+    "nombre": "Santpedor",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "819230008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-10",
+    "municipio_id": "santpedor",
+    "fecha": "2026-11-10",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/819230008/2026/10be0fa9-172d-4cae-9b6b-9d0b40d325a2/ACTA%20PLE%2010112026.pdf",
+    "hash_contenido": "28fb97d9fdadea8a49c8f9393f8a08e476e330c0b9d8bf1e1ab1e629771a08b7",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-20T11:26:12.034Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-10#1",
+      "sesion_id": "2026-11-10",
+      "orden": 1,
+      "titulo": "DICTAMEN APROVAR LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR LES NECESSITATS DE PERSONAL TEMPORAL, EN LA CATEGORIA DE TÈCNIC/A AUXILIAR DE BIBLIOTECA PEL SISTEMA D'OPOSICIÓ (X2026004772)",
+      "resultado": null,
+      "texto_redactado": "DICTAMEN APROVAR LA DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA SUPRAMUNICIPAL DE TREBALL PER COBRIR LES NECESSITATS DE PERSONAL TEMPORAL, EN LA CATEGORIA DE TÈCNIC/A AUXILIAR DE BIBLIOTECA PEL SISTEMA D'OPOSICIÓ (X2026004772)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 3,
+      "confianza_min": 0.33,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:12.034Z"
+      }
+    },
+    {
+      "id": "2026-11-10#2",
+      "sesion_id": "2026-11-10",
+      "orden": 2,
+      "titulo": "DICTAMEN APROVAR L’EXPEDIENT DE CONTRACTACIÓ I LA LICITACIÓ DE LES OBRES COMPLEMENTÀRIES D’URBANITZACIÓ DEL POLÍGON INDUSTRIAL SANTA ANNA I, FASE 2.2 (X2026004544)",
+      "resultado": null,
+      "texto_redactado": "DICTAMEN APROVAR L’EXPEDIENT DE CONTRACTACIÓ I LA LICITACIÓ DE LES OBRES COMPLEMENTÀRIES D’URBANITZACIÓ DEL POLÍGON INDUSTRIAL SANTA ANNA I, FASE 2.2 (X2026004544)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras",
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.47,
+      "impacto": 3,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:12.034Z"
+      }
+    },
+    {
+      "id": "2026-11-10#3",
+      "sesion_id": "2026-11-10",
+      "orden": 3,
+      "titulo": "MOCIÓ PER A LA SUBSTITUCIÓ PROGRESSIVA DELS PAVIMENTS DE",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PER A LA SUBSTITUCIÓ PROGRESSIVA DELS PAVIMENTS DE",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.79,
+      "impacto": 3,
+      "confianza_min": 0.12,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:12.034Z"
+      }
+    },
+    {
+      "id": "2026-11-10#4",
+      "sesion_id": "2026-11-10",
+      "orden": 4,
+      "titulo": "MOCIÓ PER RECLAMAR UNA SOLUCIÓ A LES RETENCIONS DE TRÀNSIT A LA CARRETERA DE MANRESA I DEMANAR LA COORDINACIÓ DELS MUNICIPIS AFECTATS PRESENTADA PEL GRUP MUNICIPAL DE SEAM (X2026004804)",
+      "resultado": null,
+      "texto_redactado": "MOCIÓ PER RECLAMAR UNA SOLUCIÓ A LES RETENCIONS DE TRÀNSIT A LA CARRETERA DE MANRESA I DEMANAR LA COORDINACIÓ DELS MUNICIPIS AFECTATS PRESENTADA PEL GRUP MUNICIPAL DE SEAM (X2026004804)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "movilidad_trafico",
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.74,
+      "impacto": 3,
+      "confianza_min": 0.17,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:12.034Z"
+      }
+    },
+    {
+      "id": "2026-11-10#5",
+      "sesion_id": "2026-11-10",
+      "orden": 5,
+      "titulo": "DONAR COMPTE AL PLE DE L’INFORME D’AVALUACIÓ DEL COMPLIMENT DELS OBJECTIUS DE LA LLEI ORGÀNICA 2/2012 EN EL 3ER TRIMESTRE DE 2026 (X2026001862)",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE AL PLE DE L’INFORME D’AVALUACIÓ DEL COMPLIMENT DELS OBJECTIUS DE LA LLEI ORGÀNICA 2/2012 EN EL 3ER TRIMESTRE DE 2026 (X2026001862)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:12.034Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-feliu-de-codines",
+    "nombre": "Sant Feliu de Codines",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "821070005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "sant-feliu-de-codines",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/821070005/2026/0109abac-1038-4403-822d-c9d4efd1ab83/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20ple%20de%202%20de%20novembre%20de%202026.pdf",
+    "hash_contenido": "510de1670a19b54afabd1a14f5e6e4c8489d0eba72dccc26b41228a44d48241f",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-20T11:19:23.129Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "1. EXPEDIENT 4949/2026. SORTEIG DE LES MESES ELECTORALS PER A LES",
+      "resultado": null,
+      "texto_redactado": "1. EXPEDIENT 4949/2026. SORTEIG DE LES MESES ELECTORALS PER A LES",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

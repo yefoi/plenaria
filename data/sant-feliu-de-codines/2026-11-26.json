@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-feliu-de-codines",
+    "nombre": "Sant Feliu de Codines",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "821070005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-26",
+    "municipio_id": "sant-feliu-de-codines",
+    "fecha": "2026-11-26",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/821070005/2026/a215afee-66ff-46c3-85c8-0d566a8e1308/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20ple%20de%2026%20de%20novembre%20de%202026.pdf",
+    "hash_contenido": "b08424cc2807e3a9483231c737d4a8f2073b3c65cab0f6d169544a2263c193a2",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-20T11:26:23.141Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-26#1",
+      "sesion_id": "2026-11-26",
+      "orden": 1,
+      "titulo": "LECTURA I APROVACIÓ DE L'ESBORRANY DE L'ACTA DE LA SESSIÓ ORDINÀRIA DE 22 D’OCTUBRE [MATRÍCULA] DE LA SESSIÓ EXTRAORDINÀRIA DE 2 DE NOVEMBRE DE 2026",
+      "resultado": null,
+      "texto_redactado": "LECTURA I APROVACIÓ DE L'ESBORRANY DE L'ACTA DE LA SESSIÓ ORDINÀRIA DE 22 D’OCTUBRE [MATRÍCULA] DE LA SESSIÓ EXTRAORDINÀRIA DE 2 DE NOVEMBRE DE 2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.53,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:23.141Z"
+      }
+    },
+    {
+      "id": "2026-11-26#2",
+      "sesion_id": "2026-11-26",
+      "orden": 2,
+      "titulo": "DONAR COMPTE DEL CONTINGUT DE LES ACTES DE LA JUNTA DE GOVERN LOCAL DE 15 I 29 D’OCTUBRE [MATRÍCULA] DE 5 I 12 DE NOVEMBRE DE 2026",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DEL CONTINGUT DE LES ACTES DE LA JUNTA DE GOVERN LOCAL DE 15 I 29 D’OCTUBRE [MATRÍCULA] DE 5 I 12 DE NOVEMBRE DE 2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.62,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:23.141Z"
+      }
+    },
+    {
+      "id": "2026-11-26#3",
+      "sesion_id": "2026-11-26",
+      "orden": 3,
+      "titulo": "DONAR COMPTE DELS DECRETS D'ALCALDIA, DES DEL NòMERO 2026-0680",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DELS DECRETS D'ALCALDIA, DES DEL NòMERO 2026-0680",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.76,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:23.141Z"
+      }
+    },
+    {
+      "id": "2026-11-26#4",
+      "sesion_id": "2026-11-26",
+      "orden": 4,
+      "titulo": "JOVENTUT. EXPEDIENT 5254/2026. DICTAMEN PER A L’ACCEPTACIÓ EXPRESSA DE LA DELEGACIÓ DE DETERMINADES COMPETÈNCIES PER AL DESPLEGAMENT DE LES POLÍTIQUES DE JOVENTUT",
+      "resultado": null,
+      "texto_redactado": "JOVENTUT. EXPEDIENT 5254/2026. DICTAMEN PER A L’ACCEPTACIÓ EXPRESSA DE LA DELEGACIÓ DE DETERMINADES COMPETÈNCIES PER AL DESPLEGAMENT DE LES POLÍTIQUES DE JOVENTUT",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.16,
+      "impacto": 2,
+      "confianza_min": 0.43,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:23.141Z"
+      }
+    },
+    {
+      "id": "2026-11-26#5",
+      "sesion_id": "2026-11-26",
+      "orden": 5,
+      "titulo": "EXPEDIENT 5403/2026. MOCIÓ DE SUPORT A LA INICIATIVA LEGISLATIVA",
+      "resultado": null,
+      "texto_redactado": "EXPEDIENT 5403/2026. MOCIÓ DE SUPORT A LA INICIATIVA LEGISLATIVA",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.11,
+      "impacto": 1,
+      "confianza_min": 0.9,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-20T11:26:23.141Z"
+      }
+    }
+  ]
+}

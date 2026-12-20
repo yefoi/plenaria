@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "suria",
+    "nombre": "Súria",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "827470005",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-26",
+    "municipio_id": "suria",
+    "fecha": "2026-11-26",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/827470005/2026/d8622aeb-3f39-47b6-85b4-1ae56b0c45c7/ACTA%20DEL%20PLE%2026-11-2026.pdf",
+    "hash_contenido": "d67294c656d28c04de7ca46c9292764cadba952fd515c2b5b3b5a0db0cf94ed6",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-20T11:21:02.264Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-26#1",
+      "sesion_id": "2026-11-26",
+      "orden": 1,
+      "titulo": "200.000 tones anuals de dejeccions ramaderes i residus agroindustrials i una vida útil estimada de",
+      "resultado": null,
+      "texto_redactado": "200.000 tones anuals de dejeccions ramaderes i residus agroindustrials i una vida útil estimada de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}
