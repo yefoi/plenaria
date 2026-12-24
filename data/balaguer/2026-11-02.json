@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "balaguer",
+    "nombre": "Balaguer",
+    "provincia": "Lleida",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "2504040003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-02",
+    "municipio_id": "balaguer",
+    "fecha": "2026-11-02",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/2504040003/2026/5ad63313-5646-4dfc-8471-f1a043cc61de/Acta%20Ple%20extraordinari%20de%202%20de%20novembre%20de%202026.pdf",
+    "hash_contenido": "aa12ebe46b4ad684121897292073d8d11944ee424b6da29edcf70bd61522f2f7",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-24T12:45:34.101Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-02#1",
+      "sesion_id": "2026-11-02",
+      "orden": 1,
+      "titulo": "ACTA Expedient núm. Òrgan col·legiat PLE/2026/10 El ple",
+      "resultado": null,
+      "texto_redactado": "ACTA Expedient núm. Òrgan col·legiat PLE/2026/10 El ple",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

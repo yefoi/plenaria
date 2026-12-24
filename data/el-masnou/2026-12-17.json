@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "el-masnou",
+    "nombre": "El Masnou",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "811890004",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-12-17",
+    "municipio_id": "el-masnou",
+    "fecha": "2026-12-17",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/811890004/2026/b68bde5a-3097-4994-ae9c-7c6e3cc173bc/Extractes%20Ple%20ordinari%2017_12_26.pdf",
+    "hash_contenido": "fa007cfd8b1f27dbd109cb8814c66e3f6f09eddd0fd5e3f6d0296af9d75cf478",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-24T13:03:33.640Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-12-17#1",
+      "sesion_id": "2026-12-17",
+      "orden": 1,
+      "titulo": "Aprovació de l’esborrany de l’acta del Ple ordinari del dia 26 de novembre de 2026.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació de l’esborrany de l’acta del Ple ordinari del dia 26 de novembre de 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#2",
+      "sesion_id": "2026-12-17",
+      "orden": 2,
+      "titulo": "Informacions de l’Alcaldia.",
+      "resultado": "en resten assabentats",
+      "texto_redactado": "Informacions de l’Alcaldia.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 1,
+      "confianza_min": 0.78,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#3",
+      "sesion_id": "2026-12-17",
+      "orden": 3,
+      "titulo": "Donar compte de l'informe sobre el compliment dels terminis previstos de pagament de les obligacions de l’Ajuntament del Masnou corresponent al tercer trimestre de 2026 i càlcul del període mig de pagament.",
+      "resultado": "en resten assabentats",
+      "texto_redactado": "Donar compte de l'informe sobre el compliment dels terminis previstos de pagament de les obligacions de l’Ajuntament del Masnou corresponent al tercer trimestre de 2026 i càlcul del període mig de pagament.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.79,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#4",
+      "sesion_id": "2026-12-17",
+      "orden": 4,
+      "titulo": "Aprovació del Compte General de l'Ajuntament del Masnou de l'exercici 2025.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del Compte General de l'Ajuntament del Masnou de l'exercici 2025.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 2,
+      "confianza_min": 0.17,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#5",
+      "sesion_id": "2026-12-17",
+      "orden": 5,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#6",
+      "sesion_id": "2026-12-17",
+      "orden": 6,
+      "titulo": "Aprovació de la modificació de l'acord de condicions laborals dels empleats i empleades públics de l'Ajuntament del Masnou per a la implementació de la jornada ordinària de 35 hores.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació de la modificació de l'acord de condicions laborals dels empleats i empleades públics de l'Ajuntament del Masnou per a la implementació de la jornada ordinària de 35 hores.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 3,
+      "confianza_min": 0.01,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#7",
+      "sesion_id": "2026-12-17",
+      "orden": 7,
+      "titulo": "Aprovació del calendari de sessions ordinàries del Ple i de la Comissió Informativa per al 2027 (fins al mes de maig).",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del calendari de sessions ordinàries del Ple i de la Comissió Informativa per al 2027 (fins al mes de maig).",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.06,
+      "impacto": 1,
+      "confianza_min": 0.84,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#8",
+      "sesion_id": "2026-12-17",
+      "orden": 8,
+      "titulo": "Adjudicació de la concessió del servei de les sales de vetlla i de la sala de cerimònies multiconfessionals de l’Ajuntament del Masnou, LIC 24/2026.",
+      "resultado": "aprovat",
+      "texto_redactado": "Adjudicació de la concessió del servei de les sales de vetlla i de la sala de cerimònies multiconfessionals de l’Ajuntament del Masnou, LIC 24/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": 0.59,
+      "impacto": 3,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#9",
+      "sesion_id": "2026-12-17",
+      "orden": 9,
+      "titulo": "Aprovació de l'inici de l’expedient per la tramitació i aprovació de l’ordenança reguladora de la prestació patrimonial de caràcter públic i naturalesa no tributària (PPCPNT) del servei de les sales de vetlla i de la sala de cerimònies multiconfessionals.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació de l'inici de l’expedient per la tramitació i aprovació de l’ordenança reguladora de la prestació patrimonial de caràcter públic i naturalesa no tributària (PPCPNT) del servei de les sales de vetlla i de la sala de cerimònies multiconfessionals.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.27,
+      "impacto": 2,
+      "confianza_min": 0.2,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#10",
+      "sesion_id": "2026-12-17",
+      "orden": 10,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits al projecte de l’Escuracassoles de l’any 2025 de la Regidoria de Promoció Econòmica.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits al projecte de l’Escuracassoles de l’any 2025 de la Regidoria de Promoció Econòmica.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 2,
+      "confianza_min": 0.28,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#11",
+      "sesion_id": "2026-12-17",
+      "orden": 11,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Promoció Econòmica número 1/2026.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Promoció Econòmica número 1/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 2,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#12",
+      "sesion_id": "2026-12-17",
+      "orden": 12,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Serveis Urbans i Manteniment número 3/2026.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Serveis Urbans i Manteniment número 3/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#13",
+      "sesion_id": "2026-12-17",
+      "orden": 13,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Serveis Urbans i Manteniment número 4/2026.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Serveis Urbans i Manteniment número 4/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#14",
+      "sesion_id": "2026-12-17",
+      "orden": 14,
+      "titulo": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Serveis Urbans i Manteniment número 5/2026.",
+      "resultado": "aprovat",
+      "texto_redactado": "Aprovació del reconeixement extrajudicial de crèdits de la Regidoria de Serveis Urbans i Manteniment número 5/2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.2,
+      "impacto": 2,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#15",
+      "sesion_id": "2026-12-17",
+      "orden": 15,
+      "titulo": "Rectificació de l'errada material detectada en l'acord del Ple Corporatiu de data 26 de novembre de 2026 relatiu a l'aprovació provisional del Pla Especial urbanístic d’assignació d’usos i ordenació de la finca situada en el carrer Sant Lluis amb el passeig Cristòfol Colom.",
+      "resultado": "aprovat",
+      "texto_redactado": "Rectificació de l'errada material detectada en l'acord del Ple Corporatiu de data 26 de novembre de 2026 relatiu a l'aprovació provisional del Pla Especial urbanístic d’assignació d’usos i ordenació de la finca situada en el carrer Sant Lluis amb el passeig Cristòfol Colom.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.36,
+      "impacto": 2,
+      "confianza_min": 0.11,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#16",
+      "sesion_id": "2026-12-17",
+      "orden": 16,
+      "titulo": "Conveni entre l’Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, Habitatge i Transició Ecològica, l’Autoritat del Transport Metropolità, l’Ajuntament del Masnou i l’Empresa Casas, SAU per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers urbà i interurbà al Masnou, exercici 2027 – línia C19.",
+      "resultado": "aprovat",
+      "texto_redactado": "Conveni entre l’Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, Habitatge i Transició Ecològica, l’Autoritat del Transport Metropolità, l’Ajuntament del Masnou i l’Empresa Casas, SAU per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers urbà i interurbà al Masnou, exercici 2027 – línia C19.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "movilidad_trafico"
+      ],
+      "afecta_vecinos_prob": 0.81,
+      "impacto": 3,
+      "confianza_min": 0.64,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#17",
+      "sesion_id": "2026-12-17",
+      "orden": 17,
+      "titulo": "Donar compte dels decrets d'Alcaldia i de les regidories delegades del mes de novembre de 2026.",
+      "resultado": "en resten assabentats",
+      "texto_redactado": "Donar compte dels decrets d'Alcaldia i de les regidories delegades del mes de novembre de 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    },
+    {
+      "id": "2026-12-17#18",
+      "sesion_id": "2026-12-17",
+      "orden": 18,
+      "titulo": "Donar compte de les actes de la Junta de Govern Local del mes de novembre de 2026.",
+      "resultado": "en resten assabentats",
+      "texto_redactado": "Donar compte de les actes de la Junta de Govern Local del mes de novembre de 2026.",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:33.640Z"
+      }
+    }
+  ]
+}

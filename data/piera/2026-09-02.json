@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "piera",
+    "nombre": "Piera",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "816140003",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-09-02",
+    "municipio_id": "piera",
+    "fecha": "2026-09-02",
+    "tipo": "extraordinaria_urgente",
+    "fuente_url": "https://media.seu-e.cat/acteca/816140003/2026/e2c102d6-2fcf-4199-b70d-09a54507c6c5/2026-09-02_extr.urg.pdf",
+    "hash_contenido": "f0419bdebf4c24d912b7add010cce26e5204e6c981c729e815871f025e5eb754",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-24T12:45:28.765Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-09-02#1",
+      "sesion_id": "2026-09-02",
+      "orden": 1,
+      "titulo": "1.997.482,92€ IVA exempt per la totalitat del contracte.",
+      "resultado": null,
+      "texto_redactado": "1.997.482,92€ IVA exempt per la totalitat del contracte.",
+      "importe_eur": 1997482.92,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

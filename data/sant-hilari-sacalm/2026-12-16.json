@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "sant-hilari-sacalm",
+    "nombre": "Sant Hilari Sacalm",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1716420002",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-12-16",
+    "municipio_id": "sant-hilari-sacalm",
+    "fecha": "2026-12-16",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1716420002/2026/ce773bbe-1b4b-4bed-9b8c-cc1adcb7519f/PLE%2016%20DESEMBRE%202026.pdf",
+    "hash_contenido": "4225db7616a16566aedd89bbf47f4c29c8da658d801b5818fdc8fb78035ca5e8",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-24T13:03:50.436Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-12-16#1",
+      "sesion_id": "2026-12-16",
+      "orden": 1,
+      "titulo": "APROVACIÓ ACTA ANTERIOR",
+      "resultado": null,
+      "texto_redactado": "APROVACIÓ ACTA ANTERIOR",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.45,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#2",
+      "sesion_id": "2026-12-16",
+      "orden": 2,
+      "titulo": "ASSUMPTES D'INTERÈS GENERAL",
+      "resultado": null,
+      "texto_redactado": "ASSUMPTES D'INTERÈS GENERAL",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.26,
+      "impacto": 2,
+      "confianza_min": 0.47,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#3",
+      "sesion_id": "2026-12-16",
+      "orden": 3,
+      "titulo": "DONAR COMPTE DELS DECRETS D'ALCALDIA DEL 114 AL 135 I JUNTES DE GOVERN LOCAL 26 OCTUBRE - 2/9/16/23/30 NOVEMBRE I 9 DESEMBRE DE 2026",
+      "resultado": null,
+      "texto_redactado": "DONAR COMPTE DELS DECRETS D'ALCALDIA DEL 114 AL 135 I JUNTES DE GOVERN LOCAL 26 OCTUBRE - 2/9/16/23/30 NOVEMBRE I 9 DESEMBRE DE 2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#4",
+      "sesion_id": "2026-12-16",
+      "orden": 4,
+      "titulo": "CONVENI DE COL·LABORACIÓ ENTRE AGUAS DANONE S A I L’AJUNTAMENT DE SANT HILARI SACALM",
+      "resultado": null,
+      "texto_redactado": "CONVENI DE COL·LABORACIÓ ENTRE AGUAS DANONE S A I L’AJUNTAMENT DE SANT HILARI SACALM",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.28,
+      "impacto": 2,
+      "confianza_min": 0.44,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#5",
+      "sesion_id": "2026-12-16",
+      "orden": 5,
+      "titulo": "APROVACIO CONVENI ACADÈMIA DEL CINEMA CATALÀ. CICLE GAUDÍ 2027",
+      "resultado": null,
+      "texto_redactado": "APROVACIO CONVENI ACADÈMIA DEL CINEMA CATALÀ. CICLE GAUDÍ 2027",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.15,
+      "impacto": 2,
+      "confianza_min": 0.46,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#6",
+      "sesion_id": "2026-12-16",
+      "orden": 6,
+      "titulo": "CONVENI DE COL·LABORACIÓ ENTRE L'AJUNTAMENT DE SANT HILARI SACALM I CÀRITAS DIOCESANA DE VIC PER AL DESENVOLUPAMENT D'ACTUACIONS DE SUPORT A LES PERSONES I FAMÍLIES EN SITUACIÓ DE VULNERABILITAT",
+      "resultado": null,
+      "texto_redactado": "CONVENI DE COL·LABORACIÓ ENTRE L'AJUNTAMENT DE SANT HILARI SACALM I CÀRITAS DIOCESANA DE VIC PER AL DESENVOLUPAMENT D'ACTUACIONS DE SUPORT A LES PERSONES I FAMÍLIES EN SITUACIÓ DE VULNERABILITAT",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.67,
+      "impacto": 3,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#7",
+      "sesion_id": "2026-12-16",
+      "orden": 7,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#8",
+      "sesion_id": "2026-12-16",
+      "orden": 8,
+      "titulo": "ACCEPTACIO DE LA DELAGACIO DE COMPETENCIES A MATERIA DE JOVENTUT",
+      "resultado": null,
+      "texto_redactado": "ACCEPTACIO DE LA DELAGACIO DE COMPETENCIES A MATERIA DE JOVENTUT",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 2,
+      "confianza_min": 0,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#9",
+      "sesion_id": "2026-12-16",
+      "orden": 9,
+      "titulo": "APROVACIÓ DE LA PERMUTA DE FINQUES PER A LA IMPLANTACIÓ DE LA NOVA DEIXALLERIA MUNICIPAL",
+      "resultado": null,
+      "texto_redactado": "APROVACIÓ DE LA PERMUTA DE FINQUES PER A LA IMPLANTACIÓ DE LA NOVA DEIXALLERIA MUNICIPAL",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "medio_ambiente",
+        "servicios_publicos"
+      ],
+      "afecta_vecinos_prob": 0.57,
+      "impacto": 4,
+      "confianza_min": 0.48,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    },
+    {
+      "id": "2026-12-16#10",
+      "sesion_id": "2026-12-16",
+      "orden": 10,
+      "titulo": "PRECS I PREGUNTES",
+      "resultado": null,
+      "texto_redactado": "PRECS I PREGUNTES",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.25,
+      "impacto": 1,
+      "confianza_min": 0.69,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:50.436Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "mostoles",
+    "nombre": "Móstoles",
+    "provincia": "Madrid",
+    "fuente_tipo": "portal-sesiones",
+    "fuente_config": {
+      "listado_url": "https://www.mostoles.es/es/ayuntamiento/organizacion-municipal-organos-gobierno-personal/plenos-municipales/sesiones-pleno-municipal",
+      "patron_sesion": "sesion-pleno-[^/]+$",
+      "patrones_pdf": [
+        "Acta de Pleno",
+        "Extracto de Pleno"
+      ],
+      "tipo_por_defecto": "ordinaria",
+      "max_sesiones": 3,
+      "idioma": "es"
+    }
+  },
+  "sesion": {
+    "id": "2026-12-03",
+    "municipio_id": "mostoles",
+    "fecha": "2026-12-03",
+    "tipo": "extraordinaria",
+    "fuente_url": "https://www.mostoles.es/es/ayuntamiento/organizacion-municipal-organos-gobierno-personal/plenos-municipales/sesiones-pleno-municipal/sesion-pleno-extraordinario-ayuntamiento-mostoles-03-diciem.ficheros/1510433-Extracto%20de%20Pleno%20ordinario%20del%20Ayuntamiento%20de%20M%C3%B3stoles%20del%203%20de%20diciembre%20de%202026.pdf",
+    "hash_contenido": "7dbc0310461d82ea74b37161c6d409f7f281308f8ca6ec2b4331e706f82d7695",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-24T13:03:30.815Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-12-03#1",
+      "sesion_id": "2026-12-03",
+      "orden": 1,
+      "titulo": "ner FA Ayuntamiento dela Villa de WB Mostoles",
+      "resultado": null,
+      "texto_redactado": "ner FA Ayuntamiento dela Villa de WB Mostoles",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

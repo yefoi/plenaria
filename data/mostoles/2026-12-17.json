@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "mostoles",
+    "nombre": "Móstoles",
+    "provincia": "Madrid",
+    "fuente_tipo": "portal-sesiones",
+    "fuente_config": {
+      "listado_url": "https://www.mostoles.es/es/ayuntamiento/organizacion-municipal-organos-gobierno-personal/plenos-municipales/sesiones-pleno-municipal",
+      "patron_sesion": "sesion-pleno-[^/]+$",
+      "patrones_pdf": [
+        "Acta de Pleno",
+        "Extracto de Pleno"
+      ],
+      "tipo_por_defecto": "ordinaria",
+      "max_sesiones": 3,
+      "idioma": "es"
+    }
+  },
+  "sesion": {
+    "id": "2026-12-17",
+    "municipio_id": "mostoles",
+    "fecha": "2026-12-17",
+    "tipo": "ordinaria",
+    "fuente_url": "https://www.mostoles.es/es/ayuntamiento/organizacion-municipal-organos-gobierno-personal/plenos-municipales/sesiones-pleno-municipal/sesion-pleno-ordinario-ayuntamiento-mostoles-17-diciembre-2.ficheros/1510432-Extracto%20de%20Pleno%20ordinario%20del%20Ayuntamiento%20de%20M%C3%B3stoles%20del%2017%20de%20diciembre%20de%202026.pdf",
+    "hash_contenido": "beb73dac91d44b8e13c90b72e77ada1381e25f13b75786bbd6cc72b8034b1c97",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-24T13:03:55.034Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-12-17#1",
+      "sesion_id": "2026-12-17",
+      "orden": 1,
+      "titulo": "3.593/26 a la 3.802/26. Así mismo se da cuenta de las Resoluciones firmadas",
+      "resultado": null,
+      "texto_redactado": "3.593/26 a la 3.802/26. Así mismo se da cuenta de las Resoluciones firmadas",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.74,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-24T13:03:55.034Z"
+      }
+    }
+  ]
+}

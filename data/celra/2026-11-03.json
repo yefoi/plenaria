@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "celra",
+    "nombre": "Celrà",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1704990004",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-03",
+    "municipio_id": "celra",
+    "fecha": "2026-11-03",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1704990004/2026/a42a526c-4f1e-4779-a7cc-64f2bae0eb85/ActaPleextra03112026pdf.pdf",
+    "hash_contenido": "a2cc31d0150b69a5b5a6789027dcc1bdca1dfded06215ae4318c17f0ecfdba5f",
+    "estado_ingesta": "redactada",
+    "actualizada_en": "2026-12-24T13:01:00.326Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-03#1",
+      "sesion_id": "2026-11-03",
+      "orden": 1,
+      "titulo": "SORTEIG MEMBRES MESES ELECTORALS PER LES ELECCIONS GENERALS CONVOCADES PEL DIA 29 DE NOVEMBRE DE 2026",
+      "resultado": null,
+      "texto_redactado": "SORTEIG MEMBRES MESES ELECTORALS PER LES ELECCIONS GENERALS CONVOCADES PEL DIA 29 DE NOVEMBRE DE 2026",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    },
+    {
+      "id": "2026-11-03#2",
+      "sesion_id": "2026-11-03",
+      "orden": 2,
+      "titulo": "Com a resultat d’aquest sorteig, s’acorda per unanimitat que en cas d’excusa,",
+      "resultado": null,
+      "texto_redactado": "Com a resultat d’aquest sorteig, s’acorda per unanimitat que en cas d’excusa,",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}
