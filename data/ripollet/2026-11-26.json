@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "ripollet",
+    "nombre": "Ripollet",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "818030008",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-26",
+    "municipio_id": "ripollet",
+    "fecha": "2026-11-26",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/818030008/2026/943821e3-c17c-45b9-b041-8ba8c7706cbc/Ple%20261126.pdf",
+    "hash_contenido": "4531eb25ce5ea6b9e5b4a81cca9821538bb84602d1c58ea53fbd4455c2e6d208",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-25T12:49:40.831Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-26#1",
+      "sesion_id": "2026-11-26",
+      "orden": 1,
+      "titulo": "Donar compte dels decrets dictats fins a la sessió del Ple del",
+      "resultado": null,
+      "texto_redactado": "Donar compte dels decrets dictats fins a la sessió del Ple del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.59,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#2",
+      "sesion_id": "2026-11-26",
+      "orden": 2,
+      "titulo": "Donar compte dels acords adoptats per la Junta de Govern Local",
+      "resultado": null,
+      "texto_redactado": "Donar compte dels acords adoptats per la Junta de Govern Local",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.63,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#3",
+      "sesion_id": "2026-11-26",
+      "orden": 3,
+      "titulo": "Donar compte de l'informe sobre el període mitjà de pagament",
+      "resultado": null,
+      "texto_redactado": "Donar compte de l'informe sobre el període mitjà de pagament",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#4",
+      "sesion_id": "2026-11-26",
+      "orden": 4,
+      "titulo": "Donar compte de l'informe sobre morositat del tercer trimestre",
+      "resultado": null,
+      "texto_redactado": "Donar compte de l'informe sobre morositat del tercer trimestre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.7,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#5",
+      "sesion_id": "2026-11-26",
+      "orden": 5,
+      "titulo": "Donar compte de l'informe d'Intervenció del tercer trimestre",
+      "resultado": null,
+      "texto_redactado": "Donar compte de l'informe d'Intervenció del tercer trimestre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.81,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#6",
+      "sesion_id": "2026-11-26",
+      "orden": 6,
+      "titulo": "Donar compte del Pla anual de control financer de l'exercici",
+      "resultado": null,
+      "texto_redactado": "Donar compte del Pla anual de control financer de l'exercici",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.8,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#7",
+      "sesion_id": "2026-11-26",
+      "orden": 7,
+      "titulo": "Donar compte del Decret d'Alcaldia 2026/3766, de 30 d'octubre",
+      "resultado": null,
+      "texto_redactado": "Donar compte del Decret d'Alcaldia 2026/3766, de 30 d'octubre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.71,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#8",
+      "sesion_id": "2026-11-26",
+      "orden": 8,
+      "titulo": "Donar compte de la delegació de facultats per a l'autorització",
+      "resultado": null,
+      "texto_redactado": "Donar compte de la delegació de facultats per a l'autorització",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.89,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#9",
+      "sesion_id": "2026-11-26",
+      "orden": 9,
+      "titulo": "Donar compte de la delegació de facultats per a l'autorització",
+      "resultado": null,
+      "texto_redactado": "Donar compte de la delegació de facultats per a l'autorització",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.87,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#10",
+      "sesion_id": "2026-11-26",
+      "orden": 10,
+      "titulo": "Donar compte de la delegació de facultats per a l'autorització",
+      "resultado": null,
+      "texto_redactado": "Donar compte de la delegació de facultats per a l'autorització",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    },
+    {
+      "id": "2026-11-26#11",
+      "sesion_id": "2026-11-26",
+      "orden": 11,
+      "titulo": "Donar compte de la delegació de facultats per a l'autorització",
+      "resultado": null,
+      "texto_redactado": "Donar compte de la delegació de facultats per a l'autorització",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:40.831Z"
+      }
+    }
+  ]
+}

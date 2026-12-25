@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "macanet-de-la-selva",
+    "nombre": "Maçanet de la Selva",
+    "provincia": "Girona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "1710300000",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-30",
+    "municipio_id": "macanet-de-la-selva",
+    "fecha": "2026-11-30",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/1710300000/2026/ce52e780-40d4-4522-af4f-3d70238509fa/PLE2026000015.pdf",
+    "hash_contenido": "1667b864d5f44f14f582df4530cc8dd7276b83f94dc4f7ade27c960a8546f710",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-25T12:49:33.128Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-30#1",
+      "sesion_id": "2026-11-30",
+      "orden": 1,
+      "titulo": "Aprovació de l’acta de la sessió anterior",
+      "resultado": null,
+      "texto_redactado": "Aprovació de l’acta de la sessió anterior",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#2",
+      "sesion_id": "2026-11-30",
+      "orden": 2,
+      "titulo": "Aprovació inicial del projecte d'obra local ordinària de drenatge a la urbanització de",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial del projecte d'obra local ordinària de drenatge a la urbanització de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "urbanismo_licencias"
+      ],
+      "afecta_vecinos_prob": 0.66,
+      "impacto": 3,
+      "confianza_min": 0.72,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#3",
+      "sesion_id": "2026-11-30",
+      "orden": 3,
+      "titulo": "Punto de expropiación",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#4",
+      "sesion_id": "2026-11-30",
+      "orden": 4,
+      "titulo": "Punto de expropiación",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#5",
+      "sesion_id": "2026-11-30",
+      "orden": 5,
+      "titulo": "Deixar sense efecte l’acord de Ple de 29 de juny de 2026 i aprovació de la pròrroga del",
+      "resultado": null,
+      "texto_redactado": "Deixar sense efecte l’acord de Ple de 29 de juny de 2026 i aprovació de la pròrroga del",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 2,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#6",
+      "sesion_id": "2026-11-30",
+      "orden": 6,
+      "titulo": "Creació i autorització del servei del Punt d'Informació Juvenil (PIJ) (X2026004494)",
+      "resultado": null,
+      "texto_redactado": "Creació i autorització del servei del Punt d'Informació Juvenil (PIJ) (X2026004494)",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_sociales"
+      ],
+      "afecta_vecinos_prob": 0.48,
+      "impacto": 3,
+      "confianza_min": 0.71,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#7",
+      "sesion_id": "2026-11-30",
+      "orden": 7,
+      "titulo": "Acceptació de la delegació de determinades competències per al desplegament de les",
+      "resultado": null,
+      "texto_redactado": "Acceptació de la delegació de determinades competències per al desplegament de les",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.21,
+      "impacto": 2,
+      "confianza_min": 0.37,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#8",
+      "sesion_id": "2026-11-30",
+      "orden": 8,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#9",
+      "sesion_id": "2026-11-30",
+      "orden": 9,
+      "titulo": "Aprovació de la rectificació i actualització de l’Inventari de béns, drets i obligacions de",
+      "resultado": null,
+      "texto_redactado": "Aprovació de la rectificació i actualització de l’Inventari de béns, drets i obligacions de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#10",
+      "sesion_id": "2026-11-30",
+      "orden": 10,
+      "titulo": "Aprovació inicial de l'expedient de modificació de crèdit núm. 29/2026 SC en la",
+      "resultado": null,
+      "texto_redactado": "Aprovació inicial de l'expedient de modificació de crèdit núm. 29/2026 SC en la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.3,
+      "impacto": 2,
+      "confianza_min": 0.49,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#11",
+      "sesion_id": "2026-11-30",
+      "orden": 11,
+      "titulo": "Moció per a la renovació integral i substitució de la gespa artificial del camp de futbol",
+      "resultado": null,
+      "texto_redactado": "Moció per a la renovació integral i substitució de la gespa artificial del camp de futbol",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "cultura_deporte_educacion",
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.66,
+      "impacto": 3,
+      "confianza_min": 0.57,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#12",
+      "sesion_id": "2026-11-30",
+      "orden": 12,
+      "titulo": "Moció per la dotació d'un lloc de conserge de manera estable a l'Escola municipal de",
+      "resultado": null,
+      "texto_redactado": "Moció per la dotació d'un lloc de conserge de manera estable a l'Escola municipal de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "personal",
+        "mociones_grupos",
+        "cultura_deporte_educacion"
+      ],
+      "afecta_vecinos_prob": 0.53,
+      "impacto": 3,
+      "confianza_min": 0.78,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#13",
+      "sesion_id": "2026-11-30",
+      "orden": 13,
+      "titulo": "Moció pel lliurament sistemàtic dels anàlisis de control de la qualitat de l'aigua a la",
+      "resultado": null,
+      "texto_redactado": "Moció pel lliurament sistemàtic dels anàlisis de control de la qualitat de l'aigua a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "servicios_publicos",
+        "mociones_grupos",
+        "medio_ambiente"
+      ],
+      "afecta_vecinos_prob": 0.42,
+      "impacto": 3,
+      "confianza_min": 0.14,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#14",
+      "sesion_id": "2026-11-30",
+      "orden": 14,
+      "titulo": "Donar compte al Ple de les contractacions d'emergència a causa de fenòmens",
+      "resultado": null,
+      "texto_redactado": "Donar compte al Ple de les contractacions d'emergència a causa de fenòmens",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.93,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#15",
+      "sesion_id": "2026-11-30",
+      "orden": 15,
+      "titulo": "Donar compte al Ple de les contractacions d'emergència a causa de la incidència",
+      "resultado": null,
+      "texto_redactado": "Donar compte al Ple de les contractacions d'emergència a causa de la incidència",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "contratacion_obras"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.87,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#16",
+      "sesion_id": "2026-11-30",
+      "orden": 16,
+      "titulo": "Donar compte dels decrets i resolucions des del 2026DECR002135, de 22 de",
+      "resultado": null,
+      "texto_redactado": "Donar compte dels decrets i resolucions des del 2026DECR002135, de 22 de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.73,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#17",
+      "sesion_id": "2026-11-30",
+      "orden": 17,
+      "titulo": "Donar compte dels informes de control financer realitzats del Pla Anual de Control",
+      "resultado": null,
+      "texto_redactado": "Donar compte dels informes de control financer realitzats del Pla Anual de Control",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.54,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    },
+    {
+      "id": "2026-11-30#18",
+      "sesion_id": "2026-11-30",
+      "orden": 18,
+      "titulo": "Precs i preguntes",
+      "resultado": null,
+      "texto_redactado": "Precs i preguntes",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "ruego_pregunta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": 0.24,
+      "impacto": 1,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (ibm-granite/granite-4.2-8b,deepseek/deepseek-v4-flash,jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:33.128Z"
+      }
+    }
+  ]
+}

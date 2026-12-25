@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "vila-seca",
+    "nombre": "Vila-seca",
+    "provincia": "Tarragona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "4317110007",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-27",
+    "municipio_id": "vila-seca",
+    "fecha": "2026-11-27",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/4317110007/2026/d87206bf-620e-44f4-b3bd-0ae835f494b0/Acta%20Ple%2027-11-2026.pdf",
+    "hash_contenido": "6aee46f83ece91c616020bd50b74117ff495c8914768bc189aca9765fb9b2f12",
+    "estado_ingesta": "segmentacion_pobre",
+    "actualizada_en": "2026-12-25T12:27:46.961Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-27#1",
+      "sesion_id": "2026-11-27",
+      "orden": 1,
+      "titulo": "6. Pel que fa a l’avaluació ambiental estratègica del planejament urbanístic, s’estableixen les",
+      "resultado": null,
+      "texto_redactado": "6. Pel que fa a l’avaluació ambiental estratègica del planejament urbanístic, s’estableixen les",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": null,
+      "temas": [],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": null,
+      "revision_manual": false,
+      "clasificado_con": null
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "municipio": {
+    "id": "tordera",
+    "nombre": "Tordera",
+    "provincia": "Barcelona",
+    "fuente_tipo": "ckan-seu-e",
+    "fuente_config": {
+      "codi_ens": "828450006",
+      "csv_url": "https://dadesobertes.seu-e.cat/csv/agn-ag-actes-de-ple.csv",
+      "formato": "auto",
+      "idioma": "ca"
+    }
+  },
+  "sesion": {
+    "id": "2026-11-26",
+    "municipio_id": "tordera",
+    "fecha": "2026-11-26",
+    "tipo": "ordinaria",
+    "fuente_url": "https://media.seu-e.cat/acteca/828450006/2026/14ccc41f-9c56-48e9-83f3-ae28f8332000/11.-%20Acta%20Ple%202026-11%20de%2026%20de%20novembre_compressed%20(1).pdf",
+    "hash_contenido": "fe8253f752eb3b1c190f19baee82a1dda7926e15910661aee19cbaa7a7abc7aa",
+    "estado_ingesta": "clasificada",
+    "actualizada_en": "2026-12-25T12:49:43.338Z"
+  },
+  "puntos": [
+    {
+      "id": "2026-11-26#1",
+      "sesion_id": "2026-11-26",
+      "orden": 1,
+      "titulo": "(PLE2026/9). Aprovació de l’acta i de la vídeo acta de la sessió Ordinària del Ple de 29 d’octubre de 2026 ......5",
+      "resultado": null,
+      "texto_redactado": "(PLE2026/9). Aprovació de l’acta i de la vídeo acta de la sessió Ordinària del Ple de 29 d’octubre de 2026 ......5",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.52,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#2",
+      "sesion_id": "2026-11-26",
+      "orden": 2,
+      "titulo": "(PLE2026/10). Aprovació de l’acta de la sessió Extraordinària del Ple de 2 de novembre de 2026....................5",
+      "resultado": null,
+      "texto_redactado": "(PLE2026/10). Aprovació de l’acta de la sessió Extraordinària del Ple de 2 de novembre de 2026....................5",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "aprobacion_acta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#3",
+      "sesion_id": "2026-11-26",
+      "orden": 3,
+      "titulo": "(PRP2026/375). Donar compte al Ple del DA 2026/3755, de 6 de novembre, de modificació del règim de",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/375). Donar compte al Ple del DA 2026/3755, de 6 de novembre, de modificació del règim de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#4",
+      "sesion_id": "2026-11-26",
+      "orden": 4,
+      "titulo": "(PRP2026/393). Donar compte al ple dels acords adoptats en virtut de competències plenàries delegades a la",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/393). Donar compte al ple dels acords adoptats en virtut de competències plenàries delegades a la",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.88,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#5",
+      "sesion_id": "2026-11-26",
+      "orden": 5,
+      "titulo": "(PRP2026/357). Donar compte al Ple de l’Informe d’avaluació del compliment de la normativa en matèria de",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/357). Donar compte al Ple de l’Informe d’avaluació del compliment de la normativa en matèria de",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "dacion_cuenta",
+      "temas": [
+        "otros"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.61,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#6",
+      "sesion_id": "2026-11-26",
+      "orden": 6,
+      "titulo": "(PRP2026/386 ). Aprovació inicial de les Cartes de Serveis del Servei Municipal de Psicologia i de l'Oficina Local",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/386 ). Aprovació inicial de les Cartes de Serveis del Servei Municipal de Psicologia i de l'Oficina Local",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "servicios_sociales",
+        "servicios_publicos"
+      ],
+      "afecta_vecinos_prob": 0.37,
+      "impacto": 3,
+      "confianza_min": 0.56,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#7",
+      "sesion_id": "2026-11-26",
+      "orden": 7,
+      "titulo": "(PRP2026/377). Aprovació inicial de la modificació de la relació i valoració de llocs de treball núm. 2/2026 ..16Per descarregar una còpia d'aquest document consulti la següent pàgina web:",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/377). Aprovació inicial de la modificació de la relació i valoració de llocs de treball núm. 2/2026 ..16Per descarregar una còpia d'aquest document consulti la següent pàgina web:",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": 0.12,
+      "impacto": 1,
+      "confianza_min": 0.68,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#8",
+      "sesion_id": "2026-11-26",
+      "orden": 8,
+      "titulo": "Punto de personal",
+      "resultado": null,
+      "texto_redactado": "",
+      "importe_eur": null,
+      "sensible": true,
+      "tipo_punto": "otro",
+      "temas": [
+        "personal"
+      ],
+      "afecta_vecinos_prob": null,
+      "impacto": null,
+      "confianza_min": 0.85,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#9",
+      "sesion_id": "2026-11-26",
+      "orden": 9,
+      "titulo": "(PRP2026/382). Aprovació de reconeixement extrajudicial de crèdit de les remeses F/2026/136; F/2026/137;",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/382). Aprovació de reconeixement extrajudicial de crèdit de les remeses F/2026/136; F/2026/137;",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "presupuesto_impuestos"
+      ],
+      "afecta_vecinos_prob": 0.14,
+      "impacto": 1,
+      "confianza_min": 0.66,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#10",
+      "sesion_id": "2026-11-26",
+      "orden": 10,
+      "titulo": "(PRP2026/373). Aprovació de la primera pròrroga del conveni de delegació de competències entre",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/373). Aprovació de la primera pròrroga del conveni de delegació de competències entre",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.17,
+      "impacto": 1,
+      "confianza_min": 0.6,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#11",
+      "sesion_id": "2026-11-26",
+      "orden": 11,
+      "titulo": "(PRP2026/384). Aprovació de l'addenda de modificació del conveni de col·laboració i d'encàrrec de gestió",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/384). Aprovació de l'addenda de modificació del conveni de col·laboració i d'encàrrec de gestió",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "acuerdo",
+      "temas": [
+        "organizacion_institucional"
+      ],
+      "afecta_vecinos_prob": 0.18,
+      "impacto": 1,
+      "confianza_min": 0.65,
+      "revision_manual": true,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    },
+    {
+      "id": "2026-11-26#12",
+      "sesion_id": "2026-11-26",
+      "orden": 12,
+      "titulo": "(PRP2026/380). Moció que presenta el Grup Municipal d'ERC-GdT-Jovent-AM, PSC-CP i ECP-T per a la defensa",
+      "resultado": null,
+      "texto_redactado": "(PRP2026/380). Moció que presenta el Grup Municipal d'ERC-GdT-Jovent-AM, PSC-CP i ECP-T per a la defensa",
+      "importe_eur": null,
+      "sensible": false,
+      "tipo_punto": "mocion",
+      "temas": [
+        "mociones_grupos"
+      ],
+      "afecta_vecinos_prob": 0.19,
+      "impacto": 1,
+      "confianza_min": 0.86,
+      "revision_manual": false,
+      "clasificado_con": {
+        "modelo": "classifier.dev (jev-1.13.0) + typesafe (jev-1.14.0)",
+        "version": "taxonomia 2026-09-30.1",
+        "hash_instrucciones": "3837fb92187403d2",
+        "fecha": "2026-12-25T12:49:43.338Z"
+      }
+    }
+  ]
+}
